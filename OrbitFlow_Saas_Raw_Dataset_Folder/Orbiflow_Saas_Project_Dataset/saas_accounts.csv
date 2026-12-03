@@ -1,0 +1,1201 @@
+account_id,account_name,industry,region,plan_tier,signup_date,acquisition_channel,seats_purchased,customer_success_owner,account_status,churn_date,health_score
+30001,Lakeshore Security Limited,Manufacturing,EMEA,Starter,2025-02-12,Community,10,CSM 043,Active,,47.3
+30002,Ridgeway Professional Services,E-commerce,EMEA,Growth,2023-10-02,Product Hunt,16,CSM 034,Active,,45.2
+30003,Pinnacle Software,,LATAM,Enterprise,2025-07-06,Paid Ads,6,CSM 017,Active,,55.6
+30004,Northfield Resources,Public Sector,EMEA,Growth,2024-04-09,Partner Referral,20,CSM 041,Churned,,40.1
+30005,Highland Data Services,Software,EMEA,Enterprise,2024-12-28,Organic Search,6,CSM 011,At Risk,,45.8
+30006,Norwood Insurance Limited,Fintech,North America,Starter,2023-09-25,Partner Referral,2,,Active,,60.8
+30007,Lakewood Packaging Ltd,Manufacturing,North America,Starter,2023-08-11,Product Hunt,1303,CSM 017,Active,,45.4
+30008,Greenfield Distribution Inc.,Healthcare,APAC,Growth,2026-05-18,Product Hunt,35,CSM 004,Active,,30.2
+30009,Dunmore Capital Corporation,Logistics,LATAM,Enterprise,2023-07-14,Paid Ads,19,CSM 043,Active,,60.0
+30010,Eastwood Pharmaceuticals Inc.,E-commerce,North America,Starter,2025-04-01,Organic Search,5,,At Risk,,76.8
+30011,Rosewood Building Materials,Software,EMEA,Starter,2023-09-21,Organic Search,13,CSM 010,Active,,58.2
+30012,Foxhall Technology Solutions Group,Software,APAC,Scale,2025-08-05,Organic Search,17,CSM 028,Active,,54.2
+30013,Greenfield Foods Group,Education,North America,Starter,2025-05-03,Organic Search,21,CSM 019,Active,,47.9
+30014,Pinnacle Technologies Group,Logistics,EMEA,Growth,2023-01-19,Product Hunt,37,CSM 009,Active,,64.4
+30015,Elmhurst Education Limited,Logistics,APAC,Growth,2026-01-19,Outbound Sales,29,,Active,,68.2
+30016,Fieldstone Manufacturing,Software,North America,Enterprise,2024-06-21,Partner Referral,1,CSM 027,At Risk,,50.8
+30017,Crestline Networks Group,Software,EMEA,Growth,2026-04-15,Event,31,CSM 007,Churned,,58.1
+30018,Bayside Consulting Inc.,Professional Services,North America,Growth,2024-07-29,Product Hunt,15,CSM 006,At Risk,,63.8
+30019,Brookfield Capital Limited,E-commerce,North America,Growth,2023-04-15,Community,10,,Active,,68.0
+30020,Ironwood Manufacturing Group,Software,APAC,Enterprise,2024-12-10,Partner Referral,10,,Churned,2026-01-29,35.5
+30021,Bridgewater Manufacturing Limited,Fintech,North America,Starter,2023-04-08,Community,12,CSM 003,Active,,59.9
+30022,Seabrook Construction Group,Healthcare,APAC,Growth,2025-12-03,Outbound Sales,24,,At Risk,,40.8
+30023,Stonebridge Technologies Ltd,Fintech,North America,Starter,2024-07-03,Organic Search,23,CSM 019,Active,,53.9
+30024,Ridgeway Automotive Group,Software,EMEA,Starter,2026-04-26,Organic Search,21,CSM 046,Active,,52.5
+30025,Kingsley Networks Group,Media,North America,Scale,2026-06-04,Organic Search,19,CSM 023,Active,,29.9
+30026,Westlake Consumer Products Ltd,Software,North America,Enterprise,2025-05-16,Outbound Sales,41,CSM 041,Active,,42.6
+30027,Harbourview Properties Limited,,North America,Starter,2023-04-20,Organic Search,62,CSM 005,Active,,51.2
+30028,Pinnacle Construction,Software,North America,Scale,2025-11-01,Community,12,CSM 043,Active,,49.2
+30029,Monarch Financial Services Limited,Professional Services,APAC,Growth,2025-06-27,Partner Referral,11,CSM 050,Churned,,57.2
+30030,Meadowbrook Consulting Inc.,Logistics,North America,Growth,2023-06-21,Paid Ads,31,CSM 028,Active,,56.5
+30031,Arbor Medical Services Inc.,,EMEA,Growth,2024-09-09,Paid Ads,98,CSM 027,Active,,64.5
+30032,Arbor Medical Services Ltd,Software,North America,Scale,2025-04-06,Outbound Sales,11,CSM 004,Active,,65.1
+30033,Brighton Distribution,,EMEA,Growth,2025-09-16,Paid Ads,46,CSM 002,At Risk,,44.5
+30034,Valewood Real Estate Ltd,,North America,Growth,2024-12-31,Outbound Sales,13,CSM 036,Active,,63.1
+30035,Monarch Logistics,Fintech,EMEA,Starter,2023-07-11,Organic Search,21,CSM 011,Active,,50.4
+30036,Brighton Telecommunications,Software,EMEA,Growth,2023-10-06,Paid Ads,13,CSM 018,Active,,75.5
+30037,Summit Foods Limited,Software,LATAM,Starter,2023-04-13,Organic Search,23,CSM 031,Active,,52.9
+30038,Hawthorne Packaging,Software,EMEA,Starter,2023-02-24,Product Hunt,9,CSM 046,Active,,56.2
+30039,Northfield Logistics Group,E-commerce,North America,Growth,2025-02-10,Product Hunt,41,,At Risk,,57.3
+30040,Westlake Distribution,Software,APAC,Growth,2026-07-14,Outbound Sales,44,CSM 001,Active,,54.7
+30041,Pinnacle Agriculture Group,Software,North America,Growth,2023-04-07,Event,31,CSM 021,Active,,48.5
+30042,Riverside Consumer Products Limited,Education,North America,Starter,2023-06-26,Paid Ads,50,CSM 015,At Risk,,46.8
+30043,Juniper Travel Limited,Fintech,North America,Starter,2024-08-25,Partner Referral,16,CSM 001,Churned,2026-10-07,40.1
+30044,Aston Telecommunications Limited,Healthcare,North America,Starter,2023-06-16,Organic Search,34,CSM 027,Active,,61.6
+30045,Hawthorne Foods Corporation,Logistics,LATAM,Starter,2023-07-23,Community,37,CSM 036,At Risk,,71.9
+30046,Cedarbrook Security,Logistics,APAC,Enterprise,2023-06-21,Paid Ads,16,CSM 015,Active,,56.6
+30047,Crestview Hospitality Limited,Media,LATAM,Growth,2024-05-25,Partner Referral,21,CSM 024,At Risk,,40.7
+30048,Longview Business Services Inc.,Media,North America,Growth,2025-10-09,Partner Referral,7,CSM 004,Active,,78.4
+30049,Briarwood Professional Services Ltd,E-commerce,North America,Starter,2025-03-05,Product Hunt,19,CSM 046,Active,,59.3
+30050,Fieldstone Medical Services Group,Fintech,EMEA,Scale,2026-02-17,Organic Search,44,,Active,,53.4
+30051,Cavendish Properties,Professional Services,North America,Growth,2026-07-08,Event,29,CSM 006,Active,,62.1
+30052,Silverline Technology Solutions Group,Software,APAC,Scale,2024-03-17,Partner Referral,19,CSM 033,Churned,2026-08-10,28.1
+30053,Foxhall Insurance Ltd,Education,EMEA,Growth,2023-11-30,Organic Search,13,CSM 023,Active,,57.0
+30054,Meadowbrook Education PLC,Education,North America,Starter,2023-03-08,Partner Referral,17,,Active,,45.1
+30055,Parkside Travel Limited,Professional Services,North America,Starter,2023-02-17,Organic Search,31,CSM 009,Active,,55.8
+30056,Greenfield Financial Services Inc.,Logistics,EMEA,Starter,2025-06-08,Paid Ads,20,CSM 017,Active,,57.5
+30057,Meadowbrook Renewable Energy Limited,Education,EMEA,Enterprise,2025-09-28,Outbound Sales,6,,At Risk,,46.7
+30058,Bayside Consulting,Media,North America,Enterprise,2023-09-05,Outbound Sales,33,CSM 036,Active,,48.3
+30059,Foxhall Technology Solutions,Logistics,North America,Enterprise,2023-04-19,Organic Search,29,CSM 014,At Risk,,50.9
+30060,Hawthorne Healthcare Corporation,Manufacturing,North America,Starter,2024-09-30,Community,13,CSM 048,At Risk,,54.3
+30061,Pinnacle Financial Services Corporation,E-commerce,APAC,Scale,2026-06-26,Product Hunt,20,CSM 038,Active,,41.9
+30062,Bridgewater Logistics Limited,Education,North America,Scale,2023-02-12,Partner Referral,38,CSM 031,At Risk,,53.3
+30063,Parkside Building Materials Inc.,E-commerce,North America,Scale,2026-02-02,Organic Search,27,CSM 049,Active,,43.1
+30064,Glenwood Transport,E-commerce,North America,Starter,2024-12-07,Organic Search,4,CSM 024,Active,,47.0
+30065,Sterling Networks Ltd,E-commerce,EMEA,Scale,2026-02-07,Organic Search,23,CSM 048,At Risk,,78.7
+30066,Penfield Manufacturing Ltd,Healthcare,APAC,Starter,2025-02-02,Organic Search,7,,Active,,47.0
+30067,Windermere Packaging,Public Sector,APAC,Growth,2024-09-29,Organic Search,25,CSM 005,Active,,54.0
+30068,Longview Technology Solutions Ltd,Software,EMEA,Starter,2025-09-25,Organic Search,8,CSM 009,Active,,69.6
+30069,Seabrook Consulting,Software,North America,Growth,2023-12-29,Product Hunt,78,CSM 036,Active,,53.3
+30070,Whitestone Building Materials,Software,EMEA,Growth,2024-10-16,Outbound Sales,48,CSM 003,Active,,39.3
+30071,Westhaven Infrastructure Limited,Fintech,APAC,Enterprise,2025-10-27,Product Hunt,56,,Active,,59.4
+30072,Whitestone Packaging Corporation,Healthcare,North America,Enterprise,2026-05-28,Organic Search,37,CSM 012,Active,,49.8
+30073,Fairview Technologies Limited,Fintech,LATAM,Growth,2023-08-25,Outbound Sales,16,,Active,,60.7
+30074,Penfield Logistics Limited,Fintech,North America,Growth,2024-01-15,Community,32,CSM 001,Active,,68.3
+30075,Bluewater Security Inc.,Media,EMEA,Growth,2026-02-04,Product Hunt,12,CSM 003,Active,,66.8
+30076,Pinnacle Consulting Limited,Fintech,APAC,Starter,2026-07-23,Organic Search,17,CSM 046,Active,,52.4
+30077,Meadowbrook Business Services Group,Logistics,EMEA,Growth,2023-07-25,Partner Referral,62,CSM 001,Active,,53.9
+30078,Windermere Resources,Education,North America,Starter,2023-02-09,Partner Referral,41,CSM 012,Active,,58.1
+30079,Elmhurst Telecommunications Corporation,E-commerce,EMEA,Growth,2024-07-24,Product Hunt,41,CSM 027,Active,,45.1
+30080,Kensington Education,Software,North America,Enterprise,2026-04-14,Organic Search,2,CSM 006,Active,,66.2
+30081,Summit Infrastructure Inc.,Fintech,North America,Scale,2024-12-04,Outbound Sales,36,CSM 018,Churned,2025-09-29,41.9
+30082,Kingsley Medical Services,Manufacturing,APAC,Enterprise,2025-10-23,Partner Referral,32,CSM 021,Active,,49.1
+30083,Bayside Resources PLC,Healthcare,APAC,Growth,2024-12-03,Paid Ads,27,,Churned,,30.2
+30084,Rosewood Agriculture Group,Public Sector,North America,Growth,2025-02-11,Organic Search,7,CSM 015,Active,,42.3
+30085,Kingsley Energy Group,Fintech,North America,Enterprise,2023-10-02,Outbound Sales,6,CSM 015,Churned,2025-01-16,70.5
+30086,Bayside Real Estate Inc.,Software,North America,Starter,2025-11-16,Community,20,CSM 027,Churned,,42.0
+30087,Greenfield Pharmaceuticals Limited,Software,North America,Scale,2024-09-26,Outbound Sales,36,CSM 040,Active,,52.9
+30088,Goldcrest Telecommunications PLC,,EMEA,Scale,2025-03-17,Outbound Sales,9,CSM 031,Active,,75.9
+30089,Willowbrook Software,Fintech,LATAM,Growth,2026-06-15,Paid Ads,35,CSM 002,Active,,63.1
+30090,Meadowbrook Data Services PLC,Software,North America,Scale,2023-11-17,Paid Ads,37,CSM 019,Active,,40.9
+30091,Lakewood Capital Inc.,E-commerce,APAC,Growth,2023-06-19,Paid Ads,19,CSM 036,At Risk,,59.0
+30092,Brookfield Marketing Ltd,Fintech,North America,Starter,2023-04-11,Event,24,CSM 050,Active,,79.1
+30093,Ashford Packaging Group,Education,EMEA,Growth,2025-11-25,Partner Referral,27,CSM 036,Active,,54.9
+30094,Yorkfield Retail Group,Logistics,North America,Enterprise,2023-01-22,Partner Referral,82,CSM 022,Active,,46.3
+30095,Langford Insurance Ltd,Software,APAC,Enterprise,2024-09-22,Outbound Sales,25,CSM 037,Active,,90.3
+30096,Woodland Infrastructure,Healthcare,North America,Scale,2023-02-25,Outbound Sales,67,CSM 007,Active,,40.3
+30097,Crown Point Infrastructure,Healthcare,EMEA,Starter,2026-01-20,Organic Search,42,CSM 009,Active,,45.8
+30098,Clearwater Consumer Products Group,E-commerce,North America,Growth,2026-03-02,Product Hunt,34,CSM 008,At Risk,,44.8
+30099,Crown Point Automotive Group,Healthcare,EMEA,Starter,2023-10-17,Product Hunt,52,CSM 012,Active,,47.9
+30100,Maplewood Industrial Supplies Corporation,,EMEA,Scale,2023-11-07,Organic Search,28,CSM 004,Active,,59.4
+30101,Elmhurst Business Services Corporation,E-commerce,APAC,Starter,2026-05-02,Partner Referral,8,CSM 019,Active,,55.8
+30102,Rosewood Consulting,Software,North America,Starter,2025-05-25,Organic Search,43,CSM 011,Active,,54.3
+30103,Fieldstone Marketing Group,Software,EMEA,Starter,2023-02-11,Organic Search,68,CSM 037,Churned,2024-02-22,49.9
+30104,Aston Security Group,Software,North America,Enterprise,2025-12-16,Partner Referral,50,CSM 004,Active,,43.7
+30105,Longview Data Services Limited,Software,North America,Enterprise,2025-03-12,Organic Search,13,CSM 014,Active,,47.7
+30106,Briarwood Packaging Ltd,Manufacturing,EMEA,Growth,2023-06-29,Organic Search,5,CSM 040,Churned,2025-09-07,66.0
+30107,Dunmore Technology Solutions,Public Sector,North America,Growth,2026-05-07,Organic Search,20,CSM 028,At Risk,,49.3
+30108,Goldcrest Pharmaceuticals,Media,LATAM,Growth,2023-08-28,Outbound Sales,22,CSM 007,Active,,53.2
+30109,Summit Technologies Limited,Media,North America,Scale,2024-10-08,Event,6,CSM 008,Active,,51.5
+30110,Westbridge Energy Group,Software,North America,Growth,2023-02-15,Outbound Sales,3058,CSM 004,Active,,65.7
+30111,Goldcrest Hospitality Inc.,Healthcare,APAC,Enterprise,2024-05-15,Organic Search,14,CSM 043,Active,,28.0
+30112,Penfield Business Services,Healthcare,North America,Scale,2023-03-19,Community,20,CSM 014,Active,,53.3
+30113,Goldcrest Telecommunications,Media,North America,Enterprise,2024-10-18,Partner Referral,31,CSM 016,At Risk,,52.5
+30114,Parkside Engineering Ltd,Professional Services,North America,Growth,2024-06-10,Partner Referral,72,CSM 046,Churned,2025-04-02,78.5
+30115,Beacon Real Estate Limited,,EMEA,Starter,2024-07-13,Organic Search,37,CSM 025,Active,,26.9
+30116,Norwood Foods Group,Public Sector,North America,Starter,2023-09-09,Product Hunt,16,CSM 021,Churned,2026-07-31,34.0
+30117,Beacon Energy Ltd,,North America,Enterprise,2024-05-18,Organic Search,24,CSM 029,Active,,38.2
+30118,Seabrook Technologies Ltd,Logistics,North America,Growth,2025-01-25,Partner Referral,9,CSM 020,Active,,59.9
+30119,Oakridge Telecommunications PLC,Fintech,North America,Scale,2024-04-26,Outbound Sales,22,CSM 016,Active,,57.5
+30120,Bayside Software Limited,Healthcare,APAC,Starter,2025-10-06,Partner Referral,24,CSM 019,Active,,50.5
+30121,Lakeshore Education Group,Professional Services,North America,Growth,2026-05-25,Event,56,CSM 027,Active,,64.5
+30122,Foxhall Manufacturing Group,Fintech,North America,Starter,2023-12-06,Partner Referral,34,CSM 002,Active,,42.8
+30123,Ironwood Manufacturing Inc.,E-commerce,North America,Scale,2026-05-20,Product Hunt,57,CSM 022,Active,,78.0
+30124,Bridgewater Travel Ltd,Software,North America,Growth,2025-05-26,Organic Search,34,CSM 045,Active,,36.3
+30125,Westlake Consulting Ltd,Manufacturing,North America,Starter,2025-10-05,Paid Ads,25,,Active,,51.3
+30126,Summit Real Estate Group,Public Sector,EMEA,Growth,2026-03-25,Community,14,CSM 037,Active,,39.8
+30127,Rosewood Security Group,Education,EMEA,Starter,2025-02-10,Outbound Sales,42,CSM 004,Active,,58.4
+30128,Beacon Consumer Products Limited,Software,North America,Growth,2024-06-27,Partner Referral,81,CSM 022,Active,,43.1
+30129,Yorkfield Technologies,,EMEA,Scale,2023-03-13,Organic Search,32,CSM 038,Active,,63.9
+30130,Woodland Digital Services,Public Sector,EMEA,Starter,2024-02-22,Organic Search,42,CSM 047,Active,,36.9
+30131,Sterling Technology Solutions Ltd,Fintech,APAC,Starter,2023-05-02,Product Hunt,47,CSM 030,Active,,54.6
+30132,Redwood Media Ltd,Software,EMEA,Starter,2024-03-15,Outbound Sales,38,CSM 004,Active,,60.6
+30133,Clearwater Technologies Limited,,North America,Growth,2026-03-21,Organic Search,18,CSM 042,Active,,52.9
+30134,Parkside Technology Solutions Group,Fintech,North America,Growth,2025-09-22,Paid Ads,32,CSM 017,At Risk,,46.7
+30135,Westlake Professional Services,Software,EMEA,Growth,2026-05-13,Outbound Sales,15,CSM 037,Active,,40.6
+30136,Fairview Properties,Software,APAC,Growth,2025-10-12,Outbound Sales,9,CSM 010,Active,,65.9
+30137,Parkside Software Group,Software,North America,Scale,2024-10-23,Partner Referral,13,CSM 050,Active,,46.9
+30138,Evergreen Properties,,North America,Scale,2023-09-14,Partner Referral,24,CSM 050,At Risk,,46.1
+30139,Stonebridge Automotive Ltd,Healthcare,North America,Growth,2023-12-13,Partner Referral,35,CSM 043,Active,,47.0
+30140,Harbourview Technologies Corporation,E-commerce,EMEA,Starter,2024-06-17,Outbound Sales,16,CSM 014,Active,,57.0
+30141,Northfield Engineering,Public Sector,EMEA,Enterprise,2025-06-26,Partner Referral,18,CSM 022,Active,,43.0
+30142,Oakridge Financial Services Ltd,,North America,Scale,2025-09-24,Organic Search,31,,Active,,73.8
+30143,Hawthorne Hospitality Group,Healthcare,APAC,Growth,2023-01-27,Event,32,CSM 035,Active,,61.7
+30144,Newbridge Transport,Education,APAC,Scale,2023-05-02,Paid Ads,15,CSM 032,Active,,46.0
+30145,Windermere Consumer Products Limited,Education,North America,Growth,2023-03-14,Product Hunt,22,CSM 006,Active,,86.9
+30146,Redstone Retail Ltd,Healthcare,EMEA,Enterprise,2024-12-05,Outbound Sales,5,CSM 037,Active,,56.2
+30147,Penfield Financial Services,Software,EMEA,Starter,2026-02-14,Outbound Sales,30,,Active,,45.8
+30148,Aston Retail Corporation,,North America,Growth,2023-11-19,Organic Search,10,,Active,,25.2
+30149,Redwood Trading Group,E-commerce,North America,Scale,2025-12-09,Partner Referral,11,CSM 049,Active,,55.2
+30150,Penfield Security Group,Education,North America,Starter,2025-04-13,Paid Ads,28,,Active,,50.8
+30151,Bayside Healthcare Ltd,Fintech,North America,Starter,2025-04-26,Organic Search,8,CSM 018,Active,,37.5
+30152,Goldcrest Consulting Limited,Software,APAC,Starter,2023-06-18,Paid Ads,28,CSM 026,Active,,56.6
+30153,Redwood Marketing Ltd,Healthcare,APAC,Growth,2026-06-04,Organic Search,23,CSM 038,Active,,26.3
+30154,Meridian Retail Ltd,Media,North America,Scale,2023-12-20,Paid Ads,26,CSM 040,Churned,2025-05-15,47.5
+30155,Willowbrook Building Materials Group,Healthcare,North America,Growth,2023-10-30,Partner Referral,6,CSM 005,Active,,57.7
+30156,Juniper Foods Ltd,Healthcare,North America,Starter,2024-12-01,Outbound Sales,33,CSM 016,Active,,49.0
+30157,Silverline Financial Services Ltd,Fintech,LATAM,Scale,2025-08-02,Product Hunt,7,CSM 041,Active,,77.0
+30158,Lakewood Infrastructure,,North America,Scale,2025-10-19,Outbound Sales,18,CSM 033,Churned,,70.7
+30159,Monarch Transport,Software,EMEA,Scale,2026-03-26,Outbound Sales,15,,Active,,78.7
+30160,Northfield Agriculture PLC,Logistics,EMEA,Growth,2024-04-25,Product Hunt,10,CSM 015,Active,,64.0
+30161,Foxhall Hospitality Inc.,Healthcare,APAC,Growth,2026-03-01,Community,7,CSM 001,Active,,47.9
+30162,Briarwood Digital Services Group,Education,APAC,Starter,2026-06-28,Outbound Sales,18,CSM 030,Active,,46.4
+30163,Crestview Automotive Limited,,North America,Starter,2023-10-15,Organic Search,9,,Active,,50.0
+30164,Westlake Construction Limited,Software,APAC,Enterprise,2024-11-09,Paid Ads,36,CSM 030,Active,,60.0
+30165,Harbourview Manufacturing Inc.,Logistics,EMEA,Starter,2026-06-21,Outbound Sales,32,CSM 027,Active,,57.8
+30166,Parkside Agriculture,Logistics,APAC,Scale,2023-06-09,Partner Referral,29,CSM 019,Active,,38.4
+30167,Alderbrook Industrial Supplies Ltd,Fintech,North America,Starter,2023-10-06,Outbound Sales,30,CSM 014,Active,,49.4
+30168,Glenwood Marketing Corporation,Software,EMEA,Starter,2023-09-20,Community,36,CSM 025,Active,,53.1
+30169,Ashford Agriculture Limited,Education,APAC,Starter,2023-05-24,Community,41,CSM 012,Active,,66.3
+30170,Pinnacle Marketing,Education,EMEA,Starter,2025-01-02,Partner Referral,14,CSM 018,Active,,55.6
+30171,Penfield Trading Group,Media,EMEA,Growth,2023-09-02,Community,4,CSM 026,Active,,45.6
+30172,Lakewood Renewable Energy Group,Logistics,APAC,Starter,2023-09-08,Organic Search,12,CSM 003,Churned,2025-06-30,37.7
+30173,Whitestone Capital,,North America,Growth,2026-02-14,Organic Search,27,CSM 021,At Risk,,44.7
+30174,Redwood Hospitality PLC,E-commerce,APAC,Starter,2024-08-07,Product Hunt,33,CSM 041,Active,,49.8
+30175,Bayside Healthcare,Professional Services,EMEA,Growth,2024-07-21,Paid Ads,37,CSM 021,Active,,67.8
+30176,Juniper Telecommunications Group,Manufacturing,North America,Starter,2026-02-11,Organic Search,8,CSM 043,Churned,,38.4
+30177,Redstone Telecommunications Corporation,Fintech,EMEA,Scale,2024-04-09,Paid Ads,16,CSM 002,Active,,67.2
+30178,Brookfield Marketing Inc.,Professional Services,North America,Growth,2026-04-07,Paid Ads,37,CSM 033,Active,,62.7
+30179,Stonebridge Packaging Group,Software,North America,Growth,2025-06-20,Outbound Sales,37,CSM 050,Active,,59.1
+30180,Elmhurst Automotive,,North America,Growth,2024-01-19,Outbound Sales,10,CSM 008,At Risk,,64.3
+30181,Langford Networks,Professional Services,APAC,Growth,2024-05-10,Outbound Sales,2232,CSM 027,Active,,37.0
+30182,Aston Digital Services Inc.,Manufacturing,APAC,Growth,2025-03-03,Organic Search,20,CSM 034,At Risk,,50.8
+30183,Summit Technology Solutions,Manufacturing,North America,Starter,2025-06-12,Paid Ads,53,CSM 043,Active,,48.9
+30184,Hawthorne Digital Services Inc.,Healthcare,LATAM,Starter,2023-04-23,Organic Search,52,,Active,,81.9
+30185,Stonebridge Consulting Limited,Logistics,North America,Starter,2025-09-03,Partner Referral,13,CSM 018,Active,,51.2
+30186,Springwell Consumer Products Group,Education,North America,Starter,2024-04-05,Paid Ads,10,CSM 034,At Risk,,53.6
+30187,Seabrook Logistics,Healthcare,North America,Starter,2025-11-05,Partner Referral,26,CSM 026,Active,,56.3
+30188,Brighton Automotive Group,Fintech,APAC,Enterprise,2023-05-02,Organic Search,4,CSM 011,Active,,31.3
+30189,Yorkfield Healthcare Ltd,Fintech,North America,Starter,2023-04-29,Partner Referral,1142,CSM 030,Active,,49.9
+30190,Fieldstone Resources,Education,EMEA,Growth,2025-07-06,Organic Search,19,CSM 037,Churned,2026-06-16,55.9
+30191,Beacon Transport Corporation,Manufacturing,North America,Growth,2024-10-16,Product Hunt,41,,Active,,49.0
+30192,Norwood Properties,Fintech,EMEA,Enterprise,2023-03-05,Partner Referral,10,CSM 004,Active,,35.5
+30193,Oakridge Technology Solutions Corporation,Software,LATAM,Starter,2025-12-21,Partner Referral,5,CSM 040,Active,,82.2
+30194,Alderbrook Financial Services Limited,Fintech,EMEA,Starter,2025-03-28,Partner Referral,53,CSM 026,At Risk,,48.3
+30195,Hawthorne Retail Limited,Media,EMEA,Starter,2025-10-26,Partner Referral,6,,Churned,,31.3
+30196,Alderbrook Building Materials Group,Logistics,EMEA,Enterprise,2024-02-18,Outbound Sales,9,CSM 006,Active,,47.9
+30197,Greenfield Financial Services Ltd,E-commerce,LATAM,Starter,2024-03-18,Product Hunt,40,CSM 002,At Risk,,54.2
+30198,Cedarbrook Capital,Media,EMEA,Starter,2024-03-17,Partner Referral,31,CSM 028,Active,,57.0
+30199,Glenwood Marketing Ltd,Fintech,APAC,Scale,2026-05-06,Community,42,CSM 036,Active,,48.8
+30200,Windermere Industrial Supplies Ltd,E-commerce,North America,Starter,2025-03-11,Community,43,CSM 008,Active,,25.1
+30201,Westlake Consulting Limited,Fintech,EMEA,Scale,2023-09-11,Outbound Sales,13,CSM 018,Active,,42.7
+30202,Eastwood Software,Software,EMEA,Scale,2023-04-13,Community,16,CSM 048,Active,,64.3
+30203,Bayside Networks Ltd,E-commerce,APAC,Growth,2025-05-06,Paid Ads,30,CSM 038,Active,,59.0
+30204,Highland Agriculture PLC,Manufacturing,EMEA,Starter,2023-01-14,Community,18,CSM 008,Active,,58.2
+30205,Bayside Energy Ltd,Education,North America,Scale,2023-01-30,Product Hunt,13,CSM 027,Active,,37.9
+30206,Aston Technologies,Software,North America,Growth,2024-02-08,Event,22,CSM 049,Active,,58.6
+30207,Ridgeway Energy,Software,North America,Scale,2024-06-02,Event,43,CSM 023,At Risk,,67.7
+30208,Beacon Healthcare,Logistics,North America,Growth,2026-06-03,Organic Search,15,,At Risk,,54.2
+30209,Elmhurst Engineering Ltd,Fintech,EMEA,Growth,2024-04-22,Partner Referral,7,,Active,,35.3
+30210,Woodland Real Estate Group,,North America,Enterprise,2024-09-15,Outbound Sales,30,CSM 040,Churned,,59.5
+30211,Bridgewater Data Services Corporation,E-commerce,EMEA,Scale,2024-11-19,Paid Ads,25,CSM 045,Churned,,46.3
+30212,Maplewood Consulting Inc.,Education,North America,Starter,2024-07-04,Paid Ads,33,CSM 020,Active,,57.6
+30213,Lakewood Logistics Limited,Software,EMEA,Starter,2025-03-01,Organic Search,12,,Active,,47.7
+30214,Norwood Hospitality Ltd,Manufacturing,EMEA,Starter,2023-01-16,Organic Search,20,CSM 046,Active,,57.6
+30215,Wellington Hospitality Limited,Healthcare,LATAM,Starter,2023-10-07,Organic Search,30,CSM 001,At Risk,,31.5
+30216,Lakeshore Consulting Group,Software,North America,Growth,2025-10-05,Paid Ads,18,CSM 048,Active,,69.8
+30217,Crestline Pharmaceuticals,Software,North America,Starter,2025-02-19,Paid Ads,6,CSM 032,At Risk,,48.7
+30218,Greenfield Engineering,Education,APAC,Growth,2025-05-08,Partner Referral,21,CSM 028,Active,,51.2
+30219,Greenfield Security,Fintech,North America,Scale,2024-11-29,Partner Referral,7,CSM 025,Active,,39.2
+30220,Bayside Professional Services Limited,Professional Services,EMEA,Starter,2025-08-06,Organic Search,8,CSM 030,Active,,50.7
+30221,Penfield Capital Group,Manufacturing,EMEA,Starter,2025-07-28,Partner Referral,68,CSM 048,Active,,68.5
+30222,Beacon Agriculture,Logistics,APAC,Starter,2024-04-07,Paid Ads,65,CSM 037,At Risk,,68.9
+30223,Highland Consulting Inc.,Healthcare,EMEA,Growth,2026-06-18,Outbound Sales,47,CSM 042,Active,,71.4
+30224,Oakridge Infrastructure Inc.,Healthcare,EMEA,Starter,2023-06-04,Product Hunt,12,CSM 046,Active,,44.4
+30225,Oakridge Construction Inc.,Fintech,North America,Starter,2024-01-17,Outbound Sales,19,CSM 034,Active,,37.0
+30226,Westhaven Business Services Ltd,Fintech,North America,Growth,2025-03-17,Partner Referral,23,CSM 042,Active,,58.1
+30227,Pinnacle Travel Ltd,Media,APAC,Starter,2023-04-17,Outbound Sales,37,CSM 014,Active,,47.3
+30228,Ashford Automotive PLC,E-commerce,APAC,Scale,2023-11-27,Event,3,CSM 006,Churned,2025-05-13,68.1
+30229,Harbourview Technology Solutions Limited,Healthcare,North America,Starter,2026-07-13,Organic Search,2,CSM 017,At Risk,,29.3
+30230,Aston Business Services Inc.,Manufacturing,North America,Starter,2025-08-02,Partner Referral,16,CSM 021,Active,,41.5
+30231,Cedarbrook Resources,E-commerce,EMEA,Scale,2025-11-08,Product Hunt,18,,Churned,,50.7
+30232,Eastwood Industrial Supplies Ltd,Software,North America,Growth,2025-01-17,Organic Search,34,CSM 020,Active,,54.6
+30233,Penfield Energy Inc.,Healthcare,EMEA,Growth,2025-11-04,Paid Ads,26,CSM 047,Churned,2026-05-28,56.2
+30234,Redstone Resources Inc.,Media,APAC,Enterprise,2024-11-23,Community,28,,Active,,83.1
+30235,Arbor Infrastructure Ltd,Professional Services,LATAM,Growth,2023-09-23,Partner Referral,68,CSM 023,Churned,2026-06-25,38.3
+30236,Woodland Real Estate,Manufacturing,North America,Scale,2024-01-12,Partner Referral,76,CSM 011,Active,,53.8
+30237,Kingsley Real Estate Group,E-commerce,LATAM,Starter,2024-06-16,Community,20,CSM 002,Active,,68.8
+30238,Redstone Resources PLC,Software,North America,Enterprise,2025-06-24,Paid Ads,10,CSM 011,Active,,49.2
+30239,Ironwood Logistics,Manufacturing,North America,Enterprise,2025-09-13,Partner Referral,20,,Active,,31.9
+30240,Ridgeway Resources,Manufacturing,North America,Starter,2025-07-06,Organic Search,83,CSM 014,Churned,2026-05-08,49.4
+30241,Willowbrook Properties Group,Fintech,EMEA,Growth,2025-09-11,Product Hunt,56,CSM 019,Active,,40.3
+30242,Willowbrook Construction Group,Fintech,North America,Scale,2025-08-29,Community,66,,Active,,47.6
+30243,Bluewater Media,Software,North America,Growth,2023-01-08,Partner Referral,13,CSM 037,Active,,70.3
+30244,Lakeshore Resources Limited,Software,North America,Starter,2023-04-26,Organic Search,40,CSM 013,Churned,2024-10-12,59.1
+30245,Yorkfield Packaging Ltd,E-commerce,EMEA,Growth,2023-09-24,Outbound Sales,68,CSM 003,Active,,62.5
+30246,Crown Point Capital Corporation,Professional Services,APAC,Growth,2025-01-08,Partner Referral,66,,Active,,49.0
+30247,Evergreen Infrastructure Ltd,E-commerce,North America,Scale,2023-06-24,Outbound Sales,23,CSM 045,Active,,53.1
+30248,Bridgewater Renewable Energy Ltd,Education,EMEA,Growth,2024-04-02,Outbound Sales,33,CSM 043,Churned,2025-07-23,65.4
+30249,Hawthorne Hospitality Inc.,Fintech,LATAM,Starter,2025-05-10,Product Hunt,51,CSM 040,Active,,58.8
+30250,Goldcrest Building Materials Ltd,Healthcare,APAC,Growth,2024-10-08,Paid Ads,6,CSM 043,Active,,28.0
+30251,Northfield Energy Group,Fintech,North America,Growth,2023-08-08,Paid Ads,9,CSM 044,Active,,64.4
+30252,Glenwood Manufacturing Ltd,Logistics,EMEA,Scale,2026-02-08,Event,14,CSM 026,Churned,,47.8
+30253,Lakeshore Renewable Energy Limited,Software,EMEA,Scale,2023-05-07,Partner Referral,9,CSM 010,Active,,60.9
+30254,Brookfield Transport Ltd,Fintech,EMEA,Starter,2026-04-18,Outbound Sales,32,CSM 011,Active,,47.2
+30255,Stonebridge Transport Corporation,Manufacturing,APAC,Growth,2024-01-04,Community,22,CSM 009,At Risk,,53.4
+30256,Hawthorne Software,E-commerce,EMEA,Growth,2026-07-22,Product Hunt,30,CSM 017,At Risk,,50.5
+30257,Westbridge Technologies,,EMEA,Enterprise,2023-06-03,Outbound Sales,61,CSM 035,Active,,57.0
+30258,Stonebridge Travel PLC,Education,North America,Growth,2025-09-24,Outbound Sales,13,CSM 030,Churned,,42.9
+30259,Kingsley Packaging Group,Software,North America,Growth,2023-05-11,Event,15,CSM 002,Active,,39.2
+30260,Elmhurst Capital,Healthcare,North America,Starter,2023-05-14,Paid Ads,5,CSM 015,Active,,44.9
+30261,Summit Healthcare Ltd,Education,North America,Growth,2024-07-24,Product Hunt,44,CSM 049,Active,,63.4
+30262,Summit Capital Ltd,Logistics,LATAM,Starter,2025-12-11,Partner Referral,11,CSM 003,Active,,59.2
+30263,Kingsley Consulting,Software,North America,Starter,2026-03-31,Organic Search,68,CSM 045,Active,,61.8
+30264,Fieldstone Consulting,Professional Services,APAC,Enterprise,2024-02-03,Partner Referral,31,CSM 016,Churned,2024-12-28,37.5
+30265,Glenwood Logistics Ltd,Professional Services,North America,Starter,2025-05-26,Product Hunt,19,CSM 024,Active,,55.3
+30266,Bridgewater Industrial Supplies Ltd,Fintech,North America,Scale,2026-06-26,Outbound Sales,23,CSM 003,Active,,60.7
+30267,Bayside Data Services Group,Software,EMEA,Starter,2024-02-04,Partner Referral,17,CSM 010,Active,,54.5
+30268,Evergreen Building Materials Group,Education,EMEA,Enterprise,2026-05-01,Outbound Sales,4,CSM 020,Active,,59.1
+30269,Springwell Technology Solutions Ltd,E-commerce,APAC,Scale,2024-05-04,Organic Search,75,CSM 045,Active,,44.8
+30270,Aston Industrial Supplies Ltd,Manufacturing,EMEA,Scale,2024-11-28,Paid Ads,13,CSM 038,Active,,46.8
+30271,Arbor Digital Services Group,Software,APAC,Growth,2026-03-14,Organic Search,22,CSM 033,Active,,67.6
+30272,Evergreen Infrastructure,Manufacturing,North America,Growth,2023-07-28,Product Hunt,29,CSM 024,Active,,34.8
+30273,Crestline Networks,Education,North America,Starter,2026-05-11,Organic Search,22,CSM 009,Churned,,46.7
+30274,Norwood Packaging Ltd,Software,LATAM,Growth,2024-02-01,Organic Search,38,CSM 007,Active,,53.1
+30275,Parkside Pharmaceuticals Ltd,Fintech,North America,Starter,2025-09-18,Community,42,CSM 001,Churned,,59.7
+30276,Longview Financial Services,Healthcare,EMEA,Starter,2024-07-16,Organic Search,37,CSM 043,Active,,40.8
+30277,Seabrook Resources Ltd,Healthcare,North America,Growth,2023-08-31,Organic Search,21,CSM 009,Active,,26.1
+30278,Fieldstone Media Group,Professional Services,APAC,Growth,2024-03-24,Paid Ads,20,CSM 035,Active,,42.3
+30279,Redwood Distribution,Education,EMEA,Growth,2025-08-12,Product Hunt,23,CSM 039,Active,,54.7
+30280,Parkside Foods Ltd,Manufacturing,LATAM,Growth,2024-02-22,Organic Search,20,CSM 027,Active,,53.8
+30281,Brookfield Renewable Energy Inc.,E-commerce,North America,Starter,2025-12-24,Partner Referral,31,CSM 033,Active,,43.6
+30282,Elmhurst Financial Services Group,Manufacturing,APAC,Starter,2026-02-20,Organic Search,32,CSM 046,Active,,33.5
+30283,Brookfield Software Limited,Manufacturing,North America,Scale,2023-07-16,Partner Referral,17,CSM 018,Churned,2026-07-29,27.7
+30284,Summit Retail Ltd,Professional Services,North America,Growth,2026-02-12,Partner Referral,23,CSM 006,Active,,33.5
+30285,Newbridge Pharmaceuticals,,APAC,Starter,2024-02-11,Paid Ads,2,CSM 020,Active,,56.7
+30286,Dunmore Building Materials,Healthcare,EMEA,Growth,2024-08-14,Paid Ads,7,CSM 016,Active,,51.8
+30287,Brookfield Telecommunications Group,Healthcare,APAC,Enterprise,2025-01-29,Partner Referral,12,CSM 003,At Risk,,48.2
+30288,Ridgeway Logistics Ltd,Software,EMEA,Growth,2025-05-15,Event,12,CSM 025,Active,,59.9
+30289,Greenfield Renewable Energy,E-commerce,LATAM,Scale,2024-06-28,Paid Ads,45,CSM 006,Churned,2026-08-19,42.5
+30290,Glenwood Industrial Supplies,Software,North America,Growth,2023-04-13,Paid Ads,4,CSM 046,Active,,35.6
+30291,Norwood Manufacturing Inc.,Professional Services,LATAM,Growth,2026-01-19,Paid Ads,30,CSM 022,At Risk,,53.5
+30292,Stonebridge Data Services Group,,LATAM,Starter,2025-11-15,Product Hunt,12,CSM 030,Active,,67.1
+30293,Ridgeway Travel,Software,North America,Enterprise,2026-01-01,Product Hunt,38,CSM 022,Active,,44.6
+30294,Bridgewater Telecommunications Corporation,Education,EMEA,Growth,2026-05-12,Partner Referral,4,CSM 019,Churned,,43.3
+30295,Ashford Media,Education,EMEA,Starter,2025-03-09,Outbound Sales,15,CSM 048,Churned,2026-03-22,43.3
+30296,Northfield Media Inc.,,North America,Scale,2026-01-30,Outbound Sales,44,CSM 005,At Risk,,37.2
+30297,Yorkfield Consulting Group,Logistics,EMEA,Scale,2024-08-02,Paid Ads,8,CSM 050,Active,,50.2
+30298,Parkside Properties Ltd,Healthcare,North America,Scale,2024-07-01,Outbound Sales,41,CSM 008,Active,,40.0
+30299,Briarwood Retail Ltd,Manufacturing,EMEA,Starter,2025-04-12,Product Hunt,48,,At Risk,,48.8
+30300,Sterling Construction Ltd,Software,North America,Growth,2023-10-02,Community,11,CSM 005,At Risk,,52.2
+30301,Redstone Medical Services,Professional Services,North America,Growth,2024-10-25,Partner Referral,59,,Active,,58.7
+30302,Dunmore Insurance Limited,Software,North America,Starter,2023-04-21,Partner Referral,6,,Active,,56.7
+30303,Woodland Digital Services Ltd,Public Sector,North America,Growth,2025-11-06,Product Hunt,17,CSM 036,Active,,54.8
+30304,Crestview Consulting Limited,Professional Services,North America,Scale,2023-03-14,Organic Search,39,CSM 049,Active,,53.2
+30305,Parkside Construction Corporation,Education,EMEA,Starter,2024-05-10,Community,27,CSM 045,Churned,2025-08-13,54.9
+30306,Meridian Media Group,Software,LATAM,Growth,2024-08-01,Organic Search,25,CSM 022,Churned,2025-10-05,53.3
+30307,Kensington Telecommunications,Public Sector,North America,Scale,2025-07-10,Outbound Sales,15,CSM 004,Active,,60.3
+30308,Valewood Distribution PLC,Manufacturing,APAC,Growth,2023-04-30,Paid Ads,35,CSM 009,Active,,59.5
+30309,Northfield Transport Inc.,Media,APAC,Starter,2023-09-27,Organic Search,13,CSM 009,Active,,47.9
+30310,Springwell Engineering PLC,Professional Services,EMEA,Starter,2025-03-13,Paid Ads,16,,Active,,20.0
+30311,Kingsley Manufacturing Group,Logistics,EMEA,Enterprise,2024-05-11,Partner Referral,18,CSM 029,Active,,69.9
+30312,Northfield Real Estate Group,Manufacturing,LATAM,Starter,2024-07-19,Organic Search,1504,CSM 002,At Risk,,38.3
+30313,Arbor Construction Group,E-commerce,LATAM,Scale,2026-07-09,Organic Search,19,CSM 021,At Risk,,38.4
+30314,Kingsley Digital Services Inc.,Manufacturing,North America,Scale,2026-02-14,Organic Search,19,CSM 038,Active,,32.9
+30315,Highland Telecommunications,Software,EMEA,Growth,2025-11-24,Outbound Sales,37,CSM 020,Active,,51.2
+30316,Cedarbrook Capital Limited,E-commerce,EMEA,Scale,2023-11-09,Organic Search,13,CSM 034,Active,,76.0
+30317,Woodland Consulting Group,Software,LATAM,Scale,2023-04-25,Outbound Sales,10,CSM 018,Active,,34.5
+30318,Langford Media Limited,Professional Services,APAC,Growth,2026-06-14,Paid Ads,10,CSM 044,Active,,62.9
+30319,Summit Networks Group,Healthcare,EMEA,Scale,2023-06-19,Organic Search,39,CSM 040,Churned,2025-02-03,42.2
+30320,Redwood Professional Services,Fintech,North America,Enterprise,2025-06-18,Partner Referral,72,CSM 017,Active,,52.8
+30321,Parkside Industrial Supplies,Fintech,North America,Starter,2026-06-19,Event,3,CSM 030,Active,,73.3
+30322,Northfield Education Ltd,Software,EMEA,Starter,2025-04-24,Partner Referral,12,CSM 003,Active,,56.8
+30323,Aston Agriculture Group,Software,North America,Starter,2023-08-04,Organic Search,31,,Active,,53.1
+30324,Goldcrest Packaging Ltd,,North America,Growth,2023-07-07,Product Hunt,37,,At Risk,,65.5
+30325,Cedarbrook Transport,Manufacturing,EMEA,Scale,2023-09-19,Product Hunt,32,CSM 039,Active,,44.9
+30326,Kensington Business Services Group,Logistics,LATAM,Growth,2024-07-05,Organic Search,20,CSM 043,Active,,59.2
+30327,Yorkfield Building Materials Limited,Software,LATAM,Growth,2024-04-27,Community,14,CSM 015,Active,,66.5
+30328,Briarwood Business Services Group,Software,North America,Starter,2023-11-15,Partner Referral,19,CSM 038,Active,,11.9
+30329,Willowbrook Industrial Supplies Limited,Public Sector,North America,Enterprise,2023-03-04,Partner Referral,18,CSM 009,Active,,63.2
+30330,Aston Energy Ltd,Software,North America,Scale,2026-06-26,Partner Referral,17,CSM 007,Active,,61.3
+30331,Elmhurst Data Services Ltd,Software,LATAM,Enterprise,2026-02-04,Organic Search,43,CSM 041,Active,,41.9
+30332,Norwood Marketing,,North America,Growth,2025-02-14,Outbound Sales,23,CSM 033,Churned,2026-08-18,32.4
+30333,Clearwater Business Services Group,Software,APAC,Enterprise,2023-09-03,Outbound Sales,2,CSM 010,At Risk,,37.6
+30334,Lakewood Business Services,E-commerce,North America,Scale,2024-11-18,Event,33,,Active,,72.9
+30335,Beacon Renewable Energy Group,Software,North America,Enterprise,2026-04-10,Organic Search,24,CSM 018,At Risk,,60.3
+30336,Oakridge Consumer Products,E-commerce,APAC,Starter,2024-01-16,Organic Search,87,CSM 030,Active,,73.6
+30337,Westlake Security,E-commerce,EMEA,Starter,2024-01-18,Partner Referral,20,CSM 007,Churned,,53.3
+30338,Westhaven Marketing Limited,Software,APAC,Scale,2026-06-28,Organic Search,12,CSM 045,Active,,39.5
+30339,Evergreen Software Group,Education,North America,Scale,2024-01-11,Paid Ads,21,CSM 026,Active,,30.2
+30340,Oakridge Insurance Limited,Manufacturing,North America,Enterprise,2024-09-16,Organic Search,48,CSM 021,Active,,81.1
+30341,Summit Logistics Limited,Software,North America,Growth,2024-11-16,Community,38,CSM 004,Active,,72.4
+30342,Crestview Logistics Ltd,Manufacturing,North America,Growth,2025-03-26,Outbound Sales,23,CSM 028,Churned,,37.4
+30343,Bluewater Software Corporation,Software,North America,Scale,2023-03-04,Outbound Sales,14,CSM 029,Active,,69.7
+30344,Bayside Properties Group,Professional Services,North America,Scale,2024-04-21,Organic Search,24,CSM 005,Churned,2026-08-22,39.4
+30345,Fairview Medical Services Limited,E-commerce,EMEA,Growth,2023-08-11,Organic Search,1,CSM 032,Active,,37.7
+30346,Bayside Industrial Supplies Group,Fintech,APAC,Growth,2024-04-28,Paid Ads,20,CSM 021,Active,,76.9
+30347,Stonebridge Manufacturing Corporation,Logistics,LATAM,Starter,2025-06-23,Organic Search,29,CSM 008,Active,,48.9
+30348,Fairview Transport Ltd,,North America,Growth,2025-04-04,Community,47,CSM 026,Active,,45.9
+30349,Stonebridge Consulting Ltd,Education,APAC,Starter,2025-12-03,Outbound Sales,18,,Active,,54.5
+30350,Clearwater Education Group,Manufacturing,LATAM,Growth,2024-12-02,Community,8,,Active,,56.7
+30351,Crown Point Marketing Corporation,Software,APAC,Starter,2024-02-12,Outbound Sales,9,CSM 025,Churned,2025-01-04,40.1
+30352,Elmhurst Trading,E-commerce,North America,Growth,2023-01-10,Organic Search,107,CSM 037,Active,,52.0
+30353,Whitestone Construction Limited,Professional Services,APAC,Growth,2023-06-27,Organic Search,17,CSM 039,Active,,41.8
+30354,Kingsley Foods Ltd,Logistics,North America,Scale,2024-04-11,Paid Ads,13,CSM 032,Active,,40.9
+30355,Summit Digital Services Inc.,Healthcare,North America,Starter,2024-12-28,Organic Search,17,CSM 007,At Risk,,48.8
+30356,Valewood Hospitality,Fintech,North America,Growth,2026-02-27,Event,20,CSM 044,Active,,51.8
+30357,Eastwood Logistics Ltd,Software,EMEA,Growth,2023-09-07,Organic Search,7,CSM 026,Active,,47.0
+30358,Oakridge Trading Limited,Manufacturing,EMEA,Starter,2024-02-19,Organic Search,68,CSM 046,Churned,2025-03-20,44.8
+30359,Briarwood Renewable Energy,Software,EMEA,Starter,2023-04-13,Outbound Sales,13,CSM 034,Active,,60.4
+30360,Fairview Software Group,Fintech,APAC,Starter,2024-05-06,Event,11,CSM 049,Churned,2026-09-25,47.2
+30361,Fairview Software Limited,Healthcare,LATAM,Enterprise,2023-09-16,Outbound Sales,24,,Active,,40.1
+30362,Springwell Real Estate Group,Manufacturing,LATAM,Starter,2024-12-15,Partner Referral,11,CSM 039,Churned,,56.6
+30363,Meridian Transport,Fintech,LATAM,Growth,2023-04-27,Event,13,CSM 050,Active,,42.5
+30364,Willowbrook Retail Limited,Software,North America,Starter,2023-06-10,Paid Ads,2,CSM 001,Active,,47.4
+30365,Redwood Transport Group,Software,North America,Growth,2024-02-25,Organic Search,48,,Churned,2026-10-23,40.3
+30366,Ridgeway Infrastructure Group,E-commerce,North America,Starter,2023-03-08,Organic Search,36,CSM 028,Active,,52.9
+30367,Arbor Retail Ltd,Software,APAC,Enterprise,2024-08-08,Outbound Sales,5,CSM 026,Active,,37.0
+30368,Highland Telecommunications Corporation,Manufacturing,EMEA,Growth,2025-05-27,Product Hunt,10,CSM 019,Active,,38.4
+30369,Aston Capital Ltd,Fintech,North America,Scale,2024-10-20,Partner Referral,36,CSM 024,Churned,2026-06-16,57.8
+30370,Redwood Agriculture PLC,Logistics,APAC,Growth,2025-08-25,Organic Search,30,CSM 034,Active,,36.2
+30371,Bluewater Insurance Corporation,Manufacturing,LATAM,Enterprise,2026-03-16,Community,41,CSM 017,Churned,,34.5
+30372,Cedarbrook Data Services Limited,Software,EMEA,Starter,2026-04-05,Organic Search,22,CSM 026,Active,,72.8
+30373,Briarwood Technology Solutions,Manufacturing,EMEA,Starter,2025-08-19,Organic Search,19,CSM 044,Churned,,61.4
+30374,Westbridge Financial Services Inc.,Media,EMEA,Starter,2025-11-23,Community,64,CSM 047,Active,,56.4
+30375,Ridgeway Data Services,Software,North America,Growth,2024-06-04,Product Hunt,17,,Active,,49.7
+30376,Foxhall Technologies Limited,Software,North America,Starter,2023-01-26,Paid Ads,16,,Churned,2026-01-22,44.2
+30377,Redwood Capital PLC,Software,APAC,Starter,2025-06-30,Paid Ads,58,CSM 045,Active,,40.0
+30378,Penfield Technologies,Healthcare,APAC,Enterprise,2024-07-11,Event,8,CSM 050,Active,,58.2
+30379,Longview Manufacturing Group,E-commerce,EMEA,Growth,2024-01-11,Partner Referral,15,CSM 043,At Risk,,34.1
+30380,Aston Hospitality Ltd,Software,EMEA,Growth,2023-06-18,Organic Search,27,CSM 032,Active,,42.0
+30381,Silverline Pharmaceuticals Ltd,Manufacturing,EMEA,Scale,2023-09-21,Paid Ads,26,CSM 031,Active,,51.0
+30382,Longview Networks,Professional Services,LATAM,Starter,2026-06-06,Organic Search,29,CSM 024,Active,,48.4
+30383,Crown Point Agriculture Inc.,Software,APAC,Starter,2023-04-07,Outbound Sales,41,CSM 006,Active,,65.8
+30384,Bayside Professional Services PLC,Education,EMEA,Starter,2024-05-18,Outbound Sales,5,CSM 047,Active,,59.7
+30385,Parkside Resources Corporation,E-commerce,North America,Starter,2024-08-03,Partner Referral,17,CSM 012,Active,,59.0
+30386,Longview Retail Group,Media,EMEA,Starter,2023-06-21,Partner Referral,37,CSM 014,Active,,56.2
+30387,Bridgewater Networks Group,Manufacturing,North America,Starter,2025-11-14,Outbound Sales,53,CSM 024,Active,,55.2
+30388,Dunmore Automotive Ltd,Professional Services,APAC,Starter,2023-01-29,Paid Ads,19,CSM 040,Active,,32.7
+30389,Meridian Logistics Ltd,Fintech,North America,Scale,2023-11-09,Paid Ads,20,CSM 005,At Risk,,59.9
+30390,Redwood Business Services Corporation,Healthcare,LATAM,Starter,2025-10-01,Paid Ads,24,CSM 010,Active,,49.0
+30391,Ashford Telecommunications Limited,Healthcare,North America,Growth,2025-04-06,Paid Ads,13,CSM 017,Active,,49.0
+30392,Cedarbrook Healthcare Inc.,Public Sector,EMEA,Scale,2026-07-22,Product Hunt,2,CSM 030,Active,,56.2
+30393,Westbridge Education,Healthcare,EMEA,Starter,2026-03-21,Organic Search,12,CSM 037,Active,,52.0
+30394,Woodland Education Ltd,Software,APAC,Enterprise,2024-03-11,Product Hunt,38,CSM 009,Active,,46.8
+30395,Brighton Travel Ltd,Software,EMEA,Starter,2023-05-12,Organic Search,20,CSM 025,Churned,2024-05-27,51.4
+30396,Brookfield Building Materials,E-commerce,North America,Starter,2024-05-31,Partner Referral,22,CSM 010,Active,,48.5
+30397,Ashford Transport,E-commerce,EMEA,Starter,2023-03-31,Product Hunt,30,CSM 013,Active,,60.3
+30398,Greenfield Packaging Limited,Public Sector,North America,Growth,2023-08-01,Product Hunt,31,CSM 019,Active,,47.5
+30399,Brookfield Professional Services Group,Education,APAC,Starter,2024-12-28,Partner Referral,2,CSM 043,At Risk,,45.1
+30400,Kensington Technology Solutions Inc.,Media,North America,Starter,2024-04-12,Organic Search,15,CSM 006,Active,,69.1
+30401,Crestline Travel Limited,Software,North America,Growth,2024-10-27,Paid Ads,6,CSM 047,Active,,63.1
+30402,Juniper Business Services PLC,Software,EMEA,Starter,2026-01-18,Event,2,CSM 010,Active,,49.0
+30403,Cavendish Retail Group,Manufacturing,North America,Enterprise,2026-03-27,Outbound Sales,59,CSM 033,Active,,73.8
+30404,Pinnacle Hospitality Limited,Healthcare,North America,Starter,2024-10-31,Outbound Sales,21,CSM 011,Active,,48.8
+30405,Valewood Digital Services Group,Software,EMEA,Scale,2024-08-24,Paid Ads,9,CSM 008,Active,,42.6
+30406,Springwell Marketing PLC,Public Sector,North America,Growth,2024-03-09,Outbound Sales,16,CSM 033,Active,,36.5
+30407,Monarch Travel Ltd,Fintech,APAC,Growth,2026-05-23,Organic Search,4,CSM 016,Active,,67.0
+30408,Oakridge Security Group,Media,EMEA,Growth,2025-12-21,Outbound Sales,32,CSM 047,At Risk,,38.9
+30409,Dunmore Medical Services,Fintech,North America,Growth,2024-09-27,Outbound Sales,8,CSM 029,Active,,62.1
+30410,Seabrook Properties Corporation,Manufacturing,APAC,Growth,2023-11-10,Outbound Sales,38,CSM 033,Churned,2026-05-11,27.6
+30411,Crown Point Hospitality Limited,Logistics,EMEA,Starter,2023-01-24,Outbound Sales,41,CSM 030,Active,,38.4
+30412,Juniper Infrastructure,Logistics,EMEA,Growth,2024-11-27,Outbound Sales,11,CSM 048,Active,,61.8
+30413,Elmhurst Security Inc.,Software,EMEA,Scale,2023-12-26,Partner Referral,21,CSM 013,Active,,67.0
+30414,Kensington Infrastructure Limited,,EMEA,Enterprise,2024-08-23,Community,5,,Active,,42.8
+30415,Fairview Trading,E-commerce,North America,Growth,2024-10-17,Partner Referral,41,CSM 043,Active,,44.8
+30416,Cedarbrook Media,Fintech,EMEA,Scale,2025-03-26,Event,24,CSM 050,Active,,57.2
+30417,Windermere Marketing Group,Public Sector,EMEA,Starter,2023-08-14,Paid Ads,1,,Active,,59.2
+30418,Alderbrook Building Materials Ltd,E-commerce,EMEA,Starter,2024-07-03,Community,13,,Churned,2026-01-05,51.9
+30419,Penfield Trading,,APAC,Starter,2025-01-23,Event,73,CSM 042,At Risk,,13.6
+30420,Bayside Packaging Limited,Manufacturing,EMEA,Growth,2025-11-03,Outbound Sales,17,CSM 036,Active,,66.1
+30421,Beacon Trading Ltd,Manufacturing,North America,Scale,2023-04-23,Organic Search,14,CSM 005,Active,,56.5
+30422,Glenwood Travel PLC,Logistics,EMEA,Scale,2023-02-21,Organic Search,32,CSM 042,Active,,59.8
+30423,Crown Point Networks,Software,LATAM,Growth,2025-10-31,Organic Search,37,CSM 032,Active,,47.9
+30424,Crown Point Foods Limited,Fintech,North America,Growth,2026-04-11,Organic Search,21,CSM 039,Active,,54.3
+30425,Kensington Distribution Limited,Fintech,LATAM,Enterprise,2024-12-05,Paid Ads,20,,Active,,62.7
+30426,Crestline Distribution,Education,LATAM,Growth,2026-06-02,Outbound Sales,46,CSM 045,Active,,64.1
+30427,Seabrook Engineering Ltd,Media,North America,Growth,2024-11-05,Partner Referral,7,CSM 030,At Risk,,36.2
+30428,Brookfield Professional Services,Software,North America,Enterprise,2024-08-28,Organic Search,100,CSM 006,Active,,44.8
+30429,Harbourview Foods Ltd,Logistics,APAC,Growth,2025-08-21,Organic Search,19,CSM 043,Active,,58.2
+30430,Evergreen Properties Ltd,Healthcare,APAC,Starter,2024-02-09,Organic Search,35,CSM 002,Active,,59.9
+30431,Whitestone Manufacturing Group,Fintech,North America,Growth,2026-03-04,Organic Search,5,CSM 003,Active,,56.3
+30432,Maplewood Real Estate Group,Healthcare,North America,Starter,2025-03-15,Organic Search,50,CSM 024,Active,,46.5
+30433,Windermere Engineering Group,Education,APAC,Starter,2025-02-28,Product Hunt,14,CSM 004,Active,,50.4
+30434,Yorkfield Pharmaceuticals Limited,Logistics,EMEA,Enterprise,2023-09-02,Event,87,CSM 021,At Risk,,51.0
+30435,Crown Point Renewable Energy Inc.,Professional Services,APAC,Starter,2025-04-26,Organic Search,35,CSM 037,Active,,58.0
+30436,Elmhurst Consulting Group,,EMEA,Starter,2025-04-04,Outbound Sales,14,CSM 038,Active,,69.1
+30437,Langford Logistics,Fintech,North America,Growth,2026-05-04,Outbound Sales,26,CSM 026,Active,,67.4
+30438,Foxhall Consulting Ltd,Professional Services,North America,Growth,2024-04-14,Partner Referral,23,CSM 011,Active,,42.2
+30439,Highland Engineering Ltd,Software,LATAM,Starter,2023-09-23,Product Hunt,5,CSM 008,Active,,48.7
+30440,Lakewood Data Services,Software,APAC,Starter,2026-03-15,Outbound Sales,46,,Active,,52.5
+30441,Lakeshore Pharmaceuticals,E-commerce,EMEA,Scale,2024-12-21,Outbound Sales,2,CSM 006,Active,,53.2
+30442,Longview Manufacturing Corporation,Fintech,EMEA,Enterprise,2026-07-20,Partner Referral,20,CSM 033,Active,,53.8
+30443,Eastwood Resources Ltd,Fintech,North America,Enterprise,2025-05-09,Partner Referral,19,CSM 005,Active,,44.0
+30444,Brookfield Distribution Limited,Fintech,LATAM,Growth,2025-06-02,Event,8,CSM 029,Churned,,46.4
+30445,Yorkfield Properties Inc.,E-commerce,EMEA,Growth,2025-11-23,Community,31,CSM 045,Churned,,53.4
+30446,Lakeshore Hospitality,E-commerce,LATAM,Starter,2024-08-30,Partner Referral,62,CSM 041,Active,,66.8
+30447,Greenfield Construction,Manufacturing,EMEA,Enterprise,2024-02-28,Organic Search,36,CSM 046,Active,,70.2
+30448,Riverside Technology Solutions,E-commerce,EMEA,Starter,2024-06-18,Outbound Sales,45,,Active,,43.3
+30449,Eastwood Packaging,Software,EMEA,Scale,2023-04-25,Product Hunt,29,CSM 008,Active,,31.5
+30450,Hawthorne Building Materials Limited,Fintech,EMEA,Enterprise,2023-11-11,Paid Ads,12,CSM 027,At Risk,,47.0
+30451,Maplewood Education Group,Logistics,North America,Growth,2023-05-07,Organic Search,8,CSM 001,Active,,33.1
+30452,Westbridge Hospitality Ltd,Healthcare,EMEA,Scale,2023-03-15,Outbound Sales,20,,Active,,32.7
+30453,Crown Point Building Materials Ltd,Logistics,APAC,Scale,2023-06-11,Outbound Sales,33,CSM 049,Active,,59.9
+30454,Whitestone Travel,Public Sector,North America,Growth,2024-09-20,Organic Search,39,CSM 018,Active,,60.1
+30455,Meridian Data Services Group,E-commerce,North America,Starter,2026-01-23,Organic Search,33,CSM 037,Active,,58.2
+30456,Brookfield Digital Services Ltd,Healthcare,North America,Growth,2024-11-23,Organic Search,17,CSM 001,Active,,57.2
+30457,Brookfield Telecommunications Corporation,Software,EMEA,Growth,2023-04-18,Partner Referral,3,CSM 034,Active,,59.1
+30458,Glenwood Industrial Supplies Limited,E-commerce,EMEA,Starter,2024-07-03,Partner Referral,27,CSM 008,Active,,66.6
+30459,Springwell Building Materials Group,E-commerce,North America,Starter,2026-07-14,Community,25,CSM 039,Active,,63.1
+30460,Westlake Manufacturing Ltd,Fintech,North America,Starter,2025-01-18,Event,3,CSM 013,Active,,60.4
+30461,Seabrook Media Group,Manufacturing,North America,Scale,2024-01-12,Event,25,CSM 032,Active,,75.2
+30462,Glenwood Automotive,E-commerce,APAC,Starter,2024-10-29,Community,6,CSM 044,Active,,53.5
+30463,Parkside Pharmaceuticals,Software,APAC,Scale,2024-03-09,Outbound Sales,11,CSM 026,Active,,48.7
+30464,Dunmore Telecommunications Ltd,Software,EMEA,Scale,2025-06-16,Paid Ads,32,CSM 019,Active,,33.3
+30465,Dunmore Industrial Supplies,Fintech,North America,Enterprise,2023-02-24,Outbound Sales,46,CSM 044,Churned,2024-03-31,27.0
+30466,Foxhall Real Estate Ltd,Software,APAC,Enterprise,2023-01-25,Organic Search,62,CSM 049,At Risk,,35.0
+30467,Westhaven Insurance Limited,Professional Services,EMEA,Scale,2025-09-28,Outbound Sales,9,CSM 031,Active,,59.9
+30468,Windermere Business Services,Software,North America,Growth,2025-07-31,Paid Ads,20,CSM 042,Active,,54.7
+30469,Crestview Networks Group,Manufacturing,EMEA,Growth,2023-05-27,Event,36,CSM 034,Active,,36.2
+30470,Highland Transport Inc.,Fintech,North America,Scale,2023-08-27,Outbound Sales,54,CSM 013,Churned,2025-07-24,48.4
+30471,Windermere Capital,Software,EMEA,Growth,2026-02-28,Partner Referral,15,CSM 014,Churned,,39.3
+30472,Woodland Packaging Group,Software,North America,Growth,2025-07-25,Organic Search,11,,At Risk,,61.0
+30473,Hawthorne Financial Services,Fintech,APAC,Starter,2025-05-15,Organic Search,8,CSM 015,Churned,2026-05-22,56.4
+30474,Woodland Technology Solutions Ltd,E-commerce,LATAM,Starter,2023-09-21,Community,17,,Active,,59.1
+30475,Lakeshore Telecommunications,Software,APAC,Scale,2023-05-20,Outbound Sales,49,CSM 032,Active,,53.9
+30476,Ridgeway Packaging Group,Healthcare,LATAM,Growth,2025-12-27,Event,44,,Active,,44.2
+30477,Ridgeway Pharmaceuticals Ltd,Professional Services,APAC,Enterprise,2026-01-21,Outbound Sales,2,CSM 037,Active,,68.0
+30478,Elmhurst Manufacturing,Healthcare,EMEA,Enterprise,2023-12-30,Partner Referral,26,CSM 022,Active,,41.4
+30479,Meridian Packaging Ltd,Media,APAC,Starter,2026-02-20,Paid Ads,81,CSM 046,Active,,57.5
+30480,Willowbrook Education,Professional Services,APAC,Growth,2026-06-22,Event,21,CSM 015,Active,,66.5
+30481,Juniper Engineering,Software,EMEA,Growth,2025-04-08,Paid Ads,25,,Active,,41.9
+30482,Cedarbrook Trading Corporation,Media,North America,Starter,2023-07-30,Organic Search,38,CSM 025,Churned,2024-05-29,39.2
+30483,Whitestone Distribution Limited,Fintech,LATAM,Starter,2025-02-27,Outbound Sales,38,CSM 015,Active,,62.1
+30484,Fairview Capital Ltd,Software,APAC,Growth,2025-07-31,Community,53,CSM 012,Active,,57.3
+30485,Glenwood Hospitality Ltd,E-commerce,EMEA,Growth,2024-11-29,Event,23,,Active,,75.2
+30486,Brighton Retail Group,Manufacturing,North America,Starter,2023-07-24,Outbound Sales,42,,Active,,50.4
+30487,Hawthorne Agriculture Corporation,Software,North America,Growth,2023-10-18,Paid Ads,59,CSM 024,Active,,77.2
+30488,Parkside Security Group,Healthcare,APAC,Growth,2023-03-03,Organic Search,13,CSM 032,Active,,40.3
+30489,Ironwood Technologies,Logistics,APAC,Scale,2024-08-03,Community,41,CSM 005,Active,,44.5
+30490,Foxhall Capital Inc.,Fintech,APAC,Starter,2024-08-14,Community,48,CSM 004,Churned,2025-08-06,63.6
+30491,Evergreen Foods Ltd,Healthcare,North America,Enterprise,2023-11-08,Community,8,CSM 040,Active,,49.8
+30492,Pinnacle Automotive,Healthcare,North America,Scale,2025-10-10,Product Hunt,18,CSM 032,Churned,,48.0
+30493,Fieldstone Networks,Software,EMEA,Starter,2025-06-03,Partner Referral,16,CSM 011,Active,,54.4
+30494,Summit Resources,Software,LATAM,Scale,2026-03-21,Community,103,CSM 048,Active,,41.9
+30495,Rosewood Financial Services Group,Media,LATAM,Growth,2025-05-17,Outbound Sales,11,CSM 008,Churned,,53.3
+30496,Yorkfield Marketing Corporation,E-commerce,LATAM,Growth,2026-01-19,Organic Search,25,,Active,,43.9
+30497,Hawthorne Data Services PLC,Manufacturing,APAC,Scale,2025-05-16,Partner Referral,43,,Active,,33.1
+30498,Highland Resources Group,Software,APAC,Enterprise,2024-05-30,Outbound Sales,37,CSM 050,Churned,2025-05-11,40.8
+30499,Hawthorne Renewable Energy Inc.,Manufacturing,North America,Enterprise,2023-01-08,Outbound Sales,10,,Active,,35.3
+30500,Yorkfield Education,Fintech,North America,Growth,2023-04-15,Organic Search,16,CSM 009,Active,,43.4
+30501,Westhaven Travel Ltd,Fintech,EMEA,Starter,2023-12-31,Organic Search,34,CSM 047,Churned,2026-10-06,35.8
+30502,Willowbrook Trading,Manufacturing,North America,Scale,2024-12-21,Partner Referral,10,,Active,,70.8
+30503,Northfield Trading Inc.,E-commerce,APAC,Scale,2026-07-02,Organic Search,46,CSM 032,Active,,42.7
+30504,Crestline Technology Solutions Corporation,E-commerce,EMEA,Growth,2026-01-15,Organic Search,18,CSM 044,Active,,71.1
+30505,Kensington Digital Services Ltd,Fintech,APAC,Starter,2024-11-28,Product Hunt,81,CSM 050,Active,,68.6
+30506,Dunmore Travel,Education,EMEA,Scale,2025-02-26,Outbound Sales,29,CSM 003,Active,,69.5
+30507,Sterling Marketing Ltd,Software,LATAM,Growth,2024-07-08,Organic Search,7,CSM 017,Active,,56.7
+30508,Kingsley Engineering Group,Software,APAC,Growth,2023-05-04,Partner Referral,12,CSM 009,Active,,29.4
+30509,Elmhurst Transport,Healthcare,North America,Enterprise,2023-08-30,Organic Search,34,CSM 043,Active,,67.1
+30510,Glenwood Properties Ltd,Software,North America,Scale,2025-05-15,Paid Ads,18,CSM 008,Churned,,46.2
+30511,Clearwater Industrial Supplies Corporation,Fintech,LATAM,Scale,2023-09-17,Organic Search,20,CSM 035,Active,,61.6
+30512,Willowbrook Insurance,Public Sector,North America,Scale,2026-03-28,Paid Ads,11,CSM 024,Active,,47.5
+30513,Brighton Industrial Supplies Corporation,Professional Services,EMEA,Growth,2023-02-04,Organic Search,64,CSM 008,Churned,2024-05-28,58.7
+30514,Riverside Infrastructure Inc.,Fintech,EMEA,Growth,2024-08-12,Organic Search,27,CSM 035,Churned,2025-09-16,39.7
+30515,Ashford Real Estate Inc.,Fintech,North America,Scale,2025-09-11,Product Hunt,14,CSM 033,Active,,31.7
+30516,Hawthorne Insurance,Professional Services,EMEA,Scale,2025-10-12,Partner Referral,8,CSM 037,Churned,,52.3
+30517,Longview Building Materials,E-commerce,LATAM,Scale,2026-03-31,Outbound Sales,47,CSM 022,Active,,47.6
+30518,Cedarbrook Professional Services,Media,APAC,Growth,2025-10-06,Paid Ads,90,CSM 003,Active,,47.3
+30519,Fairview Telecommunications,Fintech,EMEA,Starter,2024-03-03,Organic Search,8,CSM 027,Active,,36.8
+30520,Bridgewater Consumer Products,Fintech,North America,Starter,2025-03-21,Paid Ads,3,,At Risk,,48.0
+30521,Fieldstone Renewable Energy Group,Software,North America,Growth,2025-08-17,Product Hunt,22,CSM 034,Active,,63.6
+30522,Greenfield Consumer Products Limited,Fintech,North America,Enterprise,2024-03-13,Paid Ads,52,CSM 019,Active,,50.5
+30523,Foxhall Consulting,Healthcare,North America,Scale,2024-06-17,Product Hunt,12,CSM 011,Active,,49.1
+30524,Ironwood Construction,Manufacturing,EMEA,Growth,2023-09-21,Organic Search,32,CSM 020,Active,,39.5
+30525,Northfield Marketing Limited,Fintech,EMEA,Enterprise,2023-09-08,Outbound Sales,17,CSM 043,Active,,82.5
+30526,Kingsley Pharmaceuticals Group,Fintech,LATAM,Starter,2025-11-05,Outbound Sales,39,,Active,,45.6
+30527,Cavendish Building Materials Ltd,Healthcare,North America,Growth,2023-06-08,Paid Ads,11,CSM 015,Active,,45.0
+30528,Willowbrook Resources Limited,Healthcare,EMEA,Scale,2023-05-17,Organic Search,25,CSM 035,Active,,50.7
+30529,Juniper Construction Limited,Healthcare,EMEA,Growth,2023-10-09,Organic Search,15,CSM 041,Active,,55.9
+30530,Arbor Telecommunications Ltd,Healthcare,North America,Growth,2025-08-14,Product Hunt,25,CSM 015,Active,,42.7
+30531,Summit Renewable Energy Inc.,Software,North America,Starter,2024-05-20,Paid Ads,93,,Churned,2026-08-20,56.7
+30532,Fairview Industrial Supplies,Professional Services,APAC,Growth,2023-03-01,Partner Referral,36,CSM 042,Active,,57.6
+30533,Bayside Distribution Ltd,E-commerce,EMEA,Scale,2023-11-24,Organic Search,17,CSM 043,Active,,38.1
+30534,Maplewood Hospitality Ltd,E-commerce,LATAM,Starter,2025-03-11,Community,83,CSM 007,Active,,54.7
+30535,Valewood Education Group,,EMEA,Scale,2023-04-10,Organic Search,42,CSM 023,Active,,46.9
+30536,Valewood Business Services,Fintech,LATAM,Scale,2023-06-04,Organic Search,47,CSM 019,Active,,41.7
+30537,Crown Point Education Limited,Software,APAC,Starter,2023-11-06,Organic Search,24,CSM 039,Churned,2026-02-03,53.1
+30538,Whitestone Construction,Healthcare,North America,Enterprise,2023-01-05,Paid Ads,10,CSM 034,Churned,2026-03-30,39.2
+30539,Evergreen Construction Limited,Media,North America,Starter,2024-11-11,Partner Referral,23,CSM 006,Active,,47.0
+30540,Westlake Marketing Limited,Professional Services,North America,Scale,2023-07-14,Partner Referral,14,,At Risk,,46.0
+30541,Monarch Trading Group,Media,North America,Scale,2024-03-13,Organic Search,9,CSM 047,At Risk,,63.6
+30542,Harbourview Media Ltd,Manufacturing,North America,Growth,2024-12-12,Organic Search,54,CSM 021,Active,,38.0
+30543,Brookfield Infrastructure Ltd,Manufacturing,APAC,Starter,2026-02-09,Partner Referral,3,CSM 039,Churned,2026-08-22,48.5
+30544,Wellington Engineering Ltd,,North America,Scale,2024-04-18,Organic Search,17,CSM 022,Active,,62.9
+30545,Willowbrook Data Services Group,Professional Services,LATAM,Scale,2026-01-15,Outbound Sales,32,CSM 026,Active,,54.0
+30546,Westbridge Engineering Group,Software,North America,Starter,2026-05-10,Paid Ads,21,CSM 029,Active,,43.5
+30547,Crestview Consulting Inc.,Healthcare,North America,Starter,2025-09-22,Product Hunt,23,CSM 021,Active,,58.1
+30548,Lakeshore Technologies,Manufacturing,North America,Growth,2026-03-28,Organic Search,24,CSM 001,Active,,58.1
+30549,Yorkfield Insurance Group,Healthcare,North America,Enterprise,2024-11-30,Outbound Sales,98,CSM 049,Churned,2026-07-21,55.7
+30550,Riverside Security Corporation,Manufacturing,APAC,Growth,2023-02-27,Paid Ads,14,CSM 020,Active,,47.2
+30551,Foxhall Trading Ltd,Fintech,EMEA,Enterprise,2023-07-16,Organic Search,9,CSM 020,Active,,46.3
+30552,Arbor Data Services Limited,Healthcare,EMEA,Starter,2025-07-28,Outbound Sales,21,CSM 019,Active,,64.2
+30553,Monarch Insurance Group,Fintech,APAC,Enterprise,2023-07-29,Organic Search,37,CSM 029,At Risk,,57.5
+30554,Yorkfield Data Services,Professional Services,APAC,Starter,2026-05-31,Organic Search,14,CSM 034,Active,,51.7
+30555,Longview Marketing,Software,LATAM,Growth,2024-07-15,Outbound Sales,999,CSM 047,Active,,50.4
+30556,Goldcrest Resources Inc.,,EMEA,Scale,2025-08-18,Outbound Sales,15,CSM 017,Active,,32.3
+30557,Beacon Building Materials,Software,North America,Scale,2023-09-20,Partner Referral,2,CSM 030,Churned,2024-06-03,39.5
+30558,Seabrook Infrastructure,Logistics,North America,Growth,2024-01-28,Paid Ads,10,CSM 034,Active,,73.0
+30559,Hawthorne Properties Group,E-commerce,North America,Starter,2026-02-05,Event,31,CSM 007,Active,,38.8
+30560,Riverside Financial Services Ltd,E-commerce,APAC,Starter,2023-05-28,Organic Search,45,CSM 013,Active,,63.8
+30561,Meadowbrook Retail Ltd,Manufacturing,APAC,Growth,2023-07-07,Outbound Sales,48,CSM 035,Active,,41.6
+30562,Springwell Foods,Software,EMEA,Scale,2024-11-25,Organic Search,30,CSM 036,Active,,38.8
+30563,Stonebridge Building Materials Corporation,Professional Services,LATAM,Enterprise,2023-04-21,Paid Ads,13,CSM 037,Active,,63.2
+30564,Ashford Technologies Limited,E-commerce,APAC,Starter,2023-09-16,Organic Search,37,CSM 006,Active,,34.0
+30565,Highland Packaging Group,Media,APAC,Scale,2025-10-01,Paid Ads,39,CSM 043,Active,,54.0
+30566,Willowbrook Energy,Public Sector,EMEA,Starter,2026-06-22,Outbound Sales,16,CSM 040,Active,,48.8
+30567,Eastwood Medical Services Group,E-commerce,APAC,Growth,2025-11-15,Organic Search,22,CSM 025,Active,,44.9
+30568,Springwell Properties,Professional Services,EMEA,Scale,2025-09-05,Partner Referral,22,,Active,,59.3
+30569,Stonebridge Insurance Group,Manufacturing,North America,Growth,2024-06-22,Outbound Sales,42,CSM 013,Active,,49.4
+30570,Bridgewater Telecommunications Inc.,Fintech,North America,Growth,2026-04-08,Paid Ads,45,CSM 043,Active,,72.5
+30571,Langford Real Estate Ltd,Healthcare,LATAM,Growth,2026-01-27,Paid Ads,61,CSM 027,Active,,73.6
+30572,Summit Financial Services Ltd,Healthcare,North America,Scale,2025-08-14,Paid Ads,39,CSM 014,Active,,55.1
+30573,Fieldstone Agriculture PLC,Logistics,LATAM,Scale,2023-06-25,Partner Referral,26,CSM 033,Churned,2025-08-03,64.6
+30574,Bluewater Logistics Group,Fintech,North America,Starter,2025-07-14,Organic Search,72,CSM 033,Active,,40.1
+30575,Goldcrest Travel Group,Software,LATAM,Scale,2025-10-27,Paid Ads,34,CSM 042,Active,,29.6
+30576,Alderbrook Energy Ltd,Fintech,North America,Growth,2025-05-28,Organic Search,8,CSM 016,Active,,56.1
+30577,Newbridge Data Services,Media,EMEA,Scale,2026-06-10,Organic Search,16,,Active,,61.2
+30578,Foxhall Foods Ltd,Software,North America,Scale,2023-04-22,Product Hunt,22,,Active,,56.3
+30579,Lakeshore Pharmaceuticals Group,Manufacturing,North America,Starter,2026-01-04,Product Hunt,12,CSM 024,Active,,45.4
+30580,Fieldstone Insurance Ltd,Professional Services,North America,Enterprise,2024-06-30,Partner Referral,16,CSM 010,Active,,36.8
+30581,Clearwater Agriculture Corporation,Software,EMEA,Scale,2026-01-29,Organic Search,55,CSM 017,Active,,73.4
+30582,Kingsley Technology Solutions,E-commerce,EMEA,Scale,2023-08-28,Outbound Sales,13,CSM 046,Active,,74.2
+30583,Woodland Medical Services,Software,EMEA,Growth,2025-02-28,Outbound Sales,21,CSM 038,Active,,36.8
+30584,Northfield Properties,E-commerce,EMEA,Scale,2024-09-12,Community,26,CSM 041,Churned,2026-05-24,54.1
+30585,Briarwood Trading Ltd,E-commerce,EMEA,Starter,2024-09-30,Paid Ads,1131,CSM 046,Churned,,37.3
+30586,Seabrook Education Ltd,Healthcare,North America,Growth,2023-09-30,Organic Search,29,,Churned,2025-10-20,60.9
+30587,Parkside Financial Services Group,Public Sector,North America,Enterprise,2026-01-21,Paid Ads,13,CSM 034,Active,,83.1
+30588,Whitestone Hospitality Group,Manufacturing,North America,Starter,2024-07-12,Product Hunt,3,CSM 029,Active,,57.6
+30589,Aston Construction Group,Media,EMEA,Growth,2025-05-12,Organic Search,23,CSM 003,Active,,64.1
+30590,Springwell Building Materials,Professional Services,North America,Growth,2025-04-19,Outbound Sales,45,CSM 013,Active,,40.4
+30591,Parkside Engineering Limited,Media,EMEA,Starter,2023-01-13,Community,41,CSM 015,Churned,2024-03-28,41.2
+30592,Summit Healthcare,Logistics,LATAM,Growth,2026-05-24,Event,25,,Active,,58.0
+30593,Westhaven Business Services,Healthcare,North America,Starter,2024-11-29,Paid Ads,27,CSM 036,Active,,55.5
+30594,Redwood Education Inc.,Software,EMEA,Starter,2026-05-23,Paid Ads,2,CSM 018,Active,,43.7
+30595,Beacon Networks Group,Manufacturing,APAC,Starter,2026-05-02,Outbound Sales,19,CSM 012,Active,,46.1
+30596,Valewood Hospitality Corporation,Manufacturing,EMEA,Growth,2025-01-29,Organic Search,56,CSM 025,Active,,82.7
+30597,Cavendish Retail Corporation,Healthcare,EMEA,Growth,2026-05-18,Paid Ads,18,CSM 009,Churned,,47.0
+30598,Fairview Software,Manufacturing,North America,Growth,2025-08-06,Partner Referral,72,CSM 040,Active,,45.1
+30599,Greenfield Digital Services Group,Software,North America,Growth,2024-02-28,Outbound Sales,42,CSM 003,Active,,62.0
+30600,Silverline Industrial Supplies,Manufacturing,North America,Starter,2026-01-20,Partner Referral,15,CSM 041,Active,,58.9
+30601,Cavendish Renewable Energy Group,Professional Services,North America,Growth,2025-08-22,Event,12,CSM 031,Active,,57.6
+30602,Norwood Construction Limited,,APAC,Scale,2025-06-29,Outbound Sales,15,CSM 018,Active,,60.5
+30603,Cedarbrook Renewable Energy,Software,EMEA,Starter,2024-09-19,Organic Search,34,CSM 001,Active,,32.6
+30604,Kensington Hospitality Ltd,Media,EMEA,Scale,2025-06-05,Partner Referral,45,CSM 030,Active,,74.6
+30605,Woodland Packaging PLC,Fintech,EMEA,Starter,2024-12-30,Organic Search,18,CSM 026,Active,,44.6
+30606,Monarch Transport Ltd,,EMEA,Growth,2024-01-16,Organic Search,21,CSM 032,Churned,2026-03-02,42.8
+30607,Hawthorne Marketing Ltd,E-commerce,North America,Growth,2025-06-16,Organic Search,42,,Active,,54.2
+30608,Redwood Automotive Ltd,E-commerce,North America,Enterprise,2025-01-13,Product Hunt,32,,Active,,67.7
+30609,Eastwood Pharmaceuticals Ltd,Software,North America,Enterprise,2023-10-19,Product Hunt,35,CSM 042,Active,,69.8
+30610,Yorkfield Logistics Inc.,Software,North America,Growth,2026-03-31,Community,29,CSM 021,Active,,49.8
+30611,Greenfield Trading,Software,LATAM,Starter,2026-02-26,Event,27,CSM 049,Active,,53.3
+30612,Ironwood Security,Professional Services,North America,Enterprise,2024-12-14,Organic Search,42,CSM 042,Active,,49.6
+30613,Penfield Consumer Products,Media,North America,Starter,2023-07-24,Partner Referral,5,,At Risk,,47.4
+30614,Glenwood Capital Inc.,Manufacturing,EMEA,Starter,2023-03-05,Product Hunt,6,CSM 031,Active,,45.7
+30615,Oakridge Energy Limited,Manufacturing,North America,Starter,2024-07-01,Organic Search,69,CSM 039,Active,,47.1
+30616,Silverline Education Limited,Manufacturing,APAC,Growth,2024-12-30,Paid Ads,18,CSM 047,Active,,26.7
+30617,Clearwater Medical Services Limited,Fintech,EMEA,Growth,2024-10-03,Community,9,,Active,,71.0
+30618,Rosewood Industrial Supplies Inc.,Logistics,North America,Growth,2026-01-13,Outbound Sales,24,CSM 015,Active,,53.0
+30619,Stonebridge Media,Public Sector,EMEA,Starter,2026-05-18,Organic Search,9,,Churned,,38.8
+30620,Willowbrook Retail Ltd,Software,North America,Scale,2024-06-27,Outbound Sales,7,,Active,,64.9
+30621,Arbor Foods Limited,Manufacturing,North America,Scale,2026-07-20,Organic Search,12,CSM 027,Active,,58.7
+30622,Norwood Industrial Supplies Inc.,Fintech,APAC,Starter,2025-11-24,Paid Ads,44,,Active,,46.0
+30623,Westlake Travel Ltd,Software,EMEA,Starter,2025-04-10,Organic Search,29,CSM 049,Active,,39.8
+30624,Glenwood Logistics Group,Manufacturing,North America,Growth,2024-09-03,Paid Ads,30,CSM 045,At Risk,,35.0
+30625,Riverside Business Services,E-commerce,North America,Starter,2024-09-08,Event,28,CSM 003,Active,,42.6
+30626,Brookfield Media Group,Fintech,EMEA,Growth,2024-08-09,Partner Referral,11,CSM 025,Active,,39.1
+30627,Hawthorne Engineering Limited,Fintech,North America,Enterprise,2023-11-05,Organic Search,118,CSM 010,Churned,2025-05-18,67.5
+30628,Kensington Renewable Energy Group,E-commerce,EMEA,Growth,2023-04-28,Organic Search,9,CSM 003,Churned,2026-03-09,41.8
+30629,Seabrook Packaging,Logistics,APAC,Starter,2024-04-12,Product Hunt,6,CSM 026,Active,,72.8
+30630,Brookfield Renewable Energy Limited,,LATAM,Scale,2024-10-27,Outbound Sales,22,CSM 011,Active,,52.3
+30631,Parkside Business Services,E-commerce,North America,Scale,2024-03-26,Paid Ads,19,CSM 030,Active,,57.8
+30632,Newbridge Infrastructure,Professional Services,North America,Starter,2026-06-30,Paid Ads,7,,Active,,61.8
+30633,Kensington Construction Group,Manufacturing,LATAM,Starter,2023-09-30,Partner Referral,41,CSM 006,Churned,2024-06-10,54.5
+30634,Bayside Agriculture,Education,LATAM,Growth,2026-07-05,Paid Ads,7,CSM 012,Active,,44.3
+30635,Silverline Digital Services,Public Sector,APAC,Enterprise,2024-11-16,Organic Search,23,CSM 016,Active,,61.2
+30636,Cedarbrook Technology Solutions Inc.,Education,LATAM,Starter,2024-03-21,Organic Search,34,CSM 033,At Risk,,51.3
+30637,Crestview Agriculture,Healthcare,APAC,Enterprise,2024-07-13,Outbound Sales,32,,Active,,77.3
+30638,Maplewood Digital Services,Logistics,North America,Starter,2024-08-22,Organic Search,18,CSM 015,Churned,2026-06-08,53.8
+30639,Willowbrook Business Services,Professional Services,LATAM,Growth,2026-05-02,Outbound Sales,37,CSM 016,Active,,73.6
+30640,Highland Building Materials,Manufacturing,EMEA,Scale,2026-06-07,Outbound Sales,22,CSM 029,Active,,68.8
+30641,Seabrook Hospitality,,APAC,Starter,2023-03-05,Paid Ads,7,CSM 042,At Risk,,57.8
+30642,Crown Point Data Services Group,Healthcare,North America,Growth,2024-12-11,Partner Referral,38,CSM 017,Active,,75.0
+30643,Crestline Construction,Logistics,EMEA,Scale,2026-06-25,Partner Referral,46,CSM 014,Active,,59.9
+30644,Langford Automotive Inc.,,North America,Growth,2024-11-09,Community,10,CSM 028,Active,,55.2
+30645,Windermere Infrastructure Ltd,Public Sector,North America,Scale,2025-11-16,Outbound Sales,12,,Churned,,30.4
+30646,Windermere Retail,E-commerce,APAC,Growth,2026-05-31,Outbound Sales,19,CSM 026,Active,,41.7
+30647,Willowbrook Trading Ltd,E-commerce,EMEA,Growth,2024-11-25,Paid Ads,23,CSM 034,Active,,53.2
+30648,Wellington Logistics Group,Fintech,North America,Growth,2025-05-19,Paid Ads,25,CSM 017,Active,,50.6
+30649,Ridgeway Business Services Inc.,E-commerce,APAC,Starter,2024-09-03,Organic Search,3,CSM 001,Active,,46.4
+30650,Newbridge Financial Services Group,Logistics,North America,Growth,2025-09-07,Partner Referral,20,CSM 046,Active,,50.7
+30651,Yorkfield Foods,Professional Services,North America,Starter,2024-01-20,Organic Search,34,CSM 024,Churned,2025-08-27,45.0
+30652,Riverside Consulting Ltd,Professional Services,APAC,Growth,2026-04-03,Product Hunt,61,CSM 018,At Risk,,49.0
+30653,Bluewater Trading,E-commerce,LATAM,Scale,2023-01-10,Paid Ads,27,CSM 040,Active,,56.6
+30654,Stonebridge Digital Services Group,Fintech,North America,Growth,2024-07-12,Community,28,CSM 033,At Risk,,47.1
+30655,Northfield Logistics Ltd,Education,APAC,Growth,2023-06-25,Event,41,CSM 021,Active,,67.5
+30656,Brookfield Transport Inc.,Professional Services,LATAM,Growth,2024-06-11,Outbound Sales,23,CSM 006,Active,,49.2
+30657,Elmhurst Building Materials Limited,Media,APAC,Starter,2025-09-28,Event,25,CSM 035,Active,,57.1
+30658,Bayside Data Services Inc.,Logistics,EMEA,Scale,2025-01-14,Organic Search,18,CSM 017,Active,,49.8
+30659,Clearwater Professional Services Group,Software,APAC,Growth,2024-06-24,Organic Search,42,CSM 030,Active,,31.9
+30660,Wellington Capital Limited,Healthcare,North America,Enterprise,2023-05-10,Paid Ads,9,CSM 038,Active,,60.9
+30661,Yorkfield Data Services Ltd,Media,EMEA,Starter,2025-02-10,Event,15,,Active,,62.4
+30662,Fairview Digital Services Ltd,Fintech,APAC,Starter,2023-12-26,Outbound Sales,5,CSM 004,Active,,78.7
+30663,Monarch Digital Services,E-commerce,APAC,Scale,2024-10-14,Paid Ads,20,CSM 007,Active,,37.7
+30664,Juniper Data Services Limited,Software,EMEA,Enterprise,2025-10-27,Organic Search,18,CSM 002,Active,,61.0
+30665,Harbourview Software,,EMEA,Scale,2026-04-20,Partner Referral,57,CSM 001,Active,,46.3
+30666,Riverside Security,Fintech,APAC,Growth,2023-02-22,Partner Referral,22,CSM 045,Active,,67.5
+30667,Ashford Insurance Inc.,Software,North America,Scale,2024-11-07,Partner Referral,8,CSM 047,Active,,32.9
+30668,Windermere Telecommunications Corporation,Education,APAC,Starter,2025-05-12,Outbound Sales,132,CSM 002,Active,,51.6
+30669,Stonebridge Insurance Ltd,Software,APAC,Starter,2024-12-27,Outbound Sales,18,CSM 015,Churned,,61.5
+30670,Briarwood Digital Services,Software,LATAM,Growth,2025-07-22,Organic Search,63,CSM 029,Active,,64.6
+30671,Monarch Consulting Limited,Software,EMEA,Scale,2024-04-11,Partner Referral,8,CSM 050,Active,,43.1
+30672,Woodland Media,Software,North America,Starter,2023-09-14,Organic Search,11,CSM 007,Active,,56.3
+30673,Monarch Renewable Energy,Professional Services,EMEA,Scale,2024-05-16,Organic Search,60,CSM 031,At Risk,,55.9
+30674,Crestline Consumer Products Inc.,E-commerce,APAC,Starter,2024-03-28,Organic Search,7,CSM 017,Active,,52.8
+30675,Bluewater Industrial Supplies,Fintech,North America,Growth,2024-11-26,Community,13,CSM 034,Active,,43.7
+30676,Ironwood Technology Solutions,Professional Services,North America,Scale,2025-10-04,Paid Ads,45,CSM 048,Active,,62.1
+30677,Newbridge Retail Ltd,Fintech,APAC,Scale,2025-04-17,Organic Search,36,CSM 006,Active,,64.3
+30678,Goldcrest Consumer Products Ltd,E-commerce,North America,Growth,2025-11-15,Partner Referral,64,CSM 017,At Risk,,64.4
+30679,Wellington Automotive,Software,APAC,Enterprise,2024-11-10,Paid Ads,34,CSM 035,Active,,62.8
+30680,Beacon Technology Solutions Ltd,Logistics,EMEA,Growth,2023-08-04,Community,5,CSM 012,Churned,2025-01-06,31.2
+30681,Oakridge Travel Corporation,Fintech,EMEA,Scale,2024-05-08,Community,15,CSM 039,Active,,60.6
+30682,Woodland Marketing Ltd,E-commerce,North America,Scale,2025-03-23,Outbound Sales,10,CSM 033,Active,,36.7
+30683,Riverside Travel Inc.,Professional Services,North America,Growth,2025-03-22,Community,45,CSM 045,Active,,48.4
+30684,Brookfield Transport,Logistics,North America,Scale,2023-07-06,Product Hunt,20,CSM 024,Active,,51.1
+30685,Bayside Transport Group,Media,APAC,Growth,2024-12-25,Outbound Sales,7,CSM 017,Active,,46.3
+30686,Fieldstone Distribution Group,Software,North America,Scale,2026-06-17,Paid Ads,58,CSM 030,Churned,,57.7
+30687,Ridgeway Industrial Supplies Ltd,Software,LATAM,Starter,2024-10-16,Community,26,CSM 030,Active,,40.4
+30688,Norwood Software Ltd,Software,North America,Starter,2026-05-13,Paid Ads,57,CSM 012,Active,,67.2
+30689,Lakeshore Real Estate Inc.,Professional Services,North America,Scale,2025-10-14,Community,33,CSM 016,Active,,55.2
+30690,Fairview Data Services Corporation,Healthcare,North America,Scale,2026-02-24,Product Hunt,34,CSM 024,Active,,57.7
+30691,Bluewater Construction Ltd,Software,North America,Growth,2025-06-07,Outbound Sales,22,CSM 008,Active,,59.6
+30692,Ridgeway Telecommunications Limited,Media,EMEA,Growth,2023-09-20,Partner Referral,25,CSM 018,At Risk,,50.4
+30693,Brighton Consulting Limited,Professional Services,North America,Scale,2026-05-04,Event,22,CSM 027,Active,,45.2
+30694,Glenwood Hospitality Group,E-commerce,EMEA,Scale,2024-10-12,Partner Referral,17,,Active,,58.2
+30695,Stonebridge Technology Solutions,Manufacturing,APAC,Growth,2023-03-03,Partner Referral,36,CSM 039,Active,,68.2
+30696,Brighton Consumer Products Inc.,Software,EMEA,Growth,2024-05-07,Paid Ads,15,CSM 004,Active,,68.4
+30697,Harbourview Packaging Ltd,Fintech,North America,Scale,2023-09-26,Organic Search,28,,Active,,51.4
+30698,Lakeshore Media Group,Healthcare,APAC,Starter,2025-06-03,Organic Search,32,CSM 027,Active,,65.7
+30699,Ironwood Resources Ltd,Healthcare,EMEA,Starter,2026-03-15,Event,2465,CSM 011,Active,,61.8
+30700,Eastwood Retail Limited,,North America,Starter,2024-03-28,Organic Search,31,CSM 016,At Risk,,46.1
+30701,Westbridge Agriculture Ltd,Education,North America,Enterprise,2023-07-03,Partner Referral,38,CSM 002,Active,,74.4
+30702,Lakewood Industrial Supplies Limited,Fintech,North America,Growth,2024-06-23,Outbound Sales,37,CSM 032,Active,,53.4
+30703,Meadowbrook Industrial Supplies PLC,E-commerce,North America,Starter,2025-04-10,Outbound Sales,33,CSM 034,Active,,61.9
+30704,Redwood Hospitality Limited,Software,EMEA,Growth,2023-04-22,Paid Ads,21,CSM 047,Active,,57.3
+30705,Valewood Resources Ltd,Media,EMEA,Growth,2025-11-22,Event,78,CSM 049,At Risk,,47.6
+30706,Bluewater Capital Corporation,Professional Services,LATAM,Starter,2026-04-11,Organic Search,10,CSM 041,Active,,55.1
+30707,Bridgewater Resources,Healthcare,APAC,Growth,2026-04-03,Community,17,CSM 012,Active,,24.2
+30708,Ashford Foods Ltd,Education,APAC,Starter,2024-12-25,Organic Search,15,CSM 015,Churned,2025-08-23,67.7
+30709,Cavendish Professional Services Ltd,Manufacturing,EMEA,Starter,2026-07-04,Partner Referral,23,,Active,,66.7
+30710,Greenfield Media Group,Software,EMEA,Starter,2026-07-14,Outbound Sales,11,CSM 018,Active,,71.4
+30711,Harbourview Manufacturing,Software,EMEA,Scale,2025-01-28,Paid Ads,58,,Active,,44.3
+30712,Briarwood Engineering Group,Public Sector,North America,Starter,2024-08-23,Product Hunt,27,CSM 007,Active,,65.1
+30713,Bridgewater Digital Services Ltd,Professional Services,APAC,Starter,2025-02-25,Partner Referral,42,CSM 042,Active,,36.8
+30714,Harbourview Media Group,Media,LATAM,Enterprise,2025-12-03,Paid Ads,13,,Active,,49.1
+30715,Arbor Media Ltd,E-commerce,North America,Scale,2025-01-04,Organic Search,16,CSM 043,Active,,75.4
+30716,Woodland Financial Services Limited,Healthcare,North America,Scale,2026-06-23,Organic Search,21,CSM 045,Churned,,48.5
+30717,Redstone Insurance Limited,Healthcare,EMEA,Growth,2023-10-02,Paid Ads,9,CSM 036,Active,,41.0
+30718,Bayside Construction,Software,North America,Starter,2025-11-06,Organic Search,8,CSM 033,Active,,55.9
+30719,Bridgewater Medical Services Inc.,Software,North America,Enterprise,2025-09-04,Paid Ads,12,CSM 017,Active,,82.1
+30720,Hawthorne Software Group,Professional Services,North America,Starter,2026-07-01,Partner Referral,12,CSM 004,Active,,49.0
+30721,Fairview Energy Group,Professional Services,EMEA,Growth,2023-09-08,Partner Referral,12,CSM 015,Active,,39.6
+30722,Kensington Energy Limited,Education,LATAM,Scale,2024-02-14,Paid Ads,30,CSM 014,Active,,55.8
+30723,Beacon Networks PLC,Software,APAC,Starter,2025-11-18,Outbound Sales,13,CSM 042,Active,,38.5
+30724,Whitestone Medical Services,Healthcare,North America,Starter,2026-02-09,Partner Referral,92,CSM 038,Active,,79.0
+30725,Penfield Properties Ltd,Healthcare,North America,Growth,2023-07-18,Organic Search,36,CSM 019,Churned,2024-03-09,25.1
+30726,Juniper Industrial Supplies,Media,North America,Scale,2025-04-17,Organic Search,19,CSM 049,Active,,63.0
+30727,Stonebridge Travel Ltd,,North America,Enterprise,2026-04-10,Organic Search,60,CSM 038,Active,,48.8
+30728,Meridian Agriculture Ltd,Manufacturing,EMEA,Starter,2024-06-15,Outbound Sales,20,CSM 039,Active,,44.7
+30729,Northfield Infrastructure Inc.,Media,APAC,Starter,2024-10-21,Outbound Sales,26,,At Risk,,47.0
+30730,Redwood Renewable Energy Group,Healthcare,EMEA,Starter,2026-06-20,Partner Referral,60,CSM 045,Active,,48.8
+30731,Stonebridge Renewable Energy,Healthcare,North America,Starter,2024-07-16,Organic Search,9,CSM 049,Active,,72.8
+30732,Woodland Trading Inc.,Fintech,North America,Enterprise,2023-05-31,Event,67,CSM 021,Active,,40.3
+30733,Arbor Technology Solutions Group,Education,EMEA,Growth,2023-10-02,Organic Search,19,CSM 006,Active,,52.0
+30734,Greenfield Digital Services Ltd,Manufacturing,North America,Starter,2025-04-12,Organic Search,5,,Active,,64.3
+30735,Valewood Pharmaceuticals Inc.,Fintech,LATAM,Growth,2025-01-10,Event,11,CSM 038,Active,,58.2
+30736,Ashford Financial Services Limited,Fintech,North America,Growth,2025-02-08,Outbound Sales,49,CSM 032,Active,,52.5
+30737,Langford Consulting Corporation,Manufacturing,North America,Growth,2026-05-24,Organic Search,3,CSM 017,Churned,,57.8
+30738,Harbourview Construction Limited,Software,APAC,Starter,2026-03-10,Paid Ads,31,CSM 027,Active,,47.0
+30739,Meadowbrook Construction PLC,Fintech,North America,Growth,2025-06-06,Paid Ads,58,CSM 002,Active,,44.3
+30740,Stonebridge Industrial Supplies,Education,EMEA,Starter,2024-03-18,Product Hunt,25,CSM 023,Active,,58.7
+30741,Aston Media,Healthcare,APAC,Growth,2024-09-28,Community,35,CSM 019,Active,,63.6
+30742,Goldcrest Manufacturing Inc.,Healthcare,EMEA,Enterprise,2024-01-15,Paid Ads,51,CSM 050,Active,,48.1
+30743,Westlake Education Corporation,Public Sector,APAC,Starter,2026-07-17,Organic Search,41,CSM 014,Churned,,55.6
+30744,Kingsley Software,E-commerce,LATAM,Scale,2023-10-22,Partner Referral,49,CSM 027,Active,,44.3
+30745,Penfield Renewable Energy Limited,Software,North America,Growth,2025-04-20,Organic Search,36,CSM 046,Active,,46.1
+30746,Oakridge Engineering Corporation,Fintech,EMEA,Scale,2024-01-07,Paid Ads,10,CSM 038,Churned,2025-10-14,61.2
+30747,Westhaven Networks Inc.,Fintech,North America,Starter,2023-08-22,Community,31,CSM 026,Active,,64.3
+30748,Summit Professional Services Group,Software,APAC,Growth,2025-10-12,Outbound Sales,22,CSM 009,Active,,50.5
+30749,Foxhall Telecommunications,Media,North America,Enterprise,2024-08-12,Outbound Sales,4,CSM 015,At Risk,,51.2
+30750,Evergreen Real Estate,Education,North America,Starter,2023-09-28,Paid Ads,1603,CSM 030,Active,,50.9
+30751,Sterling Healthcare Corporation,E-commerce,North America,Enterprise,2023-03-12,Paid Ads,25,CSM 030,Active,,50.9
+30752,Beacon Hospitality Ltd,Healthcare,North America,Growth,2024-05-20,Outbound Sales,12,CSM 020,Churned,2025-07-02,51.0
+30753,Valewood Security Inc.,,North America,Starter,2023-11-24,Organic Search,33,,Active,,51.9
+30754,Springwell Properties Limited,,APAC,Growth,2024-07-13,Partner Referral,31,CSM 020,Churned,2026-07-14,51.3
+30755,Brookfield Technologies Corporation,,North America,Starter,2026-03-06,Organic Search,8,CSM 017,At Risk,,53.2
+30756,Aston Agriculture PLC,Healthcare,LATAM,Starter,2023-05-21,Event,46,CSM 016,Active,,57.4
+30757,Glenwood Capital,Media,EMEA,Scale,2024-09-22,Paid Ads,18,CSM 019,Active,,57.9
+30758,Langford Properties Ltd,Fintech,EMEA,Growth,2024-01-19,Partner Referral,18,CSM 040,Active,,55.3
+30759,Brighton Engineering Corporation,Healthcare,North America,Starter,2025-05-04,Community,10,CSM 045,At Risk,,58.6
+30760,Cedarbrook Consumer Products,Software,North America,Starter,2026-04-01,Outbound Sales,38,CSM 017,Active,,68.7
+30761,Langford Financial Services Ltd,Education,North America,Starter,2024-07-26,Partner Referral,48,CSM 036,At Risk,,45.2
+30762,Ashford Engineering Group,Professional Services,EMEA,Starter,2024-10-06,Organic Search,7,,Churned,,58.1
+30763,Harbourview Building Materials,Education,LATAM,Starter,2023-04-04,Organic Search,122,CSM 002,Active,,44.3
+30764,Oakridge Business Services,Software,EMEA,Starter,2025-04-06,Organic Search,67,CSM 047,Active,,61.5
+30765,Brookfield Pharmaceuticals,Manufacturing,LATAM,Starter,2025-11-05,Organic Search,12,,Active,,38.5
+30766,Fairview Technology Solutions Group,,EMEA,Growth,2023-07-28,Organic Search,27,CSM 010,Active,,55.6
+30767,Briarwood Healthcare Group,Fintech,APAC,Starter,2024-12-10,Partner Referral,78,CSM 050,Active,,42.9
+30768,Westlake Business Services Group,Software,LATAM,Growth,2023-09-04,Organic Search,17,CSM 008,Active,,37.3
+30769,Maplewood Automotive Corporation,Fintech,North America,Scale,2026-02-15,Event,21,CSM 018,Active,,46.3
+30770,Oakridge Capital Limited,Software,North America,Growth,2024-07-12,Product Hunt,7,CSM 018,Active,,64.4
+30771,Rosewood Real Estate Limited,Software,North America,Enterprise,2024-10-13,Product Hunt,5,CSM 046,Active,,60.1
+30772,Arbor Networks Group,Media,APAC,Scale,2024-09-14,Organic Search,25,CSM 014,Active,,60.6
+30773,Newbridge Hospitality,Manufacturing,APAC,Growth,2023-07-30,Paid Ads,61,CSM 006,At Risk,,57.4
+30774,Rosewood Capital Inc.,Public Sector,APAC,Enterprise,2023-03-30,Partner Referral,15,CSM 035,Active,,47.5
+30775,Pinnacle Capital Ltd,,LATAM,Scale,2023-02-19,Event,45,CSM 035,Active,,53.6
+30776,Elmhurst Engineering,E-commerce,LATAM,Growth,2024-11-16,Organic Search,7,,Active,,64.1
+30777,Penfield Networks Group,Media,LATAM,Starter,2024-03-27,Paid Ads,18,CSM 045,Active,,70.6
+30778,Kensington Logistics Ltd,Media,EMEA,Growth,2024-09-11,Product Hunt,34,CSM 046,Churned,,39.0
+30779,Rosewood Healthcare Limited,Professional Services,North America,Growth,2024-08-14,Organic Search,41,CSM 012,Active,,37.6
+30780,Norwood Networks Ltd,Software,EMEA,Enterprise,2025-08-20,Organic Search,53,,Active,,55.3
+30781,Willowbrook Media,Education,North America,Growth,2024-07-15,Event,17,CSM 038,Active,,54.8
+30782,Redwood Packaging,Fintech,North America,Growth,2024-12-18,Community,12,CSM 012,Active,,70.0
+30783,Lakewood Technology Solutions Inc.,Professional Services,APAC,Scale,2025-12-10,Organic Search,21,CSM 040,Active,,77.4
+30784,Windermere Foods,Manufacturing,EMEA,Growth,2026-05-29,Product Hunt,35,CSM 030,Active,,62.2
+30785,Briarwood Foods,Software,EMEA,Growth,2025-09-27,Outbound Sales,8,CSM 024,Active,,71.7
+30786,Hawthorne Consulting,Software,North America,Scale,2023-12-26,Event,18,CSM 023,Active,,47.5
+30787,Maplewood Medical Services Group,E-commerce,North America,Scale,2023-02-11,Organic Search,38,,At Risk,,46.7
+30788,Highland Distribution Ltd,Education,North America,Enterprise,2025-01-09,Paid Ads,28,CSM 010,Churned,2026-06-09,52.9
+30789,Clearwater Travel Group,Fintech,EMEA,Scale,2023-07-15,Paid Ads,6,,Active,,59.1
+30790,Dunmore Marketing,Media,EMEA,Scale,2023-02-05,Outbound Sales,17,CSM 040,At Risk,,71.0
+30791,Ashford Resources PLC,Education,North America,Growth,2026-01-03,Paid Ads,11,CSM 005,Churned,,42.4
+30792,Aston Construction,Fintech,APAC,Starter,2026-02-02,Community,23,CSM 041,Active,,53.2
+30793,Oakridge Resources,E-commerce,APAC,Growth,2023-01-16,Outbound Sales,14,CSM 049,At Risk,,44.5
+30794,Harbourview Real Estate Ltd,Professional Services,EMEA,Enterprise,2026-07-25,Outbound Sales,24,CSM 036,Churned,,33.7
+30795,Ashford Building Materials,Software,North America,Growth,2026-06-12,Organic Search,23,CSM 038,Active,,66.7
+30796,Parkside Automotive Limited,,APAC,Scale,2025-02-04,Organic Search,28,CSM 007,Active,,40.2
+30797,Goldcrest Capital,Manufacturing,EMEA,Starter,2024-04-14,Product Hunt,50,CSM 017,Active,,49.1
+30798,Ironwood Data Services Limited,Fintech,North America,Starter,2023-10-31,Organic Search,1,CSM 036,Active,,57.5
+30799,Whitestone Software,E-commerce,APAC,Starter,2025-05-07,Event,22,CSM 043,Active,,64.6
+30800,Westbridge Building Materials,Healthcare,North America,Enterprise,2024-04-21,Outbound Sales,22,CSM 007,Active,,41.8
+30801,Bluewater Pharmaceuticals Ltd,Logistics,APAC,Starter,2025-02-06,Paid Ads,10,CSM 011,At Risk,,36.6
+30802,Highland Professional Services Group,Software,North America,Scale,2025-05-25,Partner Referral,25,CSM 017,Active,,63.0
+30803,Westhaven Education Ltd,,North America,Growth,2025-10-12,Event,21,CSM 025,Active,,36.0
+30804,Fieldstone Trading,Logistics,North America,Starter,2023-08-12,Community,38,CSM 030,Active,,61.0
+30805,Penfield Capital Ltd,Healthcare,LATAM,Growth,2024-06-05,Organic Search,92,CSM 028,Active,,39.4
+30806,Crestline Medical Services Ltd,,North America,Scale,2023-07-31,Product Hunt,11,CSM 001,Active,,49.7
+30807,Crown Point Infrastructure Ltd,E-commerce,EMEA,Scale,2026-02-02,Paid Ads,35,CSM 044,Churned,,51.7
+30808,Glenwood Building Materials Corporation,Software,LATAM,Scale,2025-12-06,Organic Search,21,CSM 012,Active,,49.7
+30809,Crown Point Retail PLC,Fintech,North America,Scale,2023-12-25,Paid Ads,29,CSM 020,Churned,2025-01-06,64.6
+30810,Maplewood Digital Services Ltd,Healthcare,APAC,Growth,2025-12-22,Product Hunt,34,CSM 014,Churned,,46.4
+30811,Langford Consulting Ltd,Software,EMEA,Growth,2025-04-08,Product Hunt,28,CSM 023,Active,,49.9
+30812,Beacon Professional Services Ltd,Public Sector,EMEA,Scale,2024-03-22,Paid Ads,92,CSM 038,Active,,56.9
+30813,Pinnacle Software Limited,Professional Services,APAC,Scale,2023-12-06,Paid Ads,23,,Active,,45.9
+30814,Rosewood Automotive Group,E-commerce,North America,Scale,2025-06-24,Outbound Sales,51,CSM 020,Active,,73.1
+30815,Pinnacle Agriculture Limited,Professional Services,EMEA,Starter,2023-09-20,Product Hunt,910,CSM 044,Active,,54.8
+30816,Elmhurst Industrial Supplies Ltd,Software,EMEA,Growth,2024-03-04,Product Hunt,39,CSM 034,Active,,71.2
+30817,Highland Technology Solutions Group,Healthcare,North America,Starter,2026-04-28,Product Hunt,37,CSM 044,Active,,59.8
+30818,Sterling Technologies,Media,North America,Growth,2025-10-27,Organic Search,12,,Active,,65.6
+30819,Crestline Networks Ltd,Professional Services,LATAM,Scale,2024-03-12,Organic Search,17,CSM 013,At Risk,,40.7
+30820,Highland Healthcare PLC,Software,North America,Growth,2025-04-14,Community,26,CSM 046,Active,,59.2
+30821,Westhaven Renewable Energy Group,Public Sector,LATAM,Starter,2025-12-04,Paid Ads,15,CSM 009,Active,,54.8
+30822,Parkside Construction Ltd,Fintech,EMEA,Scale,2023-11-18,Organic Search,16,CSM 048,Churned,2025-09-02,38.5
+30823,Meadowbrook Business Services Inc.,Software,North America,Growth,2025-09-13,Organic Search,25,,Active,,73.7
+30824,Penfield Industrial Supplies Group,Software,APAC,Scale,2023-09-02,Paid Ads,42,CSM 013,Active,,41.5
+30825,Sterling Real Estate Ltd,E-commerce,EMEA,Starter,2024-03-13,Outbound Sales,21,CSM 033,Active,,42.7
+30826,Sterling Building Materials Ltd,E-commerce,APAC,Scale,2026-04-03,Community,25,CSM 038,Churned,,32.2
+30827,Alderbrook Real Estate,Manufacturing,North America,Scale,2024-06-09,Outbound Sales,20,CSM 020,Active,,47.8
+30828,Bridgewater Consulting,Fintech,EMEA,Scale,2025-04-16,Organic Search,24,CSM 035,Active,,49.2
+30829,Crestview Construction,Software,EMEA,Scale,2026-02-11,Outbound Sales,50,CSM 008,Active,,55.2
+30830,Lakewood Consumer Products Limited,Media,North America,Starter,2023-06-02,Organic Search,18,CSM 046,Active,,53.5
+30831,Parkside Financial Services Ltd,E-commerce,North America,Growth,2024-04-05,Community,25,CSM 022,Active,,36.1
+30832,Kensington Engineering Group,Software,APAC,Scale,2025-12-04,Organic Search,27,CSM 040,Active,,36.1
+30833,Penfield Real Estate Ltd,,North America,Growth,2025-03-08,Partner Referral,39,CSM 035,At Risk,,51.4
+30834,Lakeshore Building Materials Ltd,E-commerce,North America,Scale,2024-05-01,Partner Referral,11,CSM 024,Active,,41.8
+30835,Brookfield Insurance,Fintech,North America,Enterprise,2025-06-08,Paid Ads,28,CSM 021,Active,,53.8
+30836,Willowbrook Insurance Group,Healthcare,North America,Scale,2026-06-05,Organic Search,6,CSM 015,Active,,70.7
+30837,Harbourview Industrial Supplies Group,Education,North America,Growth,2024-07-06,Outbound Sales,108,CSM 041,At Risk,,57.9
+30838,Norwood Distribution,E-commerce,EMEA,Starter,2023-05-03,Partner Referral,30,CSM 023,Active,,37.0
+30839,Fairview Technology Solutions Ltd,Healthcare,EMEA,Growth,2025-07-01,Event,12,CSM 032,Active,,40.8
+30840,Pinnacle Resources Group,Education,LATAM,Starter,2023-07-21,Event,17,CSM 030,At Risk,,45.7
+30841,Dunmore Infrastructure,Public Sector,North America,Scale,2026-03-29,Paid Ads,4,CSM 029,Active,,47.6
+30842,Clearwater Consulting Limited,Manufacturing,EMEA,Growth,2026-05-18,Partner Referral,26,CSM 017,Active,,45.7
+30843,Bluewater Technology Solutions Corporation,Healthcare,LATAM,Growth,2023-10-11,Outbound Sales,49,CSM 007,Churned,2025-06-13,49.7
+30844,Monarch Construction Inc.,Media,EMEA,Growth,2025-09-08,Organic Search,17,CSM 034,Active,,76.3
+30845,Stonebridge Energy,Media,EMEA,Scale,2024-04-01,Paid Ads,10,CSM 031,Active,,58.5
+30846,Brighton Trading,Education,EMEA,Growth,2025-10-19,Community,44,CSM 032,Churned,,46.5
+30847,Oakridge Energy Ltd,Professional Services,North America,Growth,2023-07-13,Outbound Sales,40,CSM 002,Active,,46.1
+30848,Meridian Building Materials Limited,Professional Services,North America,Starter,2023-12-25,Partner Referral,66,CSM 037,At Risk,,41.0
+30849,Springwell Financial Services Corporation,Manufacturing,EMEA,Starter,2024-05-04,Outbound Sales,8,,At Risk,,40.3
+30850,Woodland Telecommunications,Professional Services,North America,Growth,2023-11-03,Partner Referral,18,CSM 020,Active,,54.6
+30851,Seabrook Renewable Energy,Logistics,North America,Growth,2023-05-24,Partner Referral,2422,CSM 015,Active,,35.2
+30852,Redstone Engineering,Software,APAC,Starter,2024-05-08,Organic Search,5,CSM 045,Active,,63.9
+30853,Crestview Automotive,Software,EMEA,Starter,2026-03-15,Paid Ads,62,CSM 047,Active,,64.5
+30854,Crown Point Distribution,Healthcare,North America,Growth,2024-08-07,Paid Ads,40,,Active,,40.1
+30855,Penfield Automotive Limited,Professional Services,EMEA,Scale,2024-08-30,Organic Search,6,CSM 036,Active,,74.1
+30856,Crown Point Technology Solutions,Software,North America,Starter,2023-12-04,Outbound Sales,37,CSM 040,Active,,42.7
+30857,Wellington Logistics Inc.,E-commerce,EMEA,Growth,2024-02-19,Paid Ads,19,CSM 005,Active,,48.6
+30858,Brighton Infrastructure,Public Sector,APAC,Enterprise,2025-04-12,Paid Ads,32,CSM 015,Churned,,63.3
+30859,Westbridge Consulting,Software,EMEA,Scale,2023-10-02,Outbound Sales,26,CSM 002,Churned,2025-08-24,43.1
+30860,Foxhall Healthcare Ltd,Media,EMEA,Starter,2026-02-24,Outbound Sales,13,CSM 048,Active,,72.2
+30861,Woodland Technologies Group,Fintech,North America,Starter,2025-07-05,Partner Referral,21,CSM 017,Active,,45.0
+30862,Kingsley Resources Ltd,Software,North America,Starter,2025-04-29,Organic Search,6,CSM 049,Active,,52.2
+30863,Riverside Building Materials Group,Professional Services,North America,Enterprise,2025-07-27,Organic Search,14,CSM 013,Active,,43.5
+30864,Westhaven Industrial Supplies Corporation,E-commerce,EMEA,Growth,2026-05-27,Product Hunt,27,CSM 031,Churned,,46.7
+30865,Crestview Insurance Ltd,Professional Services,North America,Starter,2023-10-21,Outbound Sales,51,CSM 039,Active,,71.7
+30866,Meridian Technologies,Fintech,EMEA,Starter,2024-05-06,Outbound Sales,22,CSM 012,Active,,38.4
+30867,Penfield Manufacturing Group,Media,North America,Starter,2023-05-14,Outbound Sales,6,CSM 023,Active,,52.9
+30868,Brighton Engineering Group,Manufacturing,North America,Enterprise,2023-11-07,Partner Referral,21,CSM 041,Active,,61.3
+30869,Juniper Renewable Energy Ltd,,EMEA,Scale,2023-08-20,Paid Ads,4,CSM 013,Active,,56.2
+30870,Lakewood Agriculture Ltd,Professional Services,EMEA,Scale,2024-06-20,Product Hunt,22,CSM 001,Active,,76.5
+30871,Parkside Manufacturing Group,Logistics,EMEA,Growth,2023-08-14,Partner Referral,18,CSM 018,Active,,48.4
+30872,Windermere Transport Limited,Software,EMEA,Starter,2023-08-19,Outbound Sales,14,CSM 027,At Risk,,49.6
+30873,Ashford Security Limited,Fintech,LATAM,Starter,2025-12-23,Event,44,CSM 044,Active,,51.0
+30874,Bridgewater Marketing,E-commerce,North America,Growth,2026-01-10,Organic Search,9,CSM 009,Active,,56.0
+30875,Crestview Capital Corporation,Media,North America,Growth,2026-02-04,Outbound Sales,29,CSM 007,Active,,79.5
+30876,Valewood Transport,Logistics,EMEA,Enterprise,2024-10-23,Partner Referral,17,CSM 014,Active,,33.2
+30877,Alderbrook Hospitality Ltd,Software,North America,Starter,2023-07-30,Organic Search,27,CSM 049,Active,,60.3
+30878,Foxhall Business Services Corporation,Fintech,APAC,Starter,2023-12-07,Partner Referral,15,CSM 012,Active,,55.2
+30879,Eastwood Pharmaceuticals Group,Fintech,EMEA,Growth,2024-04-15,Event,2,CSM 015,At Risk,,51.3
+30880,Langford Capital Ltd,Logistics,North America,Starter,2024-09-09,Outbound Sales,17,CSM 014,Active,,48.6
+30881,Harbourview Software Ltd,Software,North America,Growth,2023-01-14,Paid Ads,19,CSM 023,Active,,30.4
+30882,Brookfield Software,Logistics,APAC,Enterprise,2024-09-11,Event,24,CSM 032,At Risk,,49.6
+30883,Eastwood Insurance Group,Professional Services,LATAM,Starter,2025-12-11,Organic Search,8,,Active,,55.7
+30884,Brighton Real Estate Ltd,Manufacturing,North America,Enterprise,2025-10-09,Paid Ads,10,CSM 025,Churned,,77.4
+30885,Maplewood Engineering Group,E-commerce,EMEA,Growth,2023-03-09,Event,13,CSM 016,Active,,43.6
+30886,Rosewood Technologies Limited,Education,North America,Growth,2025-01-27,Outbound Sales,41,CSM 007,Active,,61.6
+30887,Stonebridge Insurance Limited,Healthcare,EMEA,Starter,2024-09-18,Partner Referral,25,CSM 039,Churned,,52.3
+30888,Bluewater Pharmaceuticals,Software,North America,Starter,2024-06-28,Organic Search,13,CSM 046,Active,,66.4
+30889,Alderbrook Security Ltd,Fintech,APAC,Growth,2026-05-26,Product Hunt,9,CSM 017,Active,,49.9
+30890,Clearwater Resources Inc.,Manufacturing,EMEA,Growth,2026-04-13,Partner Referral,13,,Active,,47.1
+30891,Glenwood Agriculture Inc.,Professional Services,North America,Starter,2026-07-07,Organic Search,19,,Active,,73.7
+30892,Fairview Technology Solutions,Professional Services,EMEA,Growth,2024-12-16,Paid Ads,2321,CSM 048,Active,,64.6
+30893,Maplewood Financial Services Group,Education,EMEA,Enterprise,2024-09-02,Paid Ads,26,CSM 048,Active,,72.2
+30894,Bluewater Packaging Limited,Education,APAC,Growth,2025-08-29,Paid Ads,1279,CSM 020,Active,,26.1
+30895,Westbridge Consulting Inc.,Manufacturing,EMEA,Growth,2026-02-26,Paid Ads,30,,Active,,49.1
+30896,Pinnacle Manufacturing,Healthcare,LATAM,Scale,2025-04-24,Community,7,,Active,,60.3
+30897,Langford Agriculture Group,Manufacturing,APAC,Growth,2023-02-02,Partner Referral,31,CSM 041,Churned,2026-05-13,44.8
+30898,Lakewood Professional Services,Manufacturing,North America,Starter,2024-03-17,Event,15,CSM 035,Active,,50.7
+30899,Wellington Travel,E-commerce,North America,Starter,2025-11-19,Organic Search,57,CSM 021,Active,,44.5
+30900,Clearwater Resources Limited,Fintech,North America,Scale,2025-08-09,Partner Referral,18,CSM 022,At Risk,,43.3
+30901,Crestview Business Services,Manufacturing,North America,Enterprise,2025-04-10,Paid Ads,12,CSM 046,Active,,56.8
+30902,Ashford Professional Services,,EMEA,Scale,2025-01-31,Organic Search,13,CSM 050,Active,,47.7
+30903,Briarwood Networks Group,Professional Services,North America,Growth,2023-02-20,Outbound Sales,32,,Active,,41.6
+30904,Rosewood Technology Solutions PLC,E-commerce,North America,Scale,2026-03-08,Partner Referral,15,CSM 007,Churned,,40.0
+30905,Stonebridge Technologies Limited,Healthcare,North America,Starter,2023-08-19,Organic Search,6,CSM 043,At Risk,,65.5
+30906,Ridgeway Hospitality,Professional Services,APAC,Growth,2024-02-17,Product Hunt,14,CSM 043,Active,,43.7
+30907,Sterling Hospitality,Healthcare,APAC,Growth,2024-05-09,Community,7,,Churned,,40.1
+30908,Crestline Industrial Supplies Group,Manufacturing,North America,Starter,2023-09-21,Outbound Sales,16,CSM 022,Active,,67.9
+30909,Briarwood Hospitality Ltd,Manufacturing,North America,Starter,2024-09-11,Organic Search,11,CSM 010,Active,,50.0
+30910,Norwood Trading Ltd,Professional Services,EMEA,Growth,2024-03-24,Organic Search,18,CSM 038,Active,,82.1
+30911,Norwood Education Inc.,E-commerce,North America,Enterprise,2026-06-11,Product Hunt,28,CSM 004,Active,,61.9
+30912,Redwood Travel Ltd,Professional Services,North America,Growth,2023-10-15,Partner Referral,10,CSM 008,Active,,61.5
+30913,Westhaven Software Ltd,Software,North America,Scale,2024-10-02,Paid Ads,23,CSM 039,Active,,52.7
+30914,Beacon Pharmaceuticals,Software,EMEA,Starter,2024-12-18,Paid Ads,27,CSM 035,Active,,52.6
+30915,Bayside Foods Corporation,,EMEA,Starter,2025-03-27,Community,19,CSM 032,Active,,56.3
+30916,Westhaven Pharmaceuticals,Media,North America,Scale,2023-06-03,Organic Search,14,CSM 028,Active,,40.8
+30917,Glenwood Renewable Energy,Logistics,EMEA,Enterprise,2025-02-20,Paid Ads,46,,Active,,64.8
+30918,Meadowbrook Capital Ltd,Public Sector,North America,Scale,2023-07-19,Event,34,CSM 023,Churned,2025-04-01,49.2
+30919,Riverside Technology Solutions Group,Professional Services,EMEA,Scale,2024-05-18,Outbound Sales,8,CSM 020,Active,,68.9
+30920,Willowbrook Technology Solutions PLC,Logistics,EMEA,Starter,2024-12-11,Partner Referral,64,CSM 033,Churned,2026-06-16,43.8
+30921,Ironwood Trading Limited,E-commerce,North America,Growth,2026-03-09,Community,14,CSM 031,Active,,46.7
+30922,Ironwood Marketing Limited,Logistics,APAC,Growth,2026-02-13,Outbound Sales,33,CSM 035,Active,,40.1
+30923,Seabrook Industrial Supplies Group,,North America,Starter,2023-01-26,Outbound Sales,21,CSM 035,Active,,49.8
+30924,Springwell Pharmaceuticals Limited,Healthcare,EMEA,Enterprise,2023-12-31,Outbound Sales,28,CSM 007,At Risk,,47.5
+30925,Westlake Trading Group,Fintech,LATAM,Scale,2025-03-02,Paid Ads,14,,Active,,77.6
+30926,Yorkfield Trading,Software,LATAM,Growth,2025-10-31,Partner Referral,36,CSM 023,Active,,58.3
+30927,Cavendish Business Services,Software,North America,Scale,2023-10-08,Community,7,CSM 048,Active,,42.6
+30928,Beacon Financial Services,Software,North America,Growth,2026-02-11,Partner Referral,3,CSM 006,Active,,42.1
+30929,Beacon Technologies Inc.,Public Sector,North America,Starter,2023-07-02,Paid Ads,11,CSM 007,Active,,70.6
+30930,Willowbrook Foods Ltd,E-commerce,LATAM,Growth,2025-10-23,Organic Search,1075,CSM 034,Churned,2026-10-25,49.9
+30931,Fairview Construction Inc.,Professional Services,LATAM,Starter,2023-09-29,Paid Ads,24,CSM 017,Churned,,44.6
+30932,Riverside Logistics,,EMEA,Starter,2025-12-19,Outbound Sales,27,CSM 004,Active,,42.2
+30933,Norwood Trading,Software,EMEA,Starter,2025-12-01,Organic Search,20,CSM 036,Churned,,36.8
+30934,Westbridge Distribution Inc.,E-commerce,EMEA,Growth,2025-08-06,Paid Ads,21,CSM 024,At Risk,,55.6
+30935,Alderbrook Packaging Group,Fintech,North America,Starter,2024-06-02,Product Hunt,35,CSM 006,Active,,64.3
+30936,Bluewater Construction Inc.,Healthcare,North America,Growth,2023-05-15,Partner Referral,23,CSM 025,Active,,60.7
+30937,Oakridge Logistics,Software,APAC,Starter,2024-05-09,Partner Referral,56,CSM 020,Active,,64.9
+30938,Lakeshore Healthcare,,North America,Starter,2024-07-17,Event,10,CSM 010,Active,,49.2
+30939,Oakridge Telecommunications Ltd,Fintech,APAC,Starter,2025-06-28,Outbound Sales,40,CSM 014,Active,,44.8
+30940,Briarwood Properties,Fintech,APAC,Growth,2026-01-02,Outbound Sales,19,,Active,,56.7
+30941,Crestline Engineering Ltd,Manufacturing,North America,Starter,2025-10-08,Community,6,,Active,,47.6
+30942,Hawthorne Agriculture,Fintech,APAC,Growth,2024-10-04,Outbound Sales,12,CSM 046,Active,,38.1
+30943,Ridgeway Agriculture Group,Software,APAC,Starter,2026-02-22,Community,32,,Active,,42.0
+30944,Langford Distribution,Logistics,North America,Scale,2024-11-16,Organic Search,11,CSM 015,At Risk,,58.3
+30945,Ashford Technologies Group,Healthcare,APAC,Enterprise,2026-06-15,Paid Ads,22,CSM 005,Active,,73.2
+30946,Juniper Consumer Products,Education,North America,Starter,2023-09-18,Outbound Sales,4,CSM 023,At Risk,,72.5
+30947,Elmhurst Automotive Limited,Healthcare,North America,Scale,2026-04-26,Paid Ads,30,CSM 040,Active,,71.3
+30948,Bluewater Technologies Group,Healthcare,EMEA,Growth,2025-05-26,Event,11,CSM 012,Active,,73.4
+30949,Juniper Trading Inc.,Software,EMEA,Growth,2023-05-07,Outbound Sales,26,CSM 001,Active,,58.3
+30950,Lakeshore Telecommunications Ltd,Manufacturing,APAC,Enterprise,2025-11-09,Organic Search,2231,CSM 026,Active,,29.8
+30951,Wellington Manufacturing,Education,North America,Starter,2025-02-26,Partner Referral,18,CSM 005,Active,,44.9
+30952,Crestview Logistics,Manufacturing,EMEA,Starter,2025-09-07,Outbound Sales,3048,CSM 008,Active,,63.1
+30953,Highland Financial Services Ltd,E-commerce,EMEA,Scale,2023-05-09,Outbound Sales,26,,Active,,47.3
+30954,Westlake Automotive Ltd,Fintech,North America,Starter,2026-05-16,Paid Ads,15,CSM 037,Active,,71.3
+30955,Brighton Technology Solutions Ltd,Education,North America,Growth,2026-02-14,Organic Search,26,CSM 014,Active,,41.3
+30956,Wellington Media Inc.,E-commerce,North America,Growth,2023-03-21,Outbound Sales,36,CSM 010,Active,,49.6
+30957,Monarch Technology Solutions Ltd,Software,EMEA,Growth,2024-04-02,Organic Search,34,,Active,,55.0
+30958,Foxhall Engineering Limited,,EMEA,Starter,2026-05-17,Paid Ads,26,CSM 020,Active,,63.1
+30959,Fieldstone Automotive Group,Fintech,North America,Enterprise,2024-12-27,Organic Search,5,CSM 015,Active,,41.7
+30960,Longview Data Services,Manufacturing,North America,Starter,2023-12-19,Event,32,CSM 023,Active,,36.6
+30961,Windermere Distribution Ltd,Logistics,North America,Enterprise,2024-05-10,Outbound Sales,55,CSM 024,Active,,73.6
+30962,Ironwood Logistics Group,Professional Services,North America,Scale,2024-02-11,Paid Ads,47,CSM 005,Active,,62.2
+30963,Sterling Insurance Group,Fintech,North America,Starter,2026-04-16,Outbound Sales,15,CSM 026,Active,,54.5
+30964,Valewood Medical Services Ltd,E-commerce,APAC,Growth,2024-04-01,Outbound Sales,72,CSM 008,Active,,49.4
+30965,Kensington Capital,Software,North America,Enterprise,2023-10-02,Organic Search,12,CSM 005,Active,,56.4
+30966,Alderbrook Insurance Inc.,Software,EMEA,Scale,2023-12-08,Partner Referral,40,CSM 015,Active,,54.9
+30967,Evergreen Data Services Ltd,Software,EMEA,Starter,2026-02-15,Product Hunt,9,CSM 038,Active,,75.0
+30968,Bluewater Telecommunications Limited,Education,North America,Growth,2024-02-18,Partner Referral,28,,Active,,36.1
+30969,Woodland Renewable Energy Group,Software,North America,Starter,2026-02-10,Organic Search,25,CSM 008,Active,,38.0
+30970,Woodland Data Services,Software,North America,Enterprise,2023-09-26,Organic Search,11,,Active,,53.7
+30971,Fieldstone Industrial Supplies Inc.,,North America,Starter,2025-01-07,Paid Ads,15,CSM 011,Active,,30.3
+30972,Summit Consumer Products Ltd,Fintech,LATAM,Starter,2023-07-07,Outbound Sales,13,CSM 008,Active,,48.8
+30973,Meadowbrook Packaging,Healthcare,EMEA,Starter,2023-10-19,Community,33,CSM 013,Active,,82.9
+30974,Riverside Foods Ltd,Education,APAC,Scale,2024-04-11,Event,7,CSM 047,Active,,33.2
+30975,Kingsley Professional Services Corporation,Software,North America,Growth,2026-04-13,Outbound Sales,48,,Active,,52.8
+30976,Woodland Travel Ltd,Education,North America,Scale,2026-05-19,Community,14,CSM 002,Active,,46.4
+30977,Cedarbrook Foods Group,E-commerce,North America,Starter,2024-05-15,Organic Search,2,CSM 032,Active,,62.6
+30978,Cavendish Renewable Energy,,EMEA,Scale,2023-06-24,Organic Search,18,CSM 024,Active,,52.1
+30979,Valewood Packaging Inc.,Fintech,APAC,Enterprise,2023-05-22,Outbound Sales,9,CSM 017,Active,,66.7
+30980,Willowbrook Technology Solutions,Software,LATAM,Scale,2023-06-26,Partner Referral,11,CSM 036,Active,,41.6
+30981,Kingsley Digital Services,Fintech,APAC,Growth,2026-05-19,Outbound Sales,14,CSM 023,At Risk,,43.4
+30982,Seabrook Software Group,Healthcare,EMEA,Growth,2024-04-17,Partner Referral,19,CSM 023,Active,,72.4
+30983,Fairview Building Materials,Software,North America,Scale,2023-03-03,Organic Search,37,CSM 034,Active,,78.1
+30984,Willowbrook Marketing,,EMEA,Scale,2023-07-27,Partner Referral,27,CSM 018,Active,,77.7
+30985,Highland Construction,Software,North America,Enterprise,2023-03-09,Community,17,CSM 001,Churned,2024-01-20,55.9
+30986,Brighton Digital Services,Manufacturing,EMEA,Starter,2026-06-02,Organic Search,16,CSM 014,Active,,36.6
+30987,Bluewater Travel Ltd,Manufacturing,EMEA,Starter,2025-11-01,Partner Referral,17,CSM 031,Active,,38.8
+30988,Silverline Transport Ltd,Software,APAC,Starter,2024-06-02,Partner Referral,2670,CSM 044,Active,,46.2
+30989,Penfield Properties Inc.,Fintech,APAC,Growth,2026-07-03,Outbound Sales,28,CSM 048,Active,,72.5
+30990,Penfield Technology Solutions Group,Education,North America,Scale,2023-06-29,Paid Ads,12,CSM 022,Churned,2023-12-29,64.1
+30991,Westbridge Energy Limited,Fintech,APAC,Starter,2025-03-01,Community,15,CSM 008,Active,,59.7
+30992,Highland Data Services Ltd,Software,North America,Starter,2025-01-28,Partner Referral,16,CSM 033,Churned,,31.6
+30993,Summit Real Estate PLC,Fintech,APAC,Enterprise,2023-08-21,Outbound Sales,34,CSM 045,Active,,55.3
+30994,Newbridge Consumer Products,Education,North America,Starter,2024-02-09,Paid Ads,15,,Active,,56.8
+30995,Westbridge Distribution,Manufacturing,EMEA,Starter,2026-01-28,Organic Search,32,CSM 049,Active,,82.1
+30996,Lakeshore Transport Group,E-commerce,North America,Scale,2024-02-17,Product Hunt,29,CSM 025,Active,,40.0
+30997,Foxhall Media Ltd,Logistics,APAC,Growth,2024-02-23,Organic Search,42,CSM 027,Active,,53.8
+30998,Harbourview Professional Services Group,Healthcare,North America,Scale,2023-09-18,Outbound Sales,62,CSM 011,At Risk,,46.5
+30999,Wellington Resources Group,Software,EMEA,Growth,2025-02-07,Organic Search,44,CSM 006,Active,,40.4
+31000,Lakeshore Technologies Ltd,Software,North America,Scale,2026-03-11,Paid Ads,49,CSM 028,Active,,53.1
+31001,Brighton Resources Ltd,Manufacturing,APAC,Starter,2026-07-10,Organic Search,6,,At Risk,,50.7
+31002,Summit Marketing Ltd,Education,EMEA,Growth,2026-03-01,Organic Search,21,CSM 001,Active,,43.7
+31003,Crestview Logistics Limited,Media,EMEA,Growth,2023-11-05,Organic Search,45,CSM 007,Active,,69.1
+31004,Cedarbrook Insurance Ltd,Media,LATAM,Scale,2024-05-22,Product Hunt,16,,Active,,37.5
+31005,Foxhall Technologies,Education,APAC,Scale,2023-08-20,Outbound Sales,1689,CSM 034,Active,,53.7
+31006,Cavendish Building Materials Inc.,Media,North America,Growth,2025-09-09,Outbound Sales,26,CSM 012,Active,,43.0
+31007,Newbridge Industrial Supplies Corporation,E-commerce,EMEA,Scale,2023-07-24,Organic Search,27,CSM 005,Churned,2025-07-14,52.3
+31008,Penfield Energy Corporation,Healthcare,North America,Growth,2024-11-04,Community,18,CSM 037,Active,,70.5
+31009,Sterling Industrial Supplies Group,Healthcare,North America,Starter,2023-10-08,Community,9,CSM 008,Active,,68.2
+31010,Highland Networks PLC,,North America,Starter,2024-12-03,Outbound Sales,1571,CSM 006,Active,,55.6
+31011,Dunmore Capital,Media,EMEA,Enterprise,2025-12-15,Event,23,CSM 036,Active,,45.3
+31012,Ironwood Agriculture,Logistics,North America,Scale,2026-05-14,Organic Search,33,CSM 043,Active,,44.1
+31013,Westbridge Real Estate PLC,,EMEA,Growth,2024-02-16,Outbound Sales,22,CSM 007,Active,,56.0
+31014,Windermere Retail Ltd,Software,EMEA,Scale,2025-01-23,Organic Search,15,CSM 029,Active,,52.1
+31015,Bayside Security Group,E-commerce,EMEA,Enterprise,2025-11-30,Event,47,CSM 007,Active,,35.2
+31016,Eastwood Business Services Ltd,Logistics,North America,Growth,2026-04-11,Organic Search,20,CSM 034,At Risk,,73.8
+31017,Ridgeway Capital Ltd,Fintech,North America,Starter,2023-01-28,Partner Referral,45,CSM 004,Active,,77.1
+31018,Fairview Networks,E-commerce,LATAM,Scale,2024-03-07,Partner Referral,25,CSM 043,At Risk,,48.6
+31019,Monarch Technology Solutions Group,Manufacturing,EMEA,Scale,2023-09-12,Organic Search,26,CSM 004,Active,,50.0
+31020,Maplewood Industrial Supplies Inc.,Public Sector,EMEA,Starter,2023-08-31,Outbound Sales,31,CSM 017,Active,,57.4
+31021,Silverline Medical Services Limited,Software,North America,Growth,2026-01-01,Paid Ads,17,CSM 011,Active,,59.8
+31022,Evergreen Industrial Supplies,E-commerce,APAC,Growth,2023-08-26,Organic Search,43,CSM 022,Active,,62.0
+31023,Summit Engineering,Software,EMEA,Growth,2025-11-10,Paid Ads,19,CSM 042,Active,,59.0
+31024,Woodland Resources Group,E-commerce,North America,Growth,2023-07-29,Product Hunt,39,CSM 002,Active,,54.1
+31025,Northfield Technologies Limited,Software,North America,Growth,2025-05-09,Event,15,,Active,,51.1
+31026,Norwood Agriculture PLC,Logistics,EMEA,Growth,2023-07-06,Community,26,CSM 023,Active,,40.3
+31027,Glenwood Technology Solutions Limited,,LATAM,Growth,2024-05-14,Outbound Sales,40,CSM 003,Active,,54.0
+31028,Lakewood Distribution Ltd,Software,APAC,Growth,2026-06-30,Partner Referral,22,CSM 003,Active,,57.7
+31029,Briarwood Business Services Limited,Media,North America,Starter,2023-04-13,Paid Ads,12,CSM 012,Active,,59.7
+31030,Crestview Real Estate,Software,LATAM,Growth,2023-11-12,Organic Search,85,CSM 007,Churned,2026-03-25,43.0
+31031,Longview Energy Ltd,Public Sector,EMEA,Starter,2023-10-02,Paid Ads,30,CSM 035,Churned,,33.1
+31032,Willowbrook Agriculture Ltd,Logistics,EMEA,Starter,2025-10-30,Organic Search,9,CSM 032,Active,,55.0
+31033,Yorkfield Medical Services Ltd,Manufacturing,APAC,Growth,2025-02-28,Outbound Sales,32,,Active,,77.6
+31034,Meadowbrook Education Group,Manufacturing,North America,Growth,2025-01-17,Product Hunt,11,CSM 034,Churned,2026-08-14,28.5
+31035,Ironwood Technologies Group,Fintech,APAC,Growth,2023-01-21,Partner Referral,28,CSM 005,Active,,60.2
+31036,Meadowbrook Engineering Ltd,Fintech,North America,Starter,2024-09-18,Community,27,,Active,,43.3
+31037,Pinnacle Resources,Education,EMEA,Scale,2025-02-19,Partner Referral,24,CSM 004,At Risk,,56.6
+31038,Westlake Engineering,Logistics,EMEA,Growth,2026-01-14,Outbound Sales,20,CSM 046,Active,,47.0
+31039,Fairview Building Materials Ltd,Healthcare,North America,Starter,2026-05-27,Outbound Sales,15,CSM 010,Active,,44.9
+31040,Dunmore Marketing Ltd,Media,APAC,Starter,2025-10-24,Organic Search,10,CSM 044,Active,,79.1
+31041,Summit Real Estate Ltd,E-commerce,North America,Growth,2025-06-10,Outbound Sales,38,CSM 036,Active,,54.3
+31042,Glenwood Pharmaceuticals Inc.,Professional Services,EMEA,Enterprise,2025-05-03,Product Hunt,1675,CSM 048,Active,,68.2
+31043,Newbridge Distribution Limited,Manufacturing,LATAM,Scale,2026-02-22,Product Hunt,7,CSM 013,Active,,38.1
+31044,Windermere Education Group,Manufacturing,EMEA,Growth,2026-05-31,Paid Ads,47,CSM 034,Active,,48.4
+31045,Silverline Healthcare Limited,Software,EMEA,Growth,2024-11-06,Organic Search,29,,At Risk,,35.0
+31046,Crestline Technology Solutions,Logistics,North America,Starter,2024-11-16,Partner Referral,45,CSM 032,Churned,2026-08-08,51.4
+31047,Crestline Agriculture Inc.,Software,APAC,Enterprise,2024-11-12,Organic Search,4,CSM 024,Active,,59.6
+31048,Bayside Technology Solutions Limited,Manufacturing,LATAM,Starter,2023-11-05,Paid Ads,20,CSM 026,Active,,33.3
+31049,Windermere Properties,Professional Services,EMEA,Growth,2025-04-13,Outbound Sales,27,CSM 009,Active,,31.9
+31050,Ashford Retail Group,Software,EMEA,Starter,2025-12-27,Organic Search,22,CSM 040,Active,,67.1
+31051,Eastwood Resources,Fintech,North America,Starter,2023-03-28,Organic Search,45,CSM 017,Active,,78.2
+31052,Bluewater Education,Professional Services,North America,Starter,2026-01-06,Paid Ads,73,CSM 027,Active,,52.1
+31053,Ashford Distribution Group,Fintech,North America,Growth,2026-05-17,Partner Referral,69,CSM 009,Active,,81.6
+31054,Norwood Capital Ltd,Healthcare,EMEA,Starter,2023-10-31,Community,6,CSM 025,Active,,62.8
+31055,Langford Media,Professional Services,EMEA,Starter,2025-11-28,Paid Ads,20,CSM 005,Active,,40.3
+31056,Whitestone Insurance Group,Professional Services,LATAM,Starter,2024-11-04,Product Hunt,4,CSM 015,Active,,38.7
+31057,Yorkfield Transport Ltd,Logistics,APAC,Enterprise,2024-08-07,Outbound Sales,54,CSM 049,Active,,64.0
+31058,Lakewood Consulting,Healthcare,EMEA,Growth,2026-05-16,Partner Referral,14,CSM 025,Active,,43.4
+31059,Summit Energy Inc.,Manufacturing,EMEA,Growth,2023-02-20,Outbound Sales,25,CSM 028,Active,,80.2
+31060,Westlake Software Limited,Fintech,North America,Starter,2023-05-30,Paid Ads,10,CSM 023,Active,,44.1
+31061,Lakewood Capital,Manufacturing,APAC,Starter,2025-09-06,Event,31,CSM 014,Active,,48.4
+31062,Clearwater Medical Services Group,Software,LATAM,Starter,2023-11-24,Community,43,CSM 034,Active,,51.7
+31063,Meridian Building Materials Group,Media,North America,Starter,2023-01-14,Partner Referral,33,CSM 025,Active,,78.4
+31064,Riverside Building Materials,Healthcare,EMEA,Starter,2024-01-02,Organic Search,9,,Active,,44.6
+31065,Evergreen Telecommunications Group,Education,North America,Growth,2025-10-06,Outbound Sales,22,CSM 041,Active,,46.6
+31066,Highland Properties,Fintech,EMEA,Starter,2023-08-08,Organic Search,10,CSM 009,Active,,50.7
+31067,Seabrook Capital Ltd,Healthcare,North America,Scale,2023-11-03,Event,9,CSM 039,Active,,43.2
+31068,Kensington Logistics PLC,Manufacturing,North America,Scale,2023-02-07,Organic Search,18,CSM 016,Churned,2025-01-10,36.1
+31069,Fieldstone Software Inc.,E-commerce,APAC,Starter,2025-04-19,Paid Ads,1293,CSM 014,Churned,,52.9
+31070,Wellington Properties Inc.,Education,North America,Scale,2023-06-02,Paid Ads,6,CSM 035,Active,,49.0
+31071,Sterling Consumer Products,Logistics,LATAM,Growth,2024-08-14,Outbound Sales,17,CSM 010,Active,,42.3
+31072,Meridian Capital Ltd,Public Sector,EMEA,Enterprise,2023-09-21,Partner Referral,26,CSM 047,Active,,40.4
+31073,Glenwood Foods Ltd,Manufacturing,APAC,Starter,2026-04-03,Outbound Sales,14,CSM 018,Active,,74.8
+31074,Langford Foods Limited,Manufacturing,North America,Scale,2025-08-12,Organic Search,25,CSM 002,Active,,45.0
+31075,Newbridge Pharmaceuticals Limited,Manufacturing,APAC,Growth,2023-09-20,Event,46,CSM 019,Active,,55.1
+31076,Eastwood Automotive Group,Software,North America,Growth,2023-04-29,Organic Search,16,CSM 050,Churned,2024-09-08,34.4
+31077,Elmhurst Medical Services Group,Fintech,North America,Growth,2025-01-23,Paid Ads,45,CSM 003,Active,,63.2
+31078,Lakeshore Financial Services Ltd,E-commerce,LATAM,Enterprise,2025-05-25,Outbound Sales,40,CSM 011,Active,,52.2
+31079,Crown Point Logistics PLC,Education,North America,Growth,2025-04-29,Organic Search,27,CSM 039,Active,,40.7
+31080,Goldcrest Trading Limited,Software,EMEA,Growth,2026-02-24,Paid Ads,5,CSM 046,Active,,34.1
+31081,Bridgewater Building Materials Ltd,Professional Services,North America,Starter,2026-07-23,Partner Referral,38,,Active,,26.5
+31082,Westhaven Construction Group,Software,APAC,Scale,2023-12-19,Organic Search,23,CSM 047,Active,,48.0
+31083,Kingsley Building Materials Limited,E-commerce,APAC,Growth,2024-02-18,Event,3,CSM 016,Churned,2025-08-26,46.2
+31084,Foxhall Healthcare Group,Logistics,North America,Starter,2025-05-22,Paid Ads,15,CSM 026,Active,,28.9
+31085,Parkside Digital Services Ltd,,EMEA,Enterprise,2025-01-25,Event,35,CSM 047,Active,,48.0
+31086,Maplewood Engineering Limited,,North America,Growth,2024-03-04,Paid Ads,23,CSM 040,Active,,45.3
+31087,Woodland Pharmaceuticals Corporation,E-commerce,EMEA,Growth,2025-07-17,Partner Referral,21,,Active,,79.6
+31088,Sterling Pharmaceuticals Group,E-commerce,North America,Starter,2025-11-15,Organic Search,48,,Active,,78.2
+31089,Meadowbrook Professional Services Limited,Healthcare,North America,Enterprise,2023-11-13,Organic Search,9,CSM 019,Active,,74.3
+31090,Woodland Medical Services Inc.,Fintech,North America,Scale,2025-09-10,Partner Referral,8,CSM 025,Active,,37.5
+31091,Eastwood Financial Services Ltd,,North America,Starter,2026-02-13,Organic Search,40,CSM 026,Active,,50.1
+31092,Lakewood Manufacturing,Professional Services,APAC,Starter,2025-04-18,Organic Search,18,CSM 012,Active,,63.7
+31093,Windermere Real Estate Inc.,Software,North America,Enterprise,2024-10-07,Organic Search,70,CSM 006,Active,,54.8
+31094,Redstone Packaging Group,Fintech,North America,Enterprise,2024-02-13,Community,64,CSM 048,Active,,57.2
+31095,Stonebridge Hospitality Limited,E-commerce,EMEA,Starter,2024-04-26,Outbound Sales,27,CSM 049,Active,,69.1
+31096,Ironwood Energy,Logistics,EMEA,Enterprise,2024-03-19,Outbound Sales,19,CSM 024,Active,,49.8
+31097,Redwood Business Services,Education,APAC,Starter,2024-02-29,Event,17,CSM 022,Active,,60.4
+31098,Oakridge Trading,E-commerce,North America,Starter,2023-11-01,Product Hunt,34,CSM 042,Active,,51.6
+31099,Yorkfield Software Corporation,Manufacturing,North America,Starter,2026-06-17,Organic Search,24,CSM 045,Active,,65.6
+31100,Longview Logistics Ltd,Fintech,APAC,Growth,2023-01-19,Organic Search,11,CSM 042,Active,,55.9
+31101,Beacon Manufacturing Inc.,E-commerce,North America,Growth,2025-07-10,Outbound Sales,7,,Churned,2026-07-28,49.1
+31102,Woodland Networks,Healthcare,EMEA,Enterprise,2025-09-12,Outbound Sales,26,CSM 003,Active,,48.7
+31103,Meridian Properties Corporation,Professional Services,North America,Starter,2025-02-09,Organic Search,16,CSM 020,Active,,44.1
+31104,Sterling Medical Services,Media,North America,Starter,2023-09-04,Paid Ads,7,CSM 033,Active,,37.9
+31105,Harbourview Agriculture Ltd,Manufacturing,North America,Growth,2026-03-02,Outbound Sales,34,CSM 032,At Risk,,46.4
+31106,Yorkfield Building Materials,Fintech,North America,Starter,2023-12-24,Outbound Sales,80,CSM 045,Active,,65.9
+31107,Alderbrook Renewable Energy Group,Manufacturing,LATAM,Starter,2024-10-15,Outbound Sales,13,,Churned,,42.6
+31108,Cavendish Data Services,Software,North America,Starter,2023-08-22,Paid Ads,26,CSM 037,Active,,65.7
+31109,Northfield Insurance Limited,Professional Services,North America,Scale,2024-09-05,Organic Search,1,CSM 028,Churned,2026-11-08,52.1
+31110,Arbor Building Materials Group,Software,APAC,Starter,2023-06-03,Organic Search,12,,Active,,49.4
+31111,Harbourview Financial Services Corporation,Manufacturing,APAC,Starter,2026-01-16,Partner Referral,1479,CSM 009,Churned,,52.7
+31112,Kensington Capital Limited,Professional Services,LATAM,Starter,2025-02-13,Partner Referral,14,CSM 048,Active,,69.4
+31113,Yorkfield Trading Group,Manufacturing,North America,Starter,2023-07-16,Partner Referral,12,CSM 013,Active,,62.6
+31114,Bridgewater Real Estate Ltd,Education,EMEA,Growth,2024-01-31,Partner Referral,30,CSM 026,Active,,56.4
+31115,Aston Manufacturing Limited,Education,EMEA,Growth,2024-11-19,Outbound Sales,9,CSM 028,Active,,58.2
+31116,Lakeshore Digital Services,E-commerce,EMEA,Growth,2025-06-27,Paid Ads,10,CSM 021,Active,,37.4
+31117,Sterling Automotive Group,Fintech,North America,Starter,2024-12-31,Partner Referral,2056,CSM 049,Active,,49.8
+31118,Glenwood Digital Services Group,Healthcare,LATAM,Starter,2025-08-10,Outbound Sales,22,CSM 042,Active,,68.4
+31119,Juniper Media Limited,E-commerce,North America,Scale,2023-01-08,Partner Referral,46,CSM 024,Active,,37.6
+31120,Silverline Building Materials,Manufacturing,APAC,Starter,2024-01-21,Product Hunt,27,CSM 043,Active,,54.9
+31121,Sterling Insurance Ltd,Fintech,EMEA,Growth,2024-10-07,Community,15,CSM 045,Active,,47.3
+31122,Westbridge Industrial Supplies Corporation,Media,North America,Starter,2024-07-12,Community,12,CSM 016,Active,,70.6
+31123,Fairview Security,Manufacturing,North America,Growth,2026-03-17,Outbound Sales,23,CSM 024,Active,,64.0
+31124,Bayside Real Estate Group,Fintech,EMEA,Starter,2025-08-15,Paid Ads,15,CSM 042,Active,,75.4
+31125,Kingsley Transport Ltd,Fintech,APAC,Starter,2024-02-26,Product Hunt,43,CSM 009,At Risk,,65.0
+31126,Elmhurst Transport Group,Manufacturing,LATAM,Growth,2025-07-22,Community,36,CSM 038,Churned,,68.9
+31127,Bayside Education Ltd,Media,North America,Starter,2023-10-03,Paid Ads,46,CSM 044,At Risk,,45.2
+31128,Sterling Technologies Inc.,Fintech,North America,Growth,2024-11-24,Community,39,,Active,,44.1
+31129,Springwell Retail,Professional Services,APAC,Enterprise,2024-04-09,Paid Ads,24,CSM 027,Active,,35.1
+31130,Meridian Energy Inc.,Software,North America,Scale,2025-01-18,Outbound Sales,19,CSM 008,At Risk,,54.5
+31131,Lakeshore Travel,Education,EMEA,Starter,2025-10-21,Organic Search,11,CSM 044,At Risk,,39.9
+31132,Beacon Properties,Professional Services,North America,Enterprise,2024-11-13,Partner Referral,9,CSM 037,Active,,74.4
+31133,Newbridge Real Estate Limited,E-commerce,LATAM,Enterprise,2025-06-18,Outbound Sales,2149,CSM 047,Active,,57.6
+31134,Cedarbrook Capital Inc.,E-commerce,North America,Starter,2025-10-12,Community,52,CSM 041,Active,,43.8
+31135,Clearwater Security Limited,Fintech,EMEA,Growth,2024-12-10,Paid Ads,39,,Active,,23.0
+31136,Aston Industrial Supplies,Fintech,LATAM,Growth,2023-03-08,Organic Search,12,CSM 015,Churned,2024-04-01,70.1
+31137,Crown Point Transport PLC,Professional Services,APAC,Growth,2024-10-16,Outbound Sales,47,CSM 036,Active,,37.7
+31138,Clearwater Media,E-commerce,EMEA,Growth,2023-03-29,Product Hunt,52,CSM 005,Active,,48.5
+31139,Westbridge Consumer Products Ltd,Software,LATAM,Growth,2026-07-16,Partner Referral,15,,At Risk,,56.8
+31140,Silverline Insurance,Healthcare,EMEA,Starter,2025-08-31,Community,69,CSM 027,Churned,,55.7
+31141,Greenfield Industrial Supplies,Logistics,EMEA,Growth,2023-03-19,Outbound Sales,10,CSM 046,Active,,48.3
+31142,Wellington Security Group,Fintech,LATAM,Starter,2024-05-23,Event,9,CSM 043,Active,,36.2
+31143,Alderbrook Technology Solutions Group,Manufacturing,EMEA,Starter,2025-03-27,Partner Referral,107,CSM 023,Churned,2026-04-20,42.5
+31144,Eastwood Data Services Corporation,Media,North America,Growth,2025-06-26,Outbound Sales,2,CSM 029,Active,,82.8
+31145,Newbridge Professional Services Limited,,North America,Scale,2024-09-20,Community,19,CSM 022,Active,,49.3
+31146,Elmhurst Software Group,Manufacturing,APAC,Growth,2023-03-11,Partner Referral,14,CSM 046,Active,,65.2
+31147,Westbridge Travel Ltd,,LATAM,Scale,2024-04-12,Paid Ads,1890,CSM 002,Active,,34.8
+31148,Foxhall Resources Group,Manufacturing,EMEA,Scale,2024-12-21,Paid Ads,16,CSM 021,Churned,2026-02-26,44.8
+31149,Parkside Pharmaceuticals Group,Public Sector,North America,Growth,2023-10-02,Product Hunt,13,CSM 012,Active,,60.2
+31150,Whitestone Marketing Ltd,Public Sector,LATAM,Enterprise,2025-12-25,Paid Ads,43,CSM 032,Active,,39.3
+31151,Norwood Industrial Supplies,Professional Services,North America,Starter,2023-09-15,Paid Ads,9,CSM 050,Active,,63.1
+31152,Northfield Digital Services,Media,North America,Scale,2024-09-25,Organic Search,25,CSM 030,Active,,62.6
+31153,Maplewood Renewable Energy,Manufacturing,North America,Scale,2025-10-11,Organic Search,34,CSM 003,At Risk,,51.5
+31154,Aston Software Group,Software,North America,Enterprise,2025-12-29,Organic Search,49,CSM 049,At Risk,,58.5
+31155,Willowbrook Packaging,Education,North America,Growth,2024-03-25,Event,37,CSM 045,Active,,44.4
+31156,Highland Technologies,Media,North America,Scale,2025-07-23,Community,80,CSM 017,Active,,40.6
+31157,Goldcrest Consulting Group,Healthcare,EMEA,Starter,2024-11-27,Partner Referral,17,,Active,,51.9
+31158,Silverline Distribution Corporation,Manufacturing,North America,Starter,2024-11-12,Organic Search,28,CSM 040,Active,,53.4
+31159,Parkside Hospitality Inc.,Healthcare,North America,Growth,2023-12-09,Product Hunt,30,CSM 021,Churned,2025-03-04,40.9
+31160,Summit Security,Professional Services,EMEA,Starter,2024-07-21,Event,15,CSM 008,Active,,58.0
+31161,Ashford Technologies,Fintech,North America,Scale,2024-03-21,Partner Referral,21,CSM 023,At Risk,,65.2
+31162,Brighton Media PLC,Education,LATAM,Growth,2024-08-09,Outbound Sales,15,CSM 044,Active,,60.8
+31163,Wellington Networks Limited,E-commerce,APAC,Starter,2024-02-16,Paid Ads,26,CSM 006,Active,,65.8
+31164,Bridgewater Foods Group,,APAC,Starter,2026-07-16,Partner Referral,22,CSM 032,At Risk,,50.4
+31165,Ridgeway Retail Ltd,Healthcare,North America,Growth,2025-10-31,Organic Search,23,CSM 034,Active,,71.2
+31166,Beacon Construction Ltd,Education,APAC,Growth,2026-06-15,Outbound Sales,38,CSM 027,Active,,38.3
+31167,Fairview Real Estate Ltd,Software,EMEA,Growth,2026-06-30,Outbound Sales,94,,Active,,54.9
+31168,Bridgewater Networks Ltd,Fintech,North America,Starter,2023-01-11,Organic Search,13,CSM 027,Active,,54.8
+31169,Harbourview Industrial Supplies Limited,Education,APAC,Scale,2023-04-17,Community,24,CSM 013,Active,,43.4
+31170,Clearwater Digital Services Inc.,Healthcare,APAC,Scale,2023-04-29,Organic Search,9,CSM 006,Churned,2024-02-16,44.2
+31171,Oakridge Networks Corporation,,EMEA,Starter,2024-09-17,Paid Ads,16,CSM 029,Churned,2025-04-08,36.5
+31172,Maplewood Technology Solutions Ltd,Education,North America,Growth,2023-03-30,Paid Ads,20,CSM 048,Churned,2025-11-08,44.8
+31173,Harbourview Technology Solutions Inc.,Healthcare,North America,Growth,2023-11-21,Outbound Sales,33,CSM 024,Active,,45.8
+31174,Hawthorne Real Estate Corporation,Education,EMEA,Growth,2026-03-28,Community,15,CSM 007,Active,,47.8
+31175,Harbourview Packaging,Fintech,EMEA,Starter,2024-11-12,Partner Referral,12,CSM 006,Churned,2025-06-06,41.9
+31176,Fairview Networks Corporation,E-commerce,North America,Starter,2026-01-28,Organic Search,48,CSM 005,Active,,69.1
+31177,Meridian Infrastructure,Public Sector,APAC,Growth,2024-04-28,Paid Ads,17,CSM 037,At Risk,,42.7
+31178,Pinnacle Financial Services Group,Professional Services,North America,Enterprise,2023-05-09,Organic Search,13,CSM 022,Active,,34.8
+31179,Windermere Energy,Logistics,North America,Starter,2024-01-21,Outbound Sales,6,CSM 008,Active,,65.0
+31180,Whitestone Renewable Energy Inc.,Education,EMEA,Growth,2026-04-12,Partner Referral,12,,Churned,,34.5
+31181,Redwood Security,Education,North America,Growth,2025-05-07,Organic Search,35,,Active,,77.7
+31182,Crestline Education Ltd,Manufacturing,North America,Scale,2023-11-17,Paid Ads,33,,At Risk,,61.5
+31183,Bridgewater Technologies Ltd,Fintech,North America,Starter,2025-12-04,Paid Ads,28,,Active,,63.1
+31184,Monarch Medical Services Limited,E-commerce,North America,Starter,2023-01-31,Organic Search,5,CSM 009,Active,,46.1
+31185,Arbor Medical Services Limited,E-commerce,LATAM,Starter,2023-11-19,Organic Search,18,CSM 042,Active,,64.8
+31186,Westhaven Construction PLC,Healthcare,EMEA,Starter,2023-04-03,Paid Ads,78,CSM 017,Active,,56.4
+31187,Brighton Data Services Group,,LATAM,Growth,2026-06-04,Product Hunt,11,CSM 003,Active,,58.6
+31188,Greenfield Distribution Limited,Education,EMEA,Growth,2024-12-08,Outbound Sales,45,CSM 033,Active,,70.0
+31189,Seabrook Industrial Supplies Inc.,Logistics,North America,Starter,2025-12-07,Paid Ads,24,,Active,,61.7
+31190,Longview Software Limited,Manufacturing,LATAM,Starter,2025-09-27,Organic Search,53,CSM 031,At Risk,,49.8
+31191,Redstone Professional Services Ltd,Healthcare,EMEA,Growth,2025-08-19,Organic Search,11,CSM 004,Active,,57.3
+31192,Norwood Marketing Group,Manufacturing,LATAM,Starter,2024-10-21,Outbound Sales,27,CSM 004,Active,,47.4
+31193,Redwood Automotive,Software,North America,Starter,2024-08-25,Outbound Sales,31,CSM 013,Active,,53.2
+31194,Redstone Digital Services,Software,North America,Starter,2026-06-04,Community,22,CSM 007,Active,,52.3
+31195,Lakeshore Technologies Corporation,Public Sector,North America,Starter,2025-11-15,Outbound Sales,26,CSM 037,Active,,55.3
+31196,Maplewood Trading Group,Media,North America,Growth,2025-03-20,Partner Referral,63,CSM 023,Churned,2025-10-21,60.8
+31197,Cavendish Agriculture,Fintech,EMEA,Growth,2023-08-15,Organic Search,17,CSM 031,Churned,2025-07-06,35.5
+31198,Rosewood Distribution Corporation,Education,EMEA,Growth,2025-09-20,Organic Search,4,CSM 026,Active,,65.6
+31199,Juniper Trading Group,Software,North America,Scale,2024-08-20,Partner Referral,24,CSM 023,Active,,49.8
+31200,Fairview Transport,Healthcare,EMEA,Growth,2024-09-07,Partner Referral,34,CSM 027,Active,,64.1
