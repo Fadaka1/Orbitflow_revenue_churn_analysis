@@ -143,6 +143,8 @@ It includes user identifiers, account references, user creation dates, user role
 - User activity and engagement.
 - Assessment of account-level product adoption.
 
+The raw dataset is attached to the OrbitFlow_Saas_Raw_Dataset_Folder.
+
 
 
 
