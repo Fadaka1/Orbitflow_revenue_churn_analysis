@@ -1,0 +1,1201 @@
+Ticket_ID,Account_ID,User_ID,Created_AT,Issue_Category,Priority,Ticket_Status,Resolution_Hours,Resolution_Date,Resolution_Time,Support_Channel,Customer_Messages,Related_Feature
+750000,30717,,19/11/2025 22:00,Access Request,P4,Open,,,,Chat,1,Mobile App
+750001,30422,60994,18/03/2026 13:59,Feature Request,P4,Resolved,12.9,19/03/2026,02:53:42,Chat,2,Data Connector
+750002,30918,,02/03/2024 18:59,Onboarding,P3,Resolved,3.4,02/03/2024,22:22:25,Chat,2,Approval Center
+750003,30727,,25/04/2026 11:43,Data Export,P2,Resolved,17,26/04/2026,04:43:47,In-App,1,Dashboard Studio
+750004,30054,60146,15/08/2025 15:58,,P2,Closed,15.3,16/08/2025,07:16:52,Email,2,Notifications
+750005,30160,61918,03/05/2025 17:09,Onboarding,P4,Escalated,,,,In-App,5,Automation Runner
+750006,31112,60970,05/09/2025 05:11,Technical Bug,P3,Open,,,,In-App,0,Mobile App
+750007,30642,,05/10/2024 10:11,Onboarding,P3,In Progress,,,,Chat,2,API Access
+750008,30738,60580,08/07/2026 11:32,Data Export,P3,Escalated,,,,Chat,1,API Access
+750009,30224,,23/08/2024 01:50,Feature Request,P2,Open,,,,Phone,3,Mobile App
+750010,30245,61998,10/12/2025 03:29,Access Request,P4,Resolved,14.2,10/12/2025,17:43:02,Chat,1,Workflow Builder
+750011,30319,62054,18/05/2024 18:31,Feature Request,P4,Open,,,,In-App,0,Template Library
+750012,30863,,28/01/2025 15:44,Billing,P1,In Progress,,,,Email,1,Template Library
+750013,31070,61574,06/11/2024 08:25,Integration,P2,In Progress,,,,Chat,2,API Access
+750014,30029,,06/05/2024 20:23,Data Export,P1,Closed,16.3,07/05/2024,12:39:49,Email,4,API Access
+750015,30112,,16/01/2024 07:33,Technical Bug,P1,In Progress,,,,Email,1,Dashboard Studio
+750016,30725,60698,16/01/2024 01:26,Billing,P2,Resolved,11.9,16/01/2024,13:17:21,Email,3,Mobile App
+750017,30425,62295,21/09/2025 10:40,Onboarding,P2,Resolved,38.9,23/09/2025,01:36:15,Email,3,Data Connector
+750018,30429,60303,12/07/2026 04:59,Access Request,P4,Closed,14.1,12/07/2026,19:03:25,Phone,4,Template Library
+750019,31164,,04/08/2024 02:54,Access Request,P3,Closed,6.8,04/08/2024,09:44:23,In-App,0,Dashboard Studio
+750020,30722,61409,15/03/2025 03:57,Onboarding,P3,Resolved,23.5,16/03/2025,03:24:21,Chat,0,Dashboard Studio
+750021,30128,,14/04/2024 06:34,Technical Bug,P3,In Progress,,,,Chat,2,Template Library
+750022,30035,61754,06/03/2025 10:14,Integration,P1,In Progress,,,,Phone,2,Template Library
+750023,31199,60051,28/05/2025 05:41,Billing,P3,In Progress,,,,Phone,5,Notifications
+750024,31162,61215,31/01/2025 22:34,Data Export,P4,Closed,10.2,01/02/2025,08:43:15,Chat,2,API Access
+750025,30327,,04/05/2025 14:58,Feature Request,P4,Resolved,29.7,05/05/2025,20:42:00,Chat,4,Notifications
+750026,30946,,19/08/2025 05:43,Technical Bug,P4,Escalated,,,,In-App,2,Workflow Builder
+750027,31094,,29/03/2025 18:46,Feature Request,P3,In Progress,,,,Phone,2,Workflow Builder
+750028,30029,60998,26/09/2025 03:51,Data Export,P3,Resolved,38.2,27/09/2025,18:03:04,In-App,0,Approval Center
+750029,31191,61335,16/10/2026 03:49,Feature Request,P4,Resolved,2.4,16/10/2026,06:11:35,Email,0,Mobile App
+750030,31029,,23/08/2024 06:02,,P3,Resolved,15.4,23/08/2024,21:23:03,Email,1,Notifications
+750031,30990,60812,15/12/2025 19:51,Feature Request,P3,In Progress,,,,Email,1,Mobile App
+750032,31011,62157,16/07/2026 23:14,Billing,P3,In Progress,,,,Chat,1,Notifications
+750033,30680,61161,01/04/2024 16:44,Data Export,P3,Resolved,73.6,04/04/2024,18:18:29,Email,3,Audit Log
+750034,30775,62489,19/12/2025 05:02,Access Request,P4,Closed,26.9,20/12/2025,07:58:05,Email,1,Dashboard Studio
+750035,30768,62139,27/04/2025 11:41,Onboarding,P2,Resolved,6.7,27/04/2025,18:20:30,Email,2,API Access
+750036,30290,61213,08/10/2026 06:27,Feature Request,P1,Resolved,12,08/10/2026,18:26:13,Phone,5,Audit Log
+750037,31100,60002,27/09/2026 20:51,Integration,P2,Resolved,12.8,28/09/2026,09:40:42,Email,2,Dashboard Studio
+750038,31155,62297,11/02/2025 13:56,Billing,P3,Resolved,2.6,11/02/2025,16:33:16,Phone,4,Template Library
+750039,31190,,12/03/2025 00:11,Data Export,P4,In Progress,,,,Email,2,API Access
+750040,30906,60253,13/11/2025 21:05,Billing,P4,Closed,13.7,14/11/2025,10:49:27,Phone,3,Automation Runner
+750041,30453,62877,03/09/2025 13:31,Data Export,P1,Open,,,,In-App,2,Approval Center
+750042,30693,,19/03/2024 00:33,Integration,P2,Resolved,6.1,19/03/2024,06:40:49,Chat,0,Notifications
+750043,30344,62024,07/11/2026 06:19,Access Request,P4,Resolved,6.8,07/11/2026,13:09:52,In-App,2,Template Library
+750044,30202,60469,29/08/2025 05:55,Feature Request,P3,Escalated,,,,Phone,2,API Access
+750045,30464,62253,01/12/2025 01:55,Technical Bug,P4,Closed,2.6,01/12/2025,04:28:56,Email,2,Approval Center
+750046,30322,61646,26/10/2026 17:50,Feature Request,P3,Escalated,,,,In-App,1,Automation Runner
+750047,30483,62928,16/03/2025 17:07,Technical Bug,P4,Resolved,29,17/03/2025,22:06:50,Chat,2,Approval Center
+750048,30350,,17/12/2024 01:23,Billing,P3,In Progress,,,,Email,1,Mobile App
+750049,31143,60545,17/08/2025 06:16,Feature Request,P3,Closed,24,18/08/2025,06:14:42,Email,3,Template Library
+750050,30667,61628,01/03/2025 20:40,Billing,P3,Open,,,,Email,1,API Access
+750051,30219,,15/04/2024 14:23,,P1,Resolved,20.8,16/04/2024,11:08:21,Phone,2,Automation Runner
+750052,30609,,16/03/2026 16:27,Technical Bug,P2,Closed,21.2,17/03/2026,13:41:03,Chat,1,Approval Center
+750053,30907,61374,16/01/2026 20:47,Integration,P4,Escalated,,,,Email,3,Workflow Builder
+750054,30626,,05/12/2024 09:51,Feature Request,P3,Resolved,4.9,05/12/2024,14:42:34,Email,0,API Access
+750055,30936,60292,03/09/2026 02:01,Onboarding,P1,Open,,,,In-App,1,Approval Center
+750056,30720,62694,13/07/2026 07:01,Data Export,P2,Open,,,,Email,1,Audit Log
+750057,31002,,18/02/2024 07:36,Access Request,P3,In Progress,,,,Email,3,Notifications
+750058,30225,61572,08/09/2024 03:13,Billing,P3,Resolved,49.2,10/09/2024,04:26:34,In-App,7,Data Connector
+750059,30184,61762,28/10/2025 13:57,Integration,P3,Resolved,16.5,29/10/2025,06:26:40,Email,0,Audit Log
+750060,30617,,06/06/2024 14:05,Data Export,P4,In Progress,,,,Email,4,Data Connector
+750061,30348,61482,20/05/2025 05:14,Onboarding,P4,Closed,15.2,20/05/2025,20:26:41,Email,1,Workflow Builder
+750062,30739,,29/06/2024 16:08,Feature Request,P4,Closed,25.4,30/06/2024,17:29:40,Email,2,Dashboard Studio
+750063,30512,60483,02/10/2026 12:29,Access Request,P3,Resolved,14,03/10/2026,02:28:20,Email,1,Dashboard Studio
+750064,30360,,31/03/2024 13:08,Data Export,P3,Open,,,,Email,3,Mobile App
+750065,31064,60896,27/06/2024 10:15,Technical Bug,P1,Resolved,4.5,27/06/2024,14:43:13,Chat,3,Audit Log
+750066,30663,60916,18/12/2024 13:04,Access Request,P1,In Progress,,,,Email,3,Automation Runner
+750067,30174,60995,30/10/2026 03:48,Technical Bug,P3,In Progress,,,,In-App,3,Template Library
+750068,31046,61473,14/06/2026 13:23,Access Request,P4,Escalated,,,,Email,5,Audit Log
+750069,30537,62219,27/10/2025 13:22,Access Request,P3,Resolved,41.7,29/10/2025,07:06:22,Email,4,Notifications
+750070,30804,61731,27/07/2025 03:23,,P4,Resolved,8.6,27/07/2025,11:58:18,Email,3,Data Connector
+750071,30263,,31/07/2024 11:56,Technical Bug,P3,Closed,10.5,31/07/2024,22:23:41,Email,0,Notifications
+750072,30813,62148,11/04/2026 07:13,Integration,P3,Resolved,4.2,11/04/2026,11:27:36,Chat,2,Template Library
+750073,31020,60979,28/04/2024 12:44,Data Export,P3,Open,,,,Phone,5,Template Library
+750074,30085,60603,05/02/2026 13:23,Feature Request,P1,Resolved,36.1,07/02/2026,01:30:32,Email,1,Notifications
+750075,30549,62215,20/11/2026 10:38,Access Request,P3,Open,,,,Chat,3,API Access
+750076,31145,62210,14/01/2025 14:19,Integration,P4,Resolved,49.3,16/01/2025,15:39:34,In-App,0,Mobile App
+750077,30800,,05/03/2024 12:49,Feature Request,P4,Resolved,20.9,06/03/2024,09:41:13,Chat,2,Mobile App
+750078,30274,60820,27/10/2026 01:09,Onboarding,P3,Open,,,,In-App,3,Data Connector
+750079,30659,,17/08/2025 17:48,Onboarding,P3,Closed,19.9,18/08/2025,13:44:33,In-App,0,Mobile App
+750080,30092,62421,30/06/2026 22:18,Billing,P2,Open,,,,Chat,1,API Access
+750081,30014,,02/04/2025 03:03,Onboarding,P2,Resolved,5.5,02/04/2025,08:32:15,Email,2,API Access
+750082,30225,,19/04/2025 17:37,Technical Bug,P3,In Progress,,,,Email,1,Mobile App
+750083,30692,61209,31/03/2026 02:16,Feature Request,P3,Resolved,36,01/04/2026,14:15:48,Chat,2,API Access
+750084,30236,,21/05/2025 17:29,Billing,P3,In Progress,,,,Phone,4,API Access
+750085,30501,61271,06/11/2024 07:45,Integration,P2,Open,,,,In-App,5,Notifications
+750086,31120,62010,08/01/2025 12:45,Technical Bug,P3,Resolved,19.9,09/01/2025,08:37:41,In-App,4,Template Library
+750087,31014,60615,01/05/2025 22:55,Feature Request,P3,Closed,10.3,02/05/2025,09:15:21,Email,2,Workflow Builder
+750088,31059,,01/08/2024 13:48,Onboarding,P1,Open,,,,In-App,1,Workflow Builder
+750089,31100,61651,09/12/2025 13:31,Technical Bug,P2,In Progress,,,,Chat,2,Automation Runner
+750090,30065,62110,24/10/2026 13:04,Feature Request,P1,Resolved,33.6,25/10/2026,22:37:47,Email,0,Mobile App
+750091,30411,60766,27/10/2024 03:14,Data Export,P1,Resolved,22.7,28/10/2024,01:54:45,In-App,2,Notifications
+750092,31118,,08/01/2025 16:27,Feature Request,P2,Resolved,33.3,10/01/2025,01:46:13,Chat,4,Audit Log
+750093,30179,60287,22/03/2026 14:16,Data Export,P2,Open,,,,Email,2,Mobile App
+750094,30128,,17/01/2025 15:07,Data Export,P3,In Progress,,,,In-App,0,Data Connector
+750095,30616,,06/01/2026 11:28,Billing,P4,Resolved,25.6,07/01/2026,13:04:16,Chat,1,API Access
+750096,30937,61774,05/03/2025 04:28,Billing,P3,Resolved,24.4,06/03/2025,04:51:56,In-App,3,Template Library
+750097,30422,61773,22/09/2026 15:10,Access Request,P4,Escalated,,,,In-App,4,Data Connector
+750098,30586,60780,28/03/2024 03:15,Integration,P1,Escalated,,,,Email,2,Mobile App
+750099,31078,,11/04/2025 00:51,Billing,P4,Open,,,,In-App,3,Notifications
+750100,30609,60079,22/07/2025 06:44,Integration,P3,Resolved,12.2,22/07/2025,18:56:05,Chat,4,Notifications
+750101,30564,,20/09/2026 10:46,Feature Request,P4,Open,,,,Chat,0,Dashboard Studio
+750102,30399,60519,15/04/2025 01:01,Billing,P3,Resolved,19.6,15/04/2025,20:38:49,Phone,1,Approval Center
+750103,30585,60298,17/04/2026 23:50,Access Request,P2,Open,,,,Email,1,Automation Runner
+750104,30835,60087,15/08/2025 10:45,Integration,P4,In Progress,,,,Chat,3,Workflow Builder
+750105,30952,,14/11/2024 00:12,Access Request,P3,In Progress,,,,Email,3,API Access
+750106,30453,62877,08/05/2024 14:34,Access Request,P3,Escalated,,,,Phone,0,Dashboard Studio
+750107,30865,61578,13/11/2025 17:31,Technical Bug,P4,Escalated,,,,Email,0,Data Connector
+750108,30030,61898,24/08/2025 16:28,Access Request,P4,Resolved,18.5,25/08/2025,11:00:04,Chat,2,Dashboard Studio
+750109,30559,60321,17/04/2026 08:03,Billing,P3,Escalated,,,,Phone,1,Data Connector
+750110,30049,62611,19/02/2026 08:13,Integration,P2,Resolved,16.3,20/02/2026,00:31:34,Phone,2,Automation Runner
+750111,31058,,01/07/2025 12:25,,P4,Escalated,,,,Email,3,Audit Log
+750112,31100,60160,27/12/2024 11:17,Access Request,P3,Resolved,9.7,27/12/2024,20:57:12,Email,2,Notifications
+750113,31003,,11/11/2024 12:46,Onboarding,P4,Resolved,9.1,11/11/2024,21:50:09,In-App,1,Automation Runner
+750114,30495,60462,19/05/2026 11:47,Billing,P3,In Progress,,,,Chat,3,Mobile App
+750115,31005,60185,24/12/2025 23:48,Onboarding,P3,Resolved,5.3,25/12/2025,05:06:08,Chat,1,Workflow Builder
+750116,30998,62402,10/11/2024 04:37,Integration,P3,Resolved,24.5,11/11/2024,05:09:17,In-App,3,Approval Center
+750117,30308,,10/03/2025 14:42,Technical Bug,P2,In Progress,,,,In-App,3,API Access
+750118,31193,,30/10/2024 21:25,Access Request,P2,Resolved,8,31/10/2024,05:27:10,Chat,5,Workflow Builder
+750119,30004,,29/08/2024 13:11,Feature Request,P3,Resolved,9.1,29/08/2024,22:15:46,Chat,4,Template Library
+750120,30505,,13/04/2024 10:23,Billing,P3,Closed,3.5,13/04/2024,13:53:20,In-App,1,Mobile App
+750121,30073,61093,05/05/2024 01:47,Onboarding,P4,Open,,,,Email,2,Data Connector
+750122,30867,61336,09/05/2026 22:45,Feature Request,P1,Resolved,38,11/05/2026,12:45:29,Email,4,Notifications
+750123,30582,,03/09/2024 10:06,Billing,P4,Resolved,36.9,04/09/2024,23:02:33,Chat,4,Workflow Builder
+750124,30804,60633,04/04/2024 14:48,Integration,P4,In Progress,,,,Email,2,Workflow Builder
+750125,30991,,29/12/2024 21:11,Technical Bug,P3,Closed,27.7,31/12/2024,00:55:46,Email,2,Dashboard Studio
+750126,30825,,27/10/2025 10:05,Technical Bug,P3,Resolved,54.8,29/10/2025,16:50:43,Chat,0,API Access
+750127,31103,61672,06/10/2026 18:50,Data Export,P4,Resolved,16.3,07/10/2026,11:09:41,Chat,0,Audit Log
+750128,30096,61875,11/08/2024 06:59,Integration,P3,Resolved,28.3,12/08/2024,11:15:48,In-App,4,Workflow Builder
+750129,30271,,29/09/2024 16:08,Access Request,P3,Resolved,18.3,30/09/2024,10:23:36,In-App,5,Data Connector
+750130,30490,62124,02/01/2025 03:29,Integration,P3,Closed,4.1,02/01/2025,07:33:29,Chat,2,Notifications
+750131,30383,,03/10/2024 22:27,Integration,P3,Closed,34.2,05/10/2024,08:37:15,Chat,4,Audit Log
+750132,30678,62165,23/03/2026 13:34,Access Request,P3,In Progress,,,,In-App,1,Audit Log
+750133,30568,,10/02/2025 09:25,Access Request,P3,Resolved,21.9,11/02/2025,07:21:44,Email,1,Data Connector
+750134,30225,60339,11/10/2026 22:09,Onboarding,P3,Resolved,26.2,13/10/2026,00:18:05,Email,1,Automation Runner
+750135,30958,,07/03/2024 07:09,Access Request,P3,Closed,2.9,07/03/2024,10:03:54,Email,2,Automation Runner
+750136,30779,62650,22/05/2026 02:12,Onboarding,P4,Resolved,19.9,22/05/2026,22:08:26,In-App,2,Automation Runner
+750137,30031,62209,04/07/2025 14:35,Integration,P3,Escalated,,,,Email,0,Mobile App
+750138,31146,,30/06/2026 18:42,Integration,P2,Closed,26.2,01/07/2026,20:54:00,Email,4,Audit Log
+750139,31155,62863,27/03/2026 20:01,Onboarding,P3,Resolved,22.8,28/03/2026,18:46:50,In-App,2,Notifications
+750140,30684,62362,13/02/2026 16:30,Billing,P4,Resolved,33.2,15/02/2026,01:43:50,Chat,3,Mobile App
+750141,30944,,09/09/2025 21:44,Feature Request,P3,Resolved,5.2,10/09/2025,02:55:05,Chat,2,Notifications
+750142,30380,60340,12/02/2024 11:18,Billing,P4,In Progress,,,,Email,3,Workflow Builder
+750143,30425,,10/08/2024 08:34,Billing,P2,Resolved,13.8,10/08/2024,22:23:29,Email,2,Template Library
+750144,30200,61643,26/08/2026 20:54,Billing,P1,In Progress,,,,Chat,2,Mobile App
+750145,30046,,01/04/2025 12:53,Feature Request,P2,Resolved,7.1,01/04/2025,20:00:19,In-App,3,Workflow Builder
+750146,30601,,11/06/2025 12:23,Access Request,P3,Resolved,41.5,13/06/2025,05:55:20,Phone,3,Data Connector
+750147,30499,60175,22/03/2026 14:20,Technical Bug,P3,In Progress,,,,In-App,2,Approval Center
+750148,30847,60532,05/03/2026 21:35,Data Export,P4,Resolved,4.5,06/03/2026,02:03:10,Chat,3,Data Connector
+750149,30536,,28/11/2024 02:43,Data Export,P3,Resolved,16.9,28/11/2024,19:36:30,Phone,1,API Access
+750150,30243,,30/01/2024 17:18,Billing,P3,Resolved,28.8,31/01/2024,22:07:34,Chat,1,Mobile App
+750151,30569,60496,27/09/2025 19:05,Data Export,P1,Closed,21.5,28/09/2025,16:36:56,Email,1,Mobile App
+750152,31074,60284,25/11/2025 22:11,Access Request,P3,Open,,,,Email,2,Data Connector
+750153,30368,62884,02/09/2025 09:05,Data Export,P3,Resolved,24.8,03/09/2025,09:50:51,Chat,2,Dashboard Studio
+750154,30348,61482,09/11/2025 04:22,Integration,P2,Resolved,6.9,09/11/2025,11:18:22,In-App,3,API Access
+750155,30188,62349,27/06/2025 14:30,,P3,Closed,5,27/06/2025,19:27:27,Chat,3,Automation Runner
+750156,30871,62189,09/07/2025 20:42,Integration,P4,Closed,7.7,10/07/2025,04:23:42,In-App,3,Template Library
+750157,30467,62300,21/04/2026 18:14,Billing,P2,Closed,12.1,22/04/2026,06:22:53,Email,2,API Access
+750158,30096,61875,09/01/2025 07:43,Data Export,P2,Closed,5.5,09/01/2025,13:15:22,Email,1,Mobile App
+750159,30859,61180,25/03/2026 15:33,Billing,P2,Resolved,22.3,26/03/2026,13:50:45,Chat,3,Automation Runner
+750160,31004,,01/03/2026 18:08,Feature Request,P3,Closed,28.5,02/03/2026,22:38:52,Chat,2,Dashboard Studio
+750161,30095,60850,22/11/2026 19:16,Onboarding,P4,Open,,,,Email,2,Audit Log
+750162,30630,60522,06/06/2026 12:21,Data Export,P2,Closed,28.2,07/06/2026,16:33:32,In-App,1,Audit Log
+750163,30636,62512,06/09/2026 01:09,Access Request,P1,Resolved,22.4,06/09/2026,23:34:36,In-App,1,Mobile App
+750164,30667,,30/06/2024 11:07,Integration,P3,Resolved,5.1,30/06/2024,16:10:32,Email,1,Automation Runner
+750165,30609,61339,06/10/2024 00:08,Data Export,P3,Resolved,5.1,06/10/2024,05:12:08,In-App,2,Automation Runner
+750166,30758,60127,03/12/2025 18:28,Data Export,P3,Resolved,25.1,04/12/2025,19:36:14,Chat,2,Automation Runner
+750167,30877,,12/10/2024 00:17,Feature Request,P3,Open,,,,In-App,1,Approval Center
+750168,31144,,15/01/2024 03:46,Billing,P3,Closed,40,16/01/2024,19:46:48,Email,0,Workflow Builder
+750169,30596,62348,10/10/2025 19:12,Data Export,P4,Closed,11.3,11/10/2025,06:31:55,In-App,1,Workflow Builder
+750170,30743,,10/01/2025 05:35,Technical Bug,P4,Resolved,9.8,10/01/2025,15:20:33,Email,0,Mobile App
+750171,30768,62944,08/05/2024 22:53,Integration,P2,In Progress,,,,Chat,3,API Access
+750172,30340,62965,14/05/2025 06:59,Integration,P3,Escalated,,,,In-App,4,Mobile App
+750173,30541,60923,26/07/2025 17:42,Onboarding,P2,Resolved,28,27/07/2025,21:44:29,Email,2,Automation Runner
+750174,30422,60799,29/11/2024 11:45,Integration,P4,Open,,,,Phone,3,Automation Runner
+750175,30901,,13/05/2024 02:12,Billing,P4,In Progress,,,,Chat,0,Dashboard Studio
+750176,30502,,20/03/2024 17:58,Onboarding,P3,Resolved,5.5,20/03/2024,23:27:21,In-App,1,Dashboard Studio
+750177,30105,62784,20/11/2026 06:14,Access Request,P4,Closed,58.5,22/11/2026,16:44:09,In-App,1,Template Library
+750178,31147,60492,17/02/2026 13:47,Technical Bug,P3,Resolved,31,18/02/2026,20:48:06,Email,2,Data Connector
+750179,30461,61642,02/12/2024 00:54,Access Request,P3,Closed,30.8,03/12/2024,07:44:22,Email,1,Automation Runner
+750180,30981,,21/06/2024 23:06,Access Request,P3,Open,,,,In-App,3,Approval Center
+750181,30921,62009,07/11/2026 02:33,Integration,P4,In Progress,,,,Chat,1,API Access
+750182,30959,61788,25/12/2025 01:01,Technical Bug,P2,Resolved,14.2,25/12/2025,15:10:53,Email,2,Workflow Builder
+750183,31060,60174,09/01/2026 14:05,Technical Bug,P4,Closed,10.7,10/01/2026,00:44:02,Email,1,Notifications
+750184,30902,,06/01/2024 07:30,Integration,P2,Closed,11.5,06/01/2024,19:01:01,Email,2,Audit Log
+750185,30777,61465,12/04/2024 22:48,Integration,P4,Open,,,,Email,3,Notifications
+750186,31106,62270,22/01/2025 10:55,Data Export,P2,Resolved,35.7,23/01/2025,22:36:12,Chat,1,Automation Runner
+750187,30215,60879,15/04/2025 21:53,Onboarding,P1,Resolved,10.7,16/04/2025,08:35:22,Email,0,Workflow Builder
+750188,30513,61077,18/08/2024 02:39,Billing,P4,Open,,,,Chat,1,Notifications
+750189,30180,,10/11/2025 03:25,Onboarding,P1,Resolved,40.3,11/11/2025,19:42:56,Email,3,Dashboard Studio
+750190,31102,62765,23/04/2026 10:00,Billing,P2,Escalated,,,,Email,1,Workflow Builder
+750191,30994,60741,30/03/2024 11:15,Billing,P4,Closed,9.7,30/03/2024,20:56:24,Email,4,Automation Runner
+750192,30894,61960,23/11/2026 05:18,Integration,P4,Resolved,38.9,24/11/2026,20:14:11,In-App,2,Approval Center
+750193,30142,62955,05/11/2026 10:19,Integration,P3,Closed,21.1,06/11/2026,07:23:45,Chat,0,Approval Center
+750194,31059,62897,20/08/2026 09:19,Feature Request,P3,In Progress,,,,Chat,3,Dashboard Studio
+750195,30413,61700,26/03/2026 18:09,Access Request,P1,Resolved,9.2,27/03/2026,03:18:28,Chat,1,Dashboard Studio
+750196,30748,,20/04/2025 09:19,Access Request,P4,Escalated,,,,Email,2,Approval Center
+750197,30983,61830,23/02/2025 04:48,,P2,Open,,,,Chat,6,API Access
+750198,30970,,28/05/2025 06:47,Feature Request,P2,In Progress,,,,Email,5,Workflow Builder
+750199,31014,62827,15/08/2025 18:27,Billing,P4,Closed,7.6,16/08/2025,02:02:56,Email,3,Template Library
+750200,31078,61926,05/01/2026 12:36,Onboarding,P3,Resolved,5.8,05/01/2026,18:26:16,In-App,2,Mobile App
+750201,30826,60091,03/10/2026 07:23,Onboarding,P2,In Progress,,,,Phone,1,Mobile App
+750202,30437,61823,30/09/2026 14:29,Integration,P3,Resolved,1.3,30/09/2026,15:47:32,Email,6,Dashboard Studio
+750203,30305,61114,25/01/2025 13:08,Integration,P3,Resolved,17.5,26/01/2025,06:36:08,In-App,1,Workflow Builder
+750204,30007,62029,11/12/2025 06:49,Feature Request,P3,In Progress,,,,Phone,4,Mobile App
+750205,30079,62750,28/11/2025 14:00,Access Request,P3,Closed,90.1,02/12/2025,08:06:42,Email,1,Data Connector
+750206,31155,61380,28/01/2025 14:56,Data Export,P2,Resolved,34.3,30/01/2025,01:14:36,Email,2,Approval Center
+750207,30740,61313,28/04/2025 00:13,Billing,P4,Closed,6.8,28/04/2025,07:02:58,Email,5,Audit Log
+750208,30560,,08/09/2024 06:42,Billing,P3,Resolved,19.4,09/09/2024,02:06:15,Chat,4,Dashboard Studio
+750209,30871,62189,18/12/2024 19:32,Integration,P2,Resolved,9.7,19/12/2024,05:15:04,Email,0,Audit Log
+750210,30602,62000,06/07/2026 00:43,Feature Request,P1,Escalated,,,,Chat,2,Template Library
+750211,30433,,17/05/2024 13:02,Integration,P4,Resolved,26.8,18/05/2024,15:52:29,Email,3,Dashboard Studio
+750212,30092,,28/08/2025 11:31,Technical Bug,P2,Resolved,29.3,29/08/2025,16:50:54,Email,2,Workflow Builder
+750213,30085,62810,30/04/2024 07:33,Technical Bug,P3,Closed,22.7,01/05/2024,06:13:18,Email,3,Template Library
+750214,30376,61846,14/05/2025 13:51,Onboarding,P3,Resolved,34.8,16/05/2025,00:38:09,Chat,1,Workflow Builder
+750215,30118,62967,05/08/2025 18:11,Billing,P4,Resolved,9.8,06/08/2025,04:00:47,Email,0,API Access
+750216,30909,61098,19/02/2026 02:47,Access Request,P4,Closed,1.6,19/02/2026,04:25:34,Email,1,Automation Runner
+750217,30991,,25/02/2025 16:30,Feature Request,P1,Open,,,,In-App,2,Dashboard Studio
+750218,30075,61466,12/06/2026 14:54,Integration,P1,In Progress,,,,Chat,2,Template Library
+750219,30931,62927,15/02/2026 13:21,Feature Request,P2,In Progress,,,,Chat,1,Mobile App
+750220,30603,,10/06/2025 11:14,Integration,P4,Resolved,36,11/06/2025,23:14:00,Email,2,Template Library
+750221,30502,62684,26/04/2026 12:49,Billing,P2,Resolved,12.1,27/04/2026,00:53:35,Email,1,Notifications
+750222,30642,62039,23/08/2025 12:07,Access Request,P4,In Progress,,,,Chat,0,Template Library
+750223,30881,61811,03/11/2025 18:09,Feature Request,P2,Closed,19.3,04/11/2025,13:28:20,Chat,2,Mobile App
+750224,31184,62326,24/06/2026 05:17,Technical Bug,P3,Resolved,27.1,25/06/2026,08:23:05,Chat,1,Automation Runner
+750225,30776,,28/02/2025 10:41,Onboarding,P1,Resolved,11.8,28/02/2025,22:28:59,Email,2,Workflow Builder
+750226,30736,61052,30/08/2026 20:47,Onboarding,P1,Resolved,10,31/08/2026,06:49:58,Email,1,Audit Log
+750227,30919,,17/05/2024 04:27,Billing,P4,Resolved,69.1,20/05/2024,01:30:21,Email,4,Dashboard Studio
+750228,30881,,23/11/2025 09:07,Access Request,P2,Closed,50,25/11/2025,11:09:13,In-App,3,Workflow Builder
+750229,30688,61310,15/08/2026 15:06,Data Export,P1,Closed,13.8,16/08/2026,04:51:38,Phone,2,Notifications
+750230,30449,62506,18/11/2026 15:13,Onboarding,P3,In Progress,,,,In-App,4,Automation Runner
+750231,30922,,13/01/2026 23:26,Feature Request,P4,Closed,12.6,14/01/2026,12:01:49,Email,0,Automation Runner
+750232,30992,,24/01/2025 10:33,Billing,P4,Resolved,26.9,25/01/2025,13:26:15,Phone,4,API Access
+750233,30346,60583,15/04/2025 18:43,Technical Bug,P4,Closed,14,16/04/2025,08:43:26,Chat,2,API Access
+750234,30830,60008,19/07/2026 09:58,Data Export,P3,Closed,22.4,20/07/2026,08:19:20,Email,1,Data Connector
+750235,30760,,03/11/2024 12:43,Data Export,P3,Resolved,31.6,04/11/2024,20:18:15,Email,4,Template Library
+750236,30077,60795,06/08/2025 16:56,Technical Bug,P2,In Progress,,,,Chat,1,Automation Runner
+750237,30250,,01/03/2024 20:20,Technical Bug,P1,Resolved,23.1,02/03/2024,19:23:40,Email,0,Data Connector
+750238,30558,62797,14/10/2024 22:04,Technical Bug,P2,Open,,,,In-App,0,Data Connector
+750239,30685,61462,05/10/2025 00:42,Technical Bug,P4,Closed,10.8,05/10/2025,11:28:43,Chat,0,Dashboard Studio
+750240,30352,61229,03/07/2026 14:08,Feature Request,P4,Resolved,5.2,03/07/2026,19:19:21,Chat,3,Approval Center
+750241,30552,62129,20/10/2026 02:36,Onboarding,P2,Resolved,31,21/10/2026,09:34:52,Email,4,API Access
+750242,31090,,30/07/2024 22:47,,P3,Closed,7.4,31/07/2024,06:09:59,Phone,3,Dashboard Studio
+750243,30195,,19/04/2026 00:38,Data Export,P4,Closed,5.9,19/04/2026,06:29:20,Phone,3,Data Connector
+750244,30084,,07/02/2025 14:33,Data Export,P2,Closed,13.4,08/02/2025,03:54:28,Email,2,Workflow Builder
+750245,30952,,10/08/2025 11:45,Feature Request,P4,In Progress,,,,Email,1,Audit Log
+750246,30624,60716,15/10/2024 23:21,Access Request,P3,Closed,50,18/10/2024,01:23:39,Chat,2,Approval Center
+750247,30113,60315,24/02/2026 02:33,Onboarding,P3,In Progress,,,,Email,3,Notifications
+750248,30238,,26/05/2024 03:01,Data Export,P3,In Progress,,,,Email,3,Dashboard Studio
+750249,30234,,16/08/2026 02:54,Onboarding,P3,In Progress,,,,Phone,3,Dashboard Studio
+750250,30217,62925,10/03/2026 18:25,Data Export,P4,Resolved,19.2,11/03/2026,13:36:11,In-App,0,Mobile App
+750251,30843,60348,16/05/2026 15:34,Access Request,P3,Closed,12.3,17/05/2026,03:51:06,In-App,3,Workflow Builder
+750252,30322,62779,19/08/2026 09:54,Technical Bug,P4,Resolved,16.3,20/08/2026,02:13:47,Email,1,API Access
+750253,30312,61641,12/08/2026 22:31,Onboarding,P3,In Progress,,,,Email,1,Workflow Builder
+750254,30535,62111,26/04/2025 13:13,Billing,P2,Closed,15.5,27/04/2025,04:42:33,Email,0,Audit Log
+750255,31060,62720,23/03/2025 06:39,Onboarding,P3,Resolved,15.8,23/03/2025,22:25:01,In-App,1,Workflow Builder
+750256,30411,,21/05/2024 05:54,Onboarding,P3,In Progress,,,,In-App,0,Workflow Builder
+750257,30877,62747,22/08/2025 01:27,Data Export,P4,Closed,41.5,23/08/2025,18:56:15,Chat,3,Template Library
+750258,31064,60896,04/10/2025 22:34,Feature Request,P3,In Progress,,,,In-App,1,Audit Log
+750259,30904,,19/03/2025 00:47,Data Export,P2,Closed,35,20/03/2025,11:45:55,Email,1,Automation Runner
+750260,31041,62778,13/11/2025 20:33,Billing,P4,Closed,21.8,14/11/2025,18:23:51,Chat,3,Workflow Builder
+750261,30005,61633,17/08/2026 03:57,Billing,P2,Resolved,7.4,17/08/2026,11:20:53,Email,2,API Access
+750262,31015,60162,23/06/2026 11:50,Access Request,P3,In Progress,,,,Chat,1,Mobile App
+750263,30409,,24/02/2024 17:56,Integration,P2,Resolved,13.3,25/02/2024,07:16:02,Email,0,API Access
+750264,30593,61276,15/10/2025 19:16,Billing,P4,Resolved,64.6,18/10/2025,11:52:33,Email,2,Data Connector
+750265,30972,62973,09/10/2025 00:26,Onboarding,P3,Closed,28.1,10/10/2025,04:29:08,In-App,4,Notifications
+750266,30606,62386,28/08/2026 02:10,Access Request,P3,Escalated,,,,Phone,1,Dashboard Studio
+750267,30436,,05/10/2024 14:55,Data Export,P2,Closed,48.7,07/10/2024,15:34:15,Email,3,Dashboard Studio
+750268,30505,61615,23/11/2025 07:48,Feature Request,P2,Resolved,23.6,24/11/2025,07:25:55,Email,2,Template Library
+750269,30361,61361,19/02/2026 04:26,Technical Bug,P3,In Progress,,,,Chat,1,Dashboard Studio
+750270,30979,,07/06/2024 02:58,Integration,P4,Open,,,,Email,4,Workflow Builder
+750271,30893,62233,10/06/2025 18:54,,P4,Open,,,,Chat,0,Data Connector
+750272,30346,60719,28/11/2025 21:17,Integration,P3,In Progress,,,,Chat,4,Template Library
+750273,30192,61951,29/11/2025 21:47,Billing,P3,Closed,7.5,30/11/2025,05:16:17,Chat,2,Automation Runner
+750274,30702,62370,28/04/2025 00:07,Billing,P3,Open,,,,Email,0,Audit Log
+750275,30804,60633,30/04/2024 06:16,Feature Request,P3,Open,,,,Chat,5,Template Library
+750276,30019,61486,15/06/2024 02:18,Billing,P3,Resolved,17.5,15/06/2024,19:45:08,Chat,0,Automation Runner
+750277,30923,61370,04/04/2025 12:33,Data Export,P4,Open,,,,In-App,2,Workflow Builder
+750278,31089,,09/03/2026 08:26,Access Request,P4,In Progress,,,,Phone,0,API Access
+750279,30099,,23/02/2025 21:23,Feature Request,P3,Resolved,20.4,24/02/2025,17:47:00,Chat,3,Automation Runner
+750280,30405,60560,19/01/2025 23:03,Onboarding,P3,Open,,,,Chat,2,API Access
+750281,30686,,23/12/2024 23:35,Technical Bug,P2,Closed,21.1,24/12/2024,20:41:58,Email,2,Automation Runner
+750282,31147,61136,07/04/2026 21:50,Integration,P3,Open,,,,Email,1,Automation Runner
+750283,30264,62866,14/08/2026 06:53,Access Request,P2,Resolved,17.7,15/08/2026,00:33:14,Email,5,Workflow Builder
+750284,30429,61163,15/12/2025 19:00,Access Request,P3,Resolved,38.6,17/12/2025,09:37:54,Email,2,Notifications
+750285,30112,,15/12/2024 16:54,Onboarding,P3,Closed,8.5,16/12/2024,01:24:21,Email,2,Notifications
+750286,30578,60891,25/02/2026 22:17,Feature Request,P3,Resolved,12.2,26/02/2026,10:30:38,In-App,2,Template Library
+750287,30469,60005,29/04/2024 23:38,Technical Bug,P1,Resolved,21.9,30/04/2024,21:30:07,Chat,1,Mobile App
+750288,30206,,29/01/2024 18:26,Onboarding,P3,Closed,5.7,30/01/2024,00:10:18,Chat,2,Data Connector
+750289,30334,62947,17/05/2026 17:21,Billing,P3,In Progress,,,,Chat,0,Workflow Builder
+750290,30433,,26/03/2024 03:26,Billing,P2,Closed,21.9,27/03/2024,01:18:26,In-App,6,API Access
+750291,30274,60848,31/05/2026 06:27,Feature Request,P3,Closed,2.1,31/05/2026,08:30:47,Chat,1,Audit Log
+750292,30958,,02/11/2025 18:04,Billing,P4,Resolved,4,02/11/2025,22:05:49,Email,1,Mobile App
+750293,31048,60601,13/09/2024 19:19,Data Export,P1,Resolved,19.8,14/09/2024,15:07:44,In-App,2,Notifications
+750294,31057,,17/04/2026 07:09,Onboarding,P4,Resolved,32.3,18/04/2026,15:28:51,Chat,0,Notifications
+750295,30956,60433,05/09/2024 07:02,Feature Request,P2,Closed,5.8,05/09/2024,12:51:36,Email,4,Dashboard Studio
+750296,30035,,20/01/2024 08:40,Billing,P2,In Progress,,,,Chat,2,Template Library
+750297,30499,62639,19/01/2024 19:45,Technical Bug,P1,Open,,,,Email,3,Notifications
+750298,30163,,15/05/2025 18:24,Onboarding,P2,Resolved,26.8,16/05/2025,21:10:28,Phone,0,Data Connector
+750299,30092,60687,17/03/2024 15:04,Integration,P4,Resolved,22.1,18/03/2024,13:12:11,Chat,3,Workflow Builder
+750300,31141,60834,28/09/2026 12:22,,P1,In Progress,,,,In-App,3,Mobile App
+750301,30404,60403,20/04/2025 09:18,Feature Request,P3,Resolved,2.3,20/04/2025,11:33:47,Phone,0,Approval Center
+750302,30623,,01/08/2024 12:58,Billing,P3,Open,,,,In-App,3,Mobile App
+750303,30018,60693,30/07/2025 18:25,Integration,P3,Resolved,37.3,01/08/2025,07:40:51,Email,1,Automation Runner
+750304,30897,61814,23/05/2025 23:41,Onboarding,P4,Resolved,23.1,24/05/2025,22:49:08,Email,2,Data Connector
+750305,31005,60185,20/04/2026 03:26,Data Export,P3,Resolved,12.6,20/04/2026,16:00:31,Chat,3,Audit Log
+750306,30085,60472,31/05/2024 02:33,Billing,P4,Resolved,24,01/06/2024,02:31:58,Email,2,Audit Log
+750307,30513,60986,25/03/2026 14:24,Data Export,P4,Closed,3.6,25/03/2026,17:57:26,Email,1,Workflow Builder
+750308,31095,61252,24/09/2025 13:46,Access Request,P3,Resolved,29.9,25/09/2025,19:42:38,Email,5,API Access
+750309,31143,,23/11/2025 03:11,Technical Bug,P4,In Progress,,,,Email,2,Dashboard Studio
+750310,30535,62111,17/09/2024 21:26,Onboarding,P4,Resolved,35.2,19/09/2024,08:37:12,Chat,2,Dashboard Studio
+750311,30019,,19/08/2025 03:37,Billing,P3,Resolved,51.8,21/08/2025,07:26:13,Email,4,Automation Runner
+750312,31062,62191,21/11/2025 06:52,Feature Request,P2,Resolved,22.1,22/11/2025,04:59:06,Chat,0,API Access
+750313,30036,62804,27/01/2024 02:55,Data Export,P4,Closed,32.2,28/01/2024,11:09:33,Email,2,Notifications
+750314,30200,62576,14/09/2026 01:05,,P3,Resolved,12.8,14/09/2026,13:54:09,Chat,1,Automation Runner
+750315,31014,60470,12/07/2026 07:51,Access Request,P3,Resolved,12.3,12/07/2026,20:10:58,Email,4,Audit Log
+750316,30285,60074,16/09/2026 20:06,Billing,P3,Resolved,40.2,18/09/2026,12:19:47,In-App,1,Audit Log
+750317,30412,62636,26/01/2025 16:44,Technical Bug,P4,Resolved,40.4,28/01/2025,09:05:35,Chat,1,Approval Center
+750318,30251,62681,30/05/2025 07:04,Integration,P4,Open,,,,In-App,3,Automation Runner
+750319,30792,61518,22/08/2026 10:11,Access Request,P2,In Progress,,,,Phone,1,Dashboard Studio
+750320,30834,60632,23/06/2026 23:54,Billing,P2,Closed,21.6,24/06/2026,21:28:11,Chat,3,Approval Center
+750321,30590,,19/12/2025 13:15,Data Export,P2,In Progress,,,,In-App,4,Approval Center
+750322,30184,62216,20/01/2024 05:36,Data Export,P3,Resolved,31.3,21/01/2024,12:55:52,Chat,3,Audit Log
+750323,30043,61891,27/09/2025 17:20,Access Request,P3,Resolved,15.9,28/09/2025,09:16:01,Phone,0,Automation Runner
+750324,31082,61131,01/09/2024 23:40,Access Request,P4,In Progress,,,,In-App,1,Data Connector
+750325,31015,61362,13/10/2026 14:28,Data Export,P4,Resolved,19.1,14/10/2026,09:34:41,Email,2,Approval Center
+750326,30934,,07/03/2025 17:18,Data Export,P3,Resolved,24.8,08/03/2025,18:06:07,Chat,3,Data Connector
+750327,30748,,29/06/2025 09:42,Integration,P3,In Progress,,,,Chat,0,Data Connector
+750328,30539,,05/09/2024 10:15,Technical Bug,P3,Resolved,15.9,06/09/2024,02:09:40,Email,2,Automation Runner
+750329,30400,,16/01/2024 14:50,Technical Bug,P3,Resolved,17.7,17/01/2024,08:30:29,In-App,3,Template Library
+750330,30637,60031,29/12/2024 21:46,Access Request,P4,In Progress,,,,Email,0,Approval Center
+750331,30509,,23/09/2024 09:00,Feature Request,P3,Open,,,,Email,1,Automation Runner
+750332,30338,,12/10/2025 14:53,Feature Request,P3,Resolved,52,14/10/2025,18:50:06,Chat,2,Data Connector
+750333,30210,60571,17/09/2025 08:38,Technical Bug,P3,In Progress,,,,Phone,1,Notifications
+750334,30865,62285,29/07/2024 20:15,Onboarding,P2,Resolved,40.4,31/07/2024,12:38:58,Email,0,Workflow Builder
+750335,30591,,21/12/2024 09:45,Billing,P3,Closed,17.5,22/12/2024,03:16:36,Email,3,Dashboard Studio
+750336,30212,62796,01/09/2025 02:30,Integration,P4,Resolved,20.7,01/09/2025,23:14:57,Phone,4,Data Connector
+750337,30117,,03/12/2024 23:20,Data Export,P2,In Progress,,,,Chat,2,Template Library
+750338,30334,,12/01/2024 10:15,Technical Bug,P2,Escalated,,,,Chat,4,API Access
+750339,30662,60063,05/11/2026 22:04,Billing,P3,In Progress,,,,Chat,1,Dashboard Studio
+750340,31145,60836,02/07/2025 22:34,Onboarding,P3,Open,,,,Email,1,Mobile App
+750341,30918,62800,06/05/2026 09:44,Access Request,P3,Escalated,,,,Email,3,Workflow Builder
+750342,30629,,29/06/2024 22:08,Data Export,P2,Closed,16.6,30/06/2024,14:43:19,Email,0,Notifications
+750343,30953,,12/02/2024 15:03,Integration,P4,Open,,,,Chat,1,Automation Runner
+750344,30178,,07/04/2024 04:44,Access Request,P3,Open,,,,In-App,3,Notifications
+750345,30059,60369,10/06/2025 11:44,Onboarding,P3,Resolved,18.4,11/06/2025,06:06:50,Chat,0,Approval Center
+750346,30006,62399,16/07/2024 19:26,Technical Bug,P3,Open,,,,Chat,2,Data Connector
+750347,30055,60199,04/06/2024 02:21,Access Request,P3,Closed,9,04/06/2024,11:19:18,Chat,1,Audit Log
+750348,30061,,25/10/2024 19:30,Billing,P3,In Progress,,,,Chat,3,Workflow Builder
+750349,31086,60800,27/05/2025 13:30,Technical Bug,P1,Resolved,7,27/05/2025,20:32:21,In-App,4,Workflow Builder
+750350,30886,60936,21/11/2026 06:26,Access Request,P3,Resolved,9.7,21/11/2026,16:06:37,In-App,0,Approval Center
+750351,30851,61429,09/10/2025 15:53,Access Request,P3,In Progress,,,,Chat,1,Dashboard Studio
+750352,31167,,16/04/2025 04:58,Billing,P4,Closed,15.2,16/04/2025,20:11:49,Phone,2,Mobile App
+750353,30457,62196,20/11/2026 03:55,Integration,P3,Resolved,57.8,22/11/2026,13:41:22,Email,1,API Access
+750354,30054,60146,18/03/2025 08:44,Onboarding,P3,In Progress,,,,In-App,1,Dashboard Studio
+750355,30839,,27/06/2025 06:50,Billing,P3,Resolved,6.2,27/06/2025,12:59:13,Email,4,Approval Center
+750356,30247,61502,15/06/2025 19:37,Data Export,P4,Resolved,24.3,16/06/2025,19:54:56,Phone,3,Approval Center
+750357,31031,,21/01/2024 14:14,Onboarding,P4,Closed,42.7,23/01/2024,08:58:04,Email,0,Approval Center
+750358,30206,61116,08/05/2025 23:33,Technical Bug,P2,Closed,77.2,12/05/2025,04:42:16,In-App,2,Audit Log
+750359,30170,60831,05/04/2025 11:32,Data Export,P2,In Progress,,,,Chat,4,Approval Center
+750360,30684,62362,30/03/2025 00:03,Technical Bug,P3,Resolved,16.2,30/03/2025,16:16:54,Chat,2,Workflow Builder
+750361,30840,,31/07/2024 17:23,Onboarding,P1,Closed,35.1,02/08/2024,04:30:45,In-App,3,Template Library
+750362,31154,,19/06/2024 10:21,Technical Bug,P3,Resolved,19.8,20/06/2024,06:09:00,In-App,2,Notifications
+750363,30449,60018,27/03/2025 21:07,Onboarding,P1,Resolved,26.5,28/03/2025,23:39:59,Email,1,Notifications
+750364,30352,61014,20/08/2025 02:54,Data Export,P3,Escalated,,,,Chat,2,Notifications
+750365,30786,61586,23/04/2024 04:31,Onboarding,P4,In Progress,,,,Email,1,Template Library
+750366,30997,61003,11/10/2025 17:13,Access Request,P1,Closed,37.2,13/10/2025,06:27:50,Chat,2,Notifications
+750367,31071,,23/10/2025 23:03,Integration,P3,Escalated,,,,Phone,1,Data Connector
+750368,30936,60292,26/09/2025 04:09,Access Request,P2,In Progress,,,,Email,3,Data Connector
+750369,30281,60431,26/07/2026 10:30,,P3,In Progress,,,,In-App,0,Template Library
+750370,31075,,11/06/2024 07:42,Technical Bug,P4,Escalated,,,,In-App,0,Data Connector
+750371,30840,61718,29/03/2024 06:43,Feature Request,P2,In Progress,,,,Email,3,Notifications
+750372,30452,60802,18/09/2025 11:15,Access Request,P4,Resolved,25.8,19/09/2025,13:01:12,Chat,4,Notifications
+750373,30492,,04/02/2024 20:46,Data Export,P4,Resolved,48.2,06/02/2024,20:55:46,Chat,4,Workflow Builder
+750374,30642,,20/10/2024 12:08,Onboarding,P2,Resolved,14.4,21/10/2024,02:34:16,In-App,2,Workflow Builder
+750375,30624,60716,20/10/2026 03:07,Onboarding,P1,Resolved,76.9,23/10/2026,07:58:06,Email,0,Workflow Builder
+750376,30924,,05/12/2025 11:15,Access Request,P1,Escalated,,,,Email,1,Mobile App
+750377,30298,62184,13/01/2026 16:57,Integration,P1,Resolved,28.8,14/01/2026,21:43:02,Chat,2,Template Library
+750378,30296,,13/03/2026 06:24,Billing,P3,Resolved,17.5,13/03/2026,23:51:15,In-App,3,Dashboard Studio
+750379,30333,62146,15/07/2024 10:44,,P3,Resolved,21.6,16/07/2024,08:18:25,In-App,3,Approval Center
+750380,30043,61751,15/10/2026 04:01,Data Export,P4,Open,,,,Phone,1,Data Connector
+750381,30453,60711,25/07/2026 09:37,Data Export,P2,Open,,,,Chat,2,Approval Center
+750382,30500,62648,27/01/2026 18:18,Onboarding,P3,In Progress,,,,Chat,0,Workflow Builder
+750383,30375,61426,12/10/2026 19:52,Technical Bug,P3,Open,,,,In-App,2,Approval Center
+750384,30079,62750,31/07/2026 04:03,Data Export,P3,Closed,1.1,31/07/2026,05:10:57,Email,1,Approval Center
+750385,30196,,25/03/2024 04:39,Technical Bug,P4,Resolved,19.7,26/03/2024,00:19:34,Chat,1,Template Library
+750386,30009,,29/03/2025 19:35,Billing,P3,Resolved,6.6,30/03/2025,02:13:36,Email,1,Audit Log
+750387,31089,61227,14/09/2024 13:43,Feature Request,P1,Resolved,19.7,15/09/2024,09:22:14,Phone,0,Dashboard Studio
+750388,30038,62583,03/02/2024 01:14,Technical Bug,P2,In Progress,,,,Chat,1,Notifications
+750389,30773,61959,04/09/2026 14:13,Access Request,P4,Resolved,18.9,05/09/2026,09:04:24,Email,4,Dashboard Studio
+750390,30102,60263,27/07/2025 12:12,Onboarding,P3,Resolved,15.4,28/07/2025,03:33:03,In-App,0,Automation Runner
+750391,30186,60619,29/10/2024 05:58,,P2,Resolved,48.9,31/10/2024,06:54:37,Email,1,Dashboard Studio
+750392,30471,,15/01/2025 20:39,Integration,P3,Resolved,22.9,16/01/2025,19:33:00,Email,3,Approval Center
+750393,30334,62947,13/03/2026 06:31,Integration,P1,In Progress,,,,Chat,1,Workflow Builder
+750394,30100,62550,02/10/2024 15:11,Technical Bug,P3,In Progress,,,,Email,1,API Access
+750395,30154,62940,24/10/2025 07:08,Access Request,P3,Closed,42.2,26/10/2025,01:20:46,In-App,0,Automation Runner
+750396,30012,,15/05/2024 21:37,Feature Request,P3,Closed,43.7,17/05/2024,17:21:07,Chat,3,API Access
+750397,30828,,16/02/2024 18:19,Feature Request,P2,Resolved,33.7,18/02/2024,04:03:09,Email,4,Notifications
+750398,30129,60715,18/10/2026 10:02,Access Request,P3,Resolved,39,20/10/2026,01:04:07,Chat,1,Automation Runner
+750399,30553,61117,04/05/2026 09:06,Billing,P4,Open,,,,Email,3,API Access
+750400,30114,61238,09/12/2024 03:11,Billing,P2,In Progress,,,,Chat,1,Dashboard Studio
+750401,30264,62260,04/07/2025 20:21,Technical Bug,P1,Resolved,23.6,05/07/2025,19:56:41,In-App,1,Automation Runner
+750402,30248,60963,28/08/2024 19:05,Data Export,P4,In Progress,,,,In-App,0,Audit Log
+750403,30060,60022,30/08/2025 11:11,Billing,P3,Closed,27.1,31/08/2025,14:15:49,Email,4,Template Library
+750404,31060,61499,17/09/2026 19:45,Access Request,P2,Escalated,,,,In-App,1,Dashboard Studio
+750405,30389,62956,18/03/2026 15:52,Onboarding,P2,Closed,0.6,18/03/2026,16:30:08,In-App,1,Data Connector
+750406,30652,,01/04/2025 01:11,Data Export,P4,In Progress,,,,Chat,0,Approval Center
+750407,31114,60904,27/10/2026 13:34,,P2,Resolved,41.9,29/10/2026,07:27:08,Email,1,Workflow Builder
+750408,30702,60282,30/04/2026 12:58,,P2,Escalated,,,,Chat,1,API Access
+750409,31188,62426,05/08/2026 11:14,Access Request,P1,Resolved,24.5,06/08/2026,11:43:21,Email,3,Automation Runner
+750410,31117,62478,24/08/2025 21:02,Billing,P4,Open,,,,Email,0,Data Connector
+750411,30245,62718,02/03/2024 13:44,Feature Request,P4,In Progress,,,,Email,4,Automation Runner
+750412,31171,62751,18/06/2025 13:47,Onboarding,P4,Resolved,19.6,19/06/2025,09:22:21,Chat,4,Automation Runner
+750413,30085,62761,11/03/2026 20:31,Billing,P1,Resolved,8.6,12/03/2026,05:08:06,In-App,3,Automation Runner
+750414,30952,61088,10/04/2026 20:02,Onboarding,P3,Resolved,27.4,11/04/2026,23:27:02,Email,0,API Access
+750415,30586,60780,30/10/2026 23:15,Technical Bug,P3,Resolved,4.1,31/10/2026,03:18:30,In-App,2,Notifications
+750416,30341,,26/07/2024 09:50,Onboarding,P2,In Progress,,,,Email,1,Audit Log
+750417,30999,,23/09/2025 17:10,Technical Bug,P3,Closed,43.1,25/09/2025,12:17:20,Email,0,Audit Log
+750418,30182,,26/08/2024 03:52,Feature Request,P4,Resolved,3.1,26/08/2024,06:58:51,Email,1,Audit Log
+750419,30505,60480,25/07/2026 04:39,Technical Bug,P4,Open,,,,Chat,1,Workflow Builder
+750420,30225,61048,05/11/2026 17:50,Onboarding,P2,Escalated,,,,Email,1,Workflow Builder
+750421,30335,60385,09/10/2026 19:31,Data Export,P3,Resolved,11.4,10/10/2026,06:56:22,Email,3,Data Connector
+750422,31163,62254,25/06/2026 08:59,Feature Request,P3,Resolved,14.1,25/06/2026,23:04:44,In-App,4,Automation Runner
+750423,30418,,21/11/2025 03:35,Feature Request,P2,Resolved,15.8,21/11/2025,19:22:08,In-App,0,Mobile App
+750424,31104,,22/11/2024 01:38,Technical Bug,P3,Resolved,25.4,23/11/2024,02:59:49,Chat,1,Mobile App
+750425,30798,62255,20/01/2024 23:00,Billing,P3,Closed,18.4,21/01/2024,17:21:58,Email,4,API Access
+750426,30959,,13/04/2026 06:32,Onboarding,P2,Closed,11.4,13/04/2026,17:58:16,Chat,1,API Access
+750427,30528,61750,12/06/2026 10:33,Data Export,P4,Resolved,12.6,12/06/2026,23:09:10,In-App,2,Template Library
+750428,30301,,09/10/2024 01:50,Data Export,P3,Closed,16.4,09/10/2024,18:12:53,Chat,2,Audit Log
+750429,30243,,19/06/2025 10:14,,P3,Closed,22.1,20/06/2025,08:22:52,Chat,3,Data Connector
+750430,30236,61810,03/02/2026 01:29,Technical Bug,P3,Resolved,14.4,03/02/2026,15:52:39,Chat,2,Automation Runner
+750431,30197,,13/07/2024 20:10,Billing,P4,Resolved,36.3,15/07/2024,08:29:22,Email,2,Audit Log
+750432,30422,61009,05/04/2026 16:25,Integration,P3,Open,,,,Email,0,Mobile App
+750433,31096,62571,30/12/2024 16:18,Integration,P2,Escalated,,,,Phone,0,Dashboard Studio
+750434,30974,,27/08/2024 09:23,Technical Bug,P3,Open,,,,Phone,2,Automation Runner
+750435,30158,61125,06/07/2026 21:57,Access Request,P1,Resolved,38.1,08/07/2026,12:00:07,Email,0,Workflow Builder
+750436,30789,61115,08/02/2026 21:17,Technical Bug,P2,Closed,22.1,09/02/2026,19:23:02,Chat,0,Audit Log
+750437,30329,62617,16/10/2026 07:28,Technical Bug,P4,In Progress,,,,Email,2,Dashboard Studio
+750438,30742,61809,01/11/2024 16:26,Access Request,P3,In Progress,,,,Chat,4,Audit Log
+750439,31155,61380,25/07/2024 02:13,Feature Request,P3,Resolved,43.2,26/07/2024,21:22:23,Chat,3,Workflow Builder
+750440,30797,,17/01/2025 07:57,Feature Request,P1,Closed,22.9,18/01/2025,06:50:20,Chat,2,Workflow Builder
+750441,30946,60424,21/07/2024 17:11,Feature Request,P3,In Progress,,,,In-App,6,Audit Log
+750442,30129,,02/03/2024 18:54,Data Export,P1,Closed,19.9,03/03/2024,14:47:52,Chat,3,Notifications
+750443,31106,62768,13/11/2024 00:08,Access Request,P4,Closed,24.9,14/11/2024,01:01:48,Phone,4,Workflow Builder
+750444,30144,62936,15/05/2025 12:01,Integration,P3,Resolved,16.2,16/05/2025,04:10:19,In-App,1,Approval Center
+750445,30620,,30/06/2024 10:35,Feature Request,P3,Escalated,,,,Phone,1,Dashboard Studio
+750446,30877,61584,20/02/2024 22:20,,P2,Closed,34.2,22/02/2024,08:29:17,Email,1,Notifications
+750447,30235,61234,03/07/2024 09:06,Access Request,P3,Closed,18.3,04/07/2024,03:23:04,Chat,1,Data Connector
+750448,30986,60413,15/09/2026 20:49,Feature Request,P3,Resolved,29,17/09/2026,01:46:32,Chat,0,Template Library
+750449,30981,62545,04/11/2026 23:21,Billing,P3,In Progress,,,,In-App,0,Automation Runner
+750450,31128,,27/10/2024 21:04,Data Export,P1,Resolved,14.9,28/10/2024,11:55:55,In-App,0,Notifications
+750451,30360,61063,22/07/2024 19:17,Feature Request,P4,In Progress,,,,Chat,5,Dashboard Studio
+750452,30913,,26/07/2024 11:04,Technical Bug,P3,Escalated,,,,In-App,1,Data Connector
+750453,30531,,21/08/2026 21:35,Data Export,P2,Resolved,26.4,22/08/2026,23:59:41,Email,2,Data Connector
+750454,31170,,17/04/2025 08:53,Technical Bug,P1,In Progress,,,,Chat,2,Dashboard Studio
+750455,31070,62881,17/02/2024 07:39,Feature Request,P2,Closed,18.5,18/02/2024,02:06:24,Email,3,Audit Log
+750456,30642,,16/07/2025 22:45,Integration,P3,Escalated,,,,Chat,2,Audit Log
+750457,30340,62965,13/11/2025 04:58,Integration,P3,Resolved,42.1,14/11/2025,23:04:37,Chat,1,Mobile App
+750458,30489,62719,21/01/2025 15:38,Onboarding,P3,Resolved,21.5,22/01/2025,13:06:20,In-App,0,Notifications
+750459,30078,62372,06/09/2026 00:15,Integration,P4,Resolved,4.1,06/09/2026,04:21:06,Email,3,Workflow Builder
+750460,30409,62553,20/09/2025 04:02,Access Request,P4,Resolved,15.5,20/09/2025,19:29:59,Email,4,API Access
+750461,30789,61301,23/12/2024 05:35,Technical Bug,P2,Resolved,13.5,23/12/2024,19:03:48,In-App,1,Audit Log
+750462,31126,,18/07/2024 23:13,Integration,P4,In Progress,,,,Phone,2,Mobile App
+750463,30458,,22/01/2025 15:49,Data Export,P3,Closed,85.7,26/01/2025,05:33:59,Chat,1,Approval Center
+750464,30931,,28/08/2024 21:41,Data Export,P1,Closed,33.1,30/08/2024,06:49:33,Email,1,Data Connector
+750465,30560,62507,29/06/2025 08:01,Data Export,P4,Open,,,,Email,4,Data Connector
+750466,30923,61370,30/12/2024 09:58,Technical Bug,P4,Closed,25.4,31/12/2024,11:20:14,Chat,0,Data Connector
+750467,30830,60008,23/12/2024 01:06,Feature Request,P3,In Progress,,,,In-App,2,API Access
+750468,30058,62462,11/10/2024 14:22,Data Export,P2,Resolved,1,11/10/2024,15:22:12,Chat,2,Workflow Builder
+750469,30186,62698,27/10/2025 07:55,Access Request,P2,In Progress,,,,Chat,0,Notifications
+750470,30177,62918,30/06/2026 22:08,Billing,P3,Closed,35.4,02/07/2026,09:34:24,Email,3,Automation Runner
+750471,31052,,10/09/2024 12:48,Feature Request,P3,Resolved,24.5,11/09/2024,13:16:27,Email,3,Template Library
+750472,30642,61910,27/08/2026 17:17,Integration,P3,Closed,3,27/08/2026,20:19:54,Chat,2,Template Library
+750473,31177,61356,06/09/2025 01:13,Feature Request,P4,Resolved,0.5,06/09/2025,01:41:12,Chat,2,API Access
+750474,30143,61207,22/07/2025 05:39,Feature Request,P3,Resolved,10.4,22/07/2025,16:00:21,In-App,0,Audit Log
+750475,30370,,24/10/2024 18:26,Technical Bug,P3,Escalated,,,,Email,0,Notifications
+750476,30451,,28/09/2024 00:19,Integration,P4,Open,,,,Chat,1,API Access
+750477,30899,62823,07/07/2026 04:16,Feature Request,P4,In Progress,,,,Email,0,Approval Center
+750478,30133,,21/10/2024 18:12,Integration,P2,In Progress,,,,Email,0,Automation Runner
+750479,30655,61020,21/05/2026 09:18,Billing,P2,Closed,52.2,23/05/2026,13:31:49,Phone,3,Dashboard Studio
+750480,30102,,20/06/2024 11:37,Onboarding,P3,Resolved,16.2,21/06/2024,03:51:45,Email,1,Dashboard Studio
+750481,31027,,06/02/2024 08:21,Data Export,P1,Resolved,45.5,08/02/2024,05:52:57,Chat,0,Template Library
+750482,30923,61202,02/10/2024 08:27,,P3,Closed,11.6,02/10/2024,20:01:52,Chat,2,Data Connector
+750483,30018,62342,22/04/2026 08:28,Onboarding,P3,Escalated,,,,Email,2,Dashboard Studio
+750484,30417,61933,17/10/2026 19:55,Data Export,P1,Resolved,31.9,19/10/2026,03:48:39,In-App,0,Audit Log
+750485,30489,60774,08/03/2025 16:46,Billing,P3,Escalated,,,,Email,1,Approval Center
+750486,30469,60190,12/06/2025 05:17,Data Export,P4,Resolved,15.5,12/06/2025,20:45:45,Email,0,API Access
+750487,31199,62022,29/08/2026 21:50,Billing,P2,Open,,,,In-App,2,Data Connector
+750488,30930,61993,06/03/2026 11:48,Onboarding,P1,Closed,10.2,06/03/2026,22:02:50,Email,1,Dashboard Studio
+750489,31026,61787,28/10/2024 13:21,Access Request,P3,Resolved,14.9,29/10/2024,04:17:02,Chat,2,Mobile App
+750490,30182,60898,21/08/2025 12:32,Feature Request,P3,Resolved,7.6,21/08/2025,20:06:25,Chat,3,Mobile App
+750491,30512,60483,20/08/2026 10:12,Billing,P2,Resolved,10.9,20/08/2026,21:04:48,In-App,4,Data Connector
+750492,30527,,06/07/2025 17:21,Billing,P4,Resolved,40.1,08/07/2025,09:29:58,Phone,1,Audit Log
+750493,31060,62720,07/08/2025 20:57,Integration,P2,Closed,26.5,08/08/2025,23:28:51,In-App,5,Template Library
+750494,30991,60334,02/01/2026 08:12,Feature Request,P4,Resolved,28.1,03/01/2026,12:15:50,Email,2,Approval Center
+750495,30091,62381,06/10/2024 22:49,Feature Request,P3,Closed,27.2,08/10/2024,01:58:49,In-App,2,Automation Runner
+750496,30224,62170,07/09/2026 17:35,Access Request,P3,In Progress,,,,Email,2,Automation Runner
+750497,30541,60923,01/03/2025 01:58,Technical Bug,P4,Closed,15.5,01/03/2025,17:27:09,Chat,2,API Access
+750498,30628,61589,18/08/2026 18:46,Technical Bug,P4,Open,,,,Email,1,Approval Center
+750499,30952,61088,07/11/2026 15:00,Feature Request,P2,Open,,,,In-App,6,Mobile App
+750500,30410,62546,20/04/2025 07:27,Billing,P3,Closed,37.9,21/04/2025,21:19:03,Email,2,Approval Center
+750501,30605,60100,29/06/2026 16:34,Data Export,P4,Resolved,45.2,01/07/2026,13:48:21,Email,2,Audit Log
+750502,31173,62463,23/09/2024 09:08,Integration,P3,Closed,14.4,23/09/2024,23:32:51,In-App,0,Dashboard Studio
+750503,30433,,25/10/2024 15:02,Feature Request,P4,Resolved,4.8,25/10/2024,19:50:45,In-App,2,Mobile App
+750504,30896,60366,06/09/2025 14:49,Billing,P3,Open,,,,In-App,2,Workflow Builder
+750505,30606,62794,16/08/2024 17:45,Integration,P3,Closed,5.8,16/08/2024,23:30:51,Email,2,Notifications
+750506,31081,,18/01/2026 21:35,Technical Bug,P3,Resolved,39.5,20/01/2026,13:05:43,Email,4,Data Connector
+750507,30787,,31/05/2025 00:45,Integration,P4,Escalated,,,,In-App,2,Mobile App
+750508,30909,61756,06/12/2024 16:31,Data Export,P4,Resolved,7.7,07/12/2024,00:14:24,Email,2,Notifications
+750509,30413,60913,29/12/2024 02:38,Billing,P1,Closed,21.6,30/12/2024,00:13:56,Phone,0,Data Connector
+750510,30357,62498,30/06/2026 22:54,Data Export,P4,Escalated,,,,Phone,1,Dashboard Studio
+750511,30925,,02/06/2025 05:59,Data Export,P2,Resolved,14.7,02/06/2025,20:39:44,Email,2,Approval Center
+750512,30639,,19/10/2025 18:08,Feature Request,P3,Resolved,55.2,22/10/2025,01:22:49,In-App,1,Template Library
+750513,30304,61184,10/06/2024 14:48,Onboarding,P2,Escalated,,,,Email,5,Approval Center
+750514,30032,61666,23/05/2025 10:12,Data Export,P1,Resolved,35.5,24/05/2025,21:44:15,Email,3,Notifications
+750515,30948,,14/04/2024 16:06,Billing,P2,In Progress,,,,In-App,3,Automation Runner
+750516,30411,60766,12/11/2026 20:31,Technical Bug,P2,Resolved,15,13/11/2026,11:29:54,In-App,1,Template Library
+750517,31008,,15/02/2024 15:58,Onboarding,P2,Resolved,67.8,18/02/2024,11:47:50,Email,2,Notifications
+750518,30235,,01/09/2024 17:11,Integration,P3,Closed,34.6,03/09/2024,03:49:18,Email,0,Mobile App
+750519,31086,60800,09/02/2026 12:44,Feature Request,P2,Closed,32.6,10/02/2026,21:17:38,In-App,2,Mobile App
+750520,31190,,07/01/2025 09:25,Onboarding,P4,In Progress,,,,In-App,3,Audit Log
+750521,30585,62337,27/03/2026 09:14,Feature Request,P2,In Progress,,,,Phone,5,Approval Center
+750522,30103,60223,11/05/2024 02:35,Technical Bug,P3,Resolved,39.2,12/05/2024,17:46:23,Email,1,API Access
+750523,30699,61249,16/08/2026 20:16,Billing,P3,Resolved,7.9,17/08/2026,04:12:31,In-App,3,Notifications
+750524,31145,60836,27/02/2025 12:00,Access Request,P3,Resolved,34.3,28/02/2025,22:16:48,Chat,2,Notifications
+750525,30234,62655,06/09/2025 20:39,Feature Request,P3,Closed,19.1,07/09/2025,15:45:21,Email,2,Template Library
+750526,30271,,12/03/2024 03:23,Onboarding,P1,Resolved,22.2,13/03/2024,01:32:04,Email,2,Dashboard Studio
+750527,30846,,26/04/2024 02:25,Access Request,P4,Closed,48,28/04/2024,02:24:13,Chat,4,API Access
+750528,30138,60591,21/11/2024 17:06,Access Request,P2,Closed,41.4,23/11/2024,10:31:20,Email,6,Audit Log
+750529,30936,62227,19/07/2024 12:08,Access Request,P2,Escalated,,,,Email,1,Automation Runner
+750530,31180,61133,08/08/2026 08:04,Onboarding,P4,Escalated,,,,Chat,3,Data Connector
+750531,30005,61667,27/01/2025 05:24,Technical Bug,P3,In Progress,,,,In-App,1,Mobile App
+750532,30224,,13/06/2024 15:19,Data Export,P4,Closed,93.7,17/06/2024,13:02:37,In-App,3,Workflow Builder
+750533,30355,,23/06/2024 04:20,Feature Request,P3,Closed,27.3,24/06/2024,07:38:00,Email,1,Mobile App
+750534,30048,,27/05/2024 21:10,Integration,P4,Resolved,34.8,29/05/2024,07:58:34,Email,4,Workflow Builder
+750535,30186,62867,13/03/2026 03:58,Access Request,P3,Resolved,79.9,16/03/2026,11:54:53,Chat,2,Data Connector
+750536,30524,,01/11/2025 20:48,Integration,P4,In Progress,,,,Chat,1,Template Library
+750537,30888,,26/11/2025 08:06,Feature Request,P2,Resolved,25.5,27/11/2025,09:34:11,In-App,1,Workflow Builder
+750538,30695,62115,17/01/2026 00:53,Billing,P2,Resolved,4,17/01/2026,04:50:51,Email,5,Audit Log
+750539,30975,,29/08/2024 10:19,Onboarding,P3,Resolved,23.5,30/08/2024,09:51:26,Email,3,Notifications
+750540,30662,60344,12/03/2024 21:34,,P2,Resolved,21.7,13/03/2024,19:18:31,Email,1,Data Connector
+750541,30312,61641,18/12/2025 21:25,Technical Bug,P1,In Progress,,,,Email,3,Data Connector
+750542,30386,61593,01/07/2024 21:40,Onboarding,P3,Resolved,46.7,03/07/2024,20:23:41,In-App,0,Mobile App
+750543,31141,,12/02/2025 06:12,Onboarding,P2,Open,,,,Email,2,Automation Runner
+750544,30139,61277,11/10/2024 22:40,Billing,P4,In Progress,,,,Email,4,Approval Center
+750545,30666,,22/07/2024 10:42,Technical Bug,P4,In Progress,,,,Email,1,Audit Log
+750546,30664,,26/02/2025 19:20,Data Export,P3,In Progress,,,,In-App,1,Template Library
+750547,30936,60668,23/07/2024 05:58,Feature Request,P1,In Progress,,,,Chat,5,Automation Runner
+750548,30456,61135,27/09/2026 21:50,Access Request,P1,Resolved,7,28/09/2026,04:51:44,Email,3,Data Connector
+750549,30459,,02/10/2024 21:49,Billing,P2,Resolved,26.7,04/10/2024,00:33:43,Email,4,Approval Center
+750550,30451,61748,08/08/2026 08:10,Data Export,P2,In Progress,,,,Email,1,Data Connector
+750551,30843,62842,19/02/2024 16:06,Data Export,P4,Escalated,,,,Email,6,Approval Center
+750552,30772,62303,25/03/2025 12:18,Onboarding,P3,Resolved,15.5,26/03/2025,03:45:42,Chat,1,Approval Center
+750553,30559,,18/05/2024 11:44,Feature Request,P2,Open,,,,In-App,3,Workflow Builder
+750554,30983,60189,22/10/2026 05:44,Integration,P2,In Progress,,,,Email,2,Template Library
+750555,30298,61953,18/04/2026 17:51,Technical Bug,P3,Resolved,30.1,19/04/2026,23:56:10,Email,1,API Access
+750556,30158,,30/07/2025 21:37,Access Request,P4,Closed,17.2,31/07/2025,14:46:43,Email,0,Template Library
+750557,30483,62928,05/10/2025 23:22,Data Export,P4,Resolved,28.4,07/10/2025,03:46:44,In-App,2,Notifications
+750558,30972,62973,21/02/2026 13:06,Access Request,P2,Resolved,2.4,21/02/2026,15:30:55,Chat,1,Audit Log
+750559,30944,62106,24/04/2026 00:54,Data Export,P3,Resolved,11.5,24/04/2026,12:23:05,Email,1,Approval Center
+750560,31042,,20/09/2025 01:55,Billing,P4,In Progress,,,,Chat,1,Notifications
+750561,30843,60348,18/04/2025 23:10,Onboarding,P1,Resolved,17.5,19/04/2025,16:38:29,In-App,1,API Access
+750562,31106,62270,03/03/2026 14:32,Integration,P2,Resolved,16,04/03/2026,06:32:23,Email,1,Audit Log
+750563,30997,62174,02/07/2024 08:59,Feature Request,P4,In Progress,,,,Email,2,API Access
+750564,30300,62790,11/04/2026 01:12,Onboarding,P3,Closed,3,11/04/2026,04:11:09,In-App,4,API Access
+750565,30242,62001,19/01/2026 23:39,Billing,P3,In Progress,,,,Chat,0,Template Library
+750566,30952,61088,11/07/2026 11:51,Integration,P2,In Progress,,,,In-App,2,Dashboard Studio
+750567,31066,60500,23/12/2025 00:11,Billing,P3,In Progress,,,,In-App,4,Workflow Builder
+750568,30386,62660,20/07/2024 19:29,Access Request,P4,Closed,22.4,21/07/2024,17:51:25,Chat,1,Audit Log
+750569,30245,61406,21/02/2025 13:01,Access Request,P4,Escalated,,,,Chat,4,API Access
+750570,31143,62204,14/04/2026 07:54,Billing,P1,Closed,10.7,14/04/2026,18:34:08,Chat,2,Audit Log
+750571,30038,61455,19/06/2025 05:42,Onboarding,P4,Open,,,,Chat,2,Mobile App
+750572,30079,62750,26/03/2026 18:42,Integration,P4,Resolved,33.7,28/03/2026,04:21:24,Chat,1,Workflow Builder
+750573,30220,62714,28/08/2025 00:52,Integration,P2,Open,,,,Chat,3,API Access
+750574,30489,62719,09/10/2026 14:57,Billing,P4,Resolved,44,11/10/2026,10:56:14,Phone,0,Data Connector
+750575,30821,61546,04/11/2026 04:05,Data Export,P2,Resolved,32.2,05/11/2026,12:18:13,In-App,2,Audit Log
+750576,30935,60277,30/11/2024 01:03,Billing,P1,Open,,,,Email,0,API Access
+750577,30348,62822,07/06/2026 19:05,Onboarding,P2,In Progress,,,,Email,3,Workflow Builder
+750578,30039,,09/08/2024 06:14,Billing,P1,Open,,,,Phone,2,Approval Center
+750579,30282,,05/01/2024 07:17,Onboarding,P3,Escalated,,,,Chat,3,API Access
+750580,30740,62998,09/10/2026 09:50,Integration,P1,Escalated,,,,Email,3,Data Connector
+750581,30374,,19/07/2025 08:09,Onboarding,P2,Open,,,,In-App,0,Notifications
+750582,30260,60219,09/07/2024 16:35,Feature Request,P4,Resolved,7.3,09/07/2024,23:55:19,Email,1,Audit Log
+750583,30591,62268,10/11/2026 06:43,Billing,P2,Resolved,4.4,10/11/2026,11:04:52,Chat,3,Dashboard Studio
+750584,30293,,06/12/2024 02:41,Technical Bug,P4,Resolved,15,06/12/2024,17:43:37,In-App,1,Data Connector
+750585,30742,61809,08/12/2025 20:01,Onboarding,P2,In Progress,,,,Chat,7,Data Connector
+750586,30764,60050,09/04/2026 03:14,Billing,P3,Resolved,32.5,10/04/2026,11:44:09,Chat,0,Data Connector
+750587,31044,61552,27/09/2026 00:33,Feature Request,P3,Resolved,6.1,27/09/2026,06:37:38,Email,4,Automation Runner
+750588,30602,60228,13/10/2026 12:46,Billing,P3,Resolved,30.1,14/10/2026,18:51:06,Chat,3,Audit Log
+750589,30448,,24/03/2025 09:09,,P2,Resolved,12.3,24/03/2025,21:26:21,Email,3,Approval Center
+750590,30333,62654,24/11/2024 17:37,Data Export,P2,Resolved,60.3,27/11/2024,05:53:08,Chat,3,Dashboard Studio
+750591,30963,,13/07/2024 22:52,,P3,Resolved,8.6,14/07/2024,07:25:38,Email,1,Automation Runner
+750592,30239,60604,21/06/2026 04:03,Billing,P2,In Progress,,,,In-App,3,Dashboard Studio
+750593,30376,60720,07/07/2025 18:22,Integration,P3,Resolved,10.5,08/07/2025,04:54:22,Email,3,Dashboard Studio
+750594,30863,61987,13/04/2026 13:25,Access Request,P3,Resolved,21.6,14/04/2026,11:02:32,Email,3,Data Connector
+750595,30094,,27/04/2024 05:58,Access Request,P3,Closed,43.1,29/04/2024,01:06:18,Email,2,Dashboard Studio
+750596,30383,,01/05/2024 19:40,Billing,P3,Open,,,,Chat,1,Automation Runner
+750597,30772,,13/02/2024 19:16,Billing,P2,Resolved,17,14/02/2024,12:15:15,Chat,2,Approval Center
+750598,30559,,03/10/2024 02:50,Technical Bug,P3,Resolved,13.9,03/10/2024,16:46:46,Chat,3,Template Library
+750599,30395,,31/10/2025 05:01,Feature Request,P3,Resolved,21.6,01/11/2025,02:34:41,Email,3,Automation Runner
+750600,31143,60167,01/07/2026 22:47,Access Request,P4,Closed,5.9,02/07/2026,04:41:03,In-App,3,Template Library
+750601,30775,60032,25/06/2026 20:24,Feature Request,P3,Resolved,31.4,27/06/2026,03:49:26,In-App,3,Audit Log
+750602,30868,60757,27/08/2024 04:47,Feature Request,P2,Closed,14.7,27/08/2024,19:27:57,Email,5,Mobile App
+750603,30143,61647,17/04/2026 19:01,Billing,P4,Closed,51.6,19/04/2026,22:39:46,Email,3,Audit Log
+750604,31033,,01/08/2024 13:49,Integration,P3,In Progress,,,,Phone,0,Approval Center
+750605,31100,61233,13/06/2026 00:32,Billing,P2,Open,,,,Chat,4,Dashboard Studio
+750606,30359,61743,20/03/2025 04:57,Technical Bug,P3,Resolved,29.9,21/03/2025,10:49:07,Email,2,Approval Center
+750607,30410,61395,02/08/2024 19:14,Access Request,P3,In Progress,,,,In-App,1,Template Library
+750608,30105,61042,29/04/2026 10:55,Integration,P4,Closed,23.8,30/04/2026,10:45:45,Email,0,Automation Runner
+750609,30933,,11/02/2024 03:08,Data Export,P4,Resolved,12.9,11/02/2024,16:01:58,Email,1,Automation Runner
+750610,30878,,10/03/2024 00:35,Onboarding,P2,Closed,45.7,11/03/2024,22:19:50,Chat,2,Automation Runner
+750611,30489,62719,11/03/2026 03:58,Access Request,P2,Resolved,52.4,13/03/2026,08:24:49,Email,0,Notifications
+750612,30001,,22/08/2024 06:24,Data Export,P3,Closed,31.2,23/08/2024,13:37:11,In-App,3,Automation Runner
+750613,30559,60321,22/07/2026 08:33,Integration,P3,Closed,24.1,23/07/2026,08:38:23,Email,4,Notifications
+750614,30541,61979,03/10/2025 10:39,Feature Request,P3,Resolved,13,03/10/2025,23:39:00,In-App,1,Notifications
+750615,30713,60456,01/12/2025 14:23,Technical Bug,P2,Resolved,9.7,02/12/2025,00:03:08,Email,5,Data Connector
+750616,31136,60665,01/11/2024 16:29,Data Export,P3,Resolved,4.9,01/11/2024,21:24:15,Email,1,API Access
+750617,30454,62176,15/03/2025 13:51,Access Request,P3,Resolved,25.9,16/03/2025,15:43:58,In-App,1,Automation Runner
+750618,30647,61779,01/07/2025 13:25,Integration,P3,Escalated,,,,Email,3,Automation Runner
+750619,31153,,30/03/2024 05:41,Technical Bug,P2,Resolved,12.5,30/03/2024,18:08:31,Email,3,Workflow Builder
+750620,31096,,16/12/2024 21:25,Onboarding,P3,In Progress,,,,Email,2,Template Library
+750621,30583,,14/08/2024 10:18,Integration,P3,Closed,18.1,15/08/2024,04:25:01,Email,5,Template Library
+750622,30852,62206,11/03/2025 06:04,Technical Bug,P3,Resolved,5.9,11/03/2025,11:56:37,Email,0,Data Connector
+750623,30375,60141,07/07/2026 09:35,Data Export,P4,In Progress,,,,Email,1,Approval Center
+750624,30110,62513,01/07/2026 11:17,Access Request,P1,Open,,,,In-App,2,Workflow Builder
+750625,30038,62583,20/08/2024 01:41,Billing,P3,Resolved,46.9,22/08/2024,00:34:16,In-App,5,Approval Center
+750626,31036,,08/01/2025 14:33,Access Request,P4,In Progress,,,,Chat,0,Template Library
+750627,30613,62978,13/01/2026 14:14,Feature Request,P4,In Progress,,,,In-App,1,Template Library
+750628,30010,61806,16/03/2026 16:04,Feature Request,P1,Resolved,62.5,19/03/2026,06:36:42,Email,1,Notifications
+750629,30461,62281,12/07/2024 09:37,Data Export,P3,Resolved,25.2,13/07/2024,10:46:24,Email,1,Audit Log
+750630,30450,60515,01/07/2025 07:17,Integration,P3,Resolved,60.1,03/07/2025,19:21:24,Email,0,Template Library
+750631,31066,60500,24/07/2024 05:11,Billing,P2,In Progress,,,,In-App,3,Template Library
+750632,30961,61172,19/01/2026 22:09,Data Export,P4,Closed,10.1,20/01/2026,08:13:49,Email,3,Workflow Builder
+750633,30182,62723,07/02/2026 07:33,Access Request,P4,In Progress,,,,In-App,1,Mobile App
+750634,30301,,25/07/2025 01:56,Technical Bug,P3,In Progress,,,,Chat,1,Notifications
+750635,30721,61437,26/09/2025 07:55,Data Export,P3,Resolved,13.4,26/09/2025,21:21:23,Phone,2,Mobile App
+750636,30243,,03/05/2026 09:09,Data Export,P2,In Progress,,,,In-App,1,API Access
+750637,30775,61783,02/01/2024 16:40,Onboarding,P4,Escalated,,,,Chat,2,Automation Runner
+750638,30148,,06/02/2024 10:46,Onboarding,P3,In Progress,,,,Chat,3,Workflow Builder
+750639,30007,62029,08/11/2026 23:18,Billing,P3,Resolved,19.6,09/11/2026,18:52:04,Chat,2,Automation Runner
+750640,30167,61082,14/09/2026 22:38,Billing,P3,Resolved,56.1,17/09/2026,06:42:44,Chat,1,Template Library
+750641,30851,62454,28/03/2026 08:37,Data Export,P2,Resolved,72.9,31/03/2026,09:33:53,Phone,5,Dashboard Studio
+750642,30194,62734,06/10/2026 17:33,Onboarding,P3,Closed,4.7,06/10/2026,22:12:37,In-App,2,Automation Runner
+750643,30944,,30/12/2025 18:25,Data Export,P3,Resolved,32.1,01/01/2026,02:28:10,Chat,2,Automation Runner
+750644,30661,,19/08/2024 06:30,Data Export,P4,Resolved,21.1,20/08/2024,03:36:55,Phone,1,Notifications
+750645,31168,62520,04/05/2024 19:40,Access Request,P1,Escalated,,,,Chat,5,Workflow Builder
+750646,30490,62293,14/04/2026 17:24,Billing,P4,In Progress,,,,Chat,2,Workflow Builder
+750647,30923,61202,09/06/2025 01:41,Billing,P3,Resolved,24.3,10/06/2025,01:57:00,Email,2,Dashboard Studio
+750648,31017,62908,16/03/2025 07:37,Integration,P4,In Progress,,,,Email,2,Automation Runner
+750649,30085,60603,16/10/2025 21:15,Onboarding,P3,Open,,,,Email,1,Notifications
+750650,30565,,07/03/2024 06:03,Data Export,P4,Closed,17.7,07/03/2024,23:42:29,Chat,1,Data Connector
+750651,30564,61753,02/03/2025 08:25,Access Request,P1,In Progress,,,,In-App,2,Template Library
+750652,30336,60047,09/04/2025 21:43,Onboarding,P2,Open,,,,Chat,4,Template Library
+750653,30161,60526,08/06/2026 19:56,Integration,P2,In Progress,,,,Email,2,Notifications
+750654,30660,60616,25/01/2025 15:43,Feature Request,P3,Closed,14.3,26/01/2025,05:59:42,Email,0,Data Connector
+750655,30721,61437,03/10/2026 10:24,Data Export,P3,Resolved,17.6,04/10/2026,03:57:28,Chat,1,Template Library
+750656,30262,60080,07/06/2026 23:26,Onboarding,P4,Resolved,7.8,08/06/2026,07:15:50,Email,1,Workflow Builder
+750657,30709,,30/08/2025 06:30,Technical Bug,P4,Closed,22.3,31/08/2025,04:47:02,Email,2,Mobile App
+750658,31017,62291,30/09/2026 10:08,Data Export,P4,In Progress,,,,Email,2,Workflow Builder
+750659,30411,60766,10/04/2026 05:03,Integration,P2,In Progress,,,,Email,0,Workflow Builder
+750660,30088,,03/10/2025 14:12,Billing,P4,Resolved,24.3,04/10/2025,14:27:41,In-App,1,Automation Runner
+750661,30535,,27/06/2025 23:35,Integration,P2,Closed,11.5,28/06/2025,11:02:11,Email,2,Template Library
+750662,30345,,10/12/2024 02:40,,P3,Resolved,29.3,11/12/2024,07:58:19,Email,2,Automation Runner
+750663,30519,,12/07/2025 12:56,Onboarding,P3,In Progress,,,,Email,0,Workflow Builder
+750664,30145,62808,28/11/2024 12:21,Billing,P4,In Progress,,,,In-App,1,Template Library
+750665,30849,62952,06/10/2024 20:55,Integration,P2,Closed,28.9,08/10/2024,01:47:52,Chat,1,Automation Runner
+750666,30790,61182,28/11/2024 01:58,Integration,P3,Resolved,13.4,28/11/2024,15:20:42,In-App,1,Dashboard Studio
+750667,30700,61418,16/07/2026 00:49,Onboarding,P2,Closed,25.5,17/07/2026,02:16:30,Email,1,Workflow Builder
+750668,30626,62695,12/01/2026 14:25,Onboarding,P4,Closed,3.9,12/01/2026,18:19:21,Chat,3,Notifications
+750669,30898,61542,28/01/2025 14:40,Integration,P3,In Progress,,,,Email,1,API Access
+750670,30708,60918,12/04/2025 00:49,Onboarding,P3,In Progress,,,,In-App,4,API Access
+750671,30100,,27/01/2025 01:51,Billing,P3,Resolved,21.6,27/01/2025,23:25:13,Email,2,Mobile App
+750672,30418,61149,14/06/2026 17:48,Data Export,P3,Escalated,,,,Chat,4,Automation Runner
+750673,30544,60075,04/08/2024 07:33,Data Export,P1,Resolved,22.5,05/08/2024,06:03:00,Chat,2,Approval Center
+750674,30251,,23/09/2025 12:13,Integration,P3,Closed,33,24/09/2025,21:11:12,Email,1,Data Connector
+750675,30555,61685,23/09/2026 00:40,Integration,P2,Resolved,44.7,24/09/2026,21:20:28,Chat,1,Mobile App
+750676,30849,60257,07/08/2026 19:51,Data Export,P3,In Progress,,,,Chat,0,Approval Center
+750677,30651,62175,11/04/2024 04:44,Billing,P4,Resolved,15.5,11/04/2024,20:13:55,Chat,1,Mobile App
+750678,31182,,22/06/2025 03:39,Technical Bug,P4,Open,,,,Chat,3,Audit Log
+750679,31038,,16/01/2026 10:31,Data Export,P4,Resolved,7.8,16/01/2026,18:21:37,Chat,1,Template Library
+750680,30724,,31/05/2024 13:25,Access Request,P3,In Progress,,,,Chat,2,Dashboard Studio
+750681,30120,,28/02/2024 05:39,Billing,P4,Closed,37,29/02/2024,18:38:07,Chat,2,Notifications
+750682,30751,,19/10/2024 20:37,Onboarding,P4,Closed,4.5,20/10/2024,01:05:23,Email,4,Data Connector
+750683,30777,61465,05/07/2025 08:19,Technical Bug,P4,Escalated,,,,In-App,1,Audit Log
+750684,30745,,22/09/2024 23:34,Feature Request,P4,Escalated,,,,In-App,3,Dashboard Studio
+750685,30257,,06/07/2025 17:36,Feature Request,P4,Open,,,,Email,4,API Access
+750686,30763,60889,26/12/2025 18:54,Billing,P4,Resolved,19.1,27/12/2025,14:02:39,Chat,2,Dashboard Studio
+750687,31009,60564,05/03/2025 14:51,Access Request,P3,Closed,62.8,08/03/2025,05:41:29,In-App,3,Notifications
+750688,30082,,09/03/2026 06:24,Billing,P4,Closed,43.9,11/03/2026,02:20:38,Email,3,Approval Center
+750689,30740,62998,03/05/2025 09:50,Technical Bug,P3,Resolved,3.6,03/05/2025,13:27:49,Email,4,Workflow Builder
+750690,30238,,24/02/2024 11:56,Integration,P3,In Progress,,,,Email,1,Workflow Builder
+750691,30243,62534,07/11/2024 15:08,Integration,P3,In Progress,,,,Chat,2,Automation Runner
+750692,30740,62456,10/06/2025 07:15,Access Request,P3,Resolved,20.3,11/06/2025,03:33:33,Phone,1,Mobile App
+750693,30167,61082,17/01/2025 07:00,Feature Request,P4,Closed,30,18/01/2025,12:57:16,Chat,2,Mobile App
+750694,30454,,06/04/2024 08:23,Data Export,P1,Escalated,,,,Email,0,Automation Runner
+750695,31089,62222,01/12/2025 08:52,Technical Bug,P2,Closed,40.1,03/12/2025,00:55:59,Chat,0,Mobile App
+750696,30058,62845,15/03/2025 20:52,Access Request,P1,Resolved,33.7,17/03/2025,06:33:49,Email,1,Template Library
+750697,30040,,04/04/2025 17:42,Integration,P4,Resolved,21.4,05/04/2025,15:05:29,Email,1,API Access
+750698,30956,60433,14/04/2026 01:50,Integration,P3,Closed,32.2,15/04/2026,10:01:18,In-App,2,API Access
+750699,,,09/06/2025 02:02,Onboarding,P4,In Progress,,,,Chat,0,API Access
+750700,30283,62680,29/12/2024 04:22,Feature Request,P3,Resolved,38.6,30/12/2024,18:57:41,Chat,0,Workflow Builder
+750701,30549,,02/07/2024 05:25,Technical Bug,P4,Resolved,8.1,02/07/2024,13:31:00,In-App,1,Dashboard Studio
+750702,30591,62268,18/06/2024 16:06,Integration,P4,Resolved,44.3,20/06/2024,12:23:21,Email,0,Template Library
+750703,30387,,01/04/2024 06:35,Billing,P3,Open,,,,Email,2,Workflow Builder
+750704,30147,61293,20/05/2026 00:01,Access Request,P1,Resolved,21.7,20/05/2026,21:40:48,Chat,3,API Access
+750705,30946,60042,14/01/2024 09:44,Technical Bug,P2,Resolved,37.3,15/01/2024,23:04:41,Chat,1,Workflow Builder
+750706,30201,62002,27/04/2025 16:26,Billing,P3,Resolved,25,28/04/2025,17:26:16,Chat,2,Workflow Builder
+750707,30632,,03/05/2024 01:04,Feature Request,P4,Closed,678,31/05/2024,07:04:00,Phone,0,Data Connector
+750708,30809,60239,04/09/2024 16:47,Access Request,P4,Closed,18.1,05/09/2024,10:51:33,Email,0,Automation Runner
+750709,30296,,16/02/2025 08:00,Data Export,P4,Resolved,5.9,16/02/2025,13:51:51,Phone,6,Workflow Builder
+750710,31081,,22/03/2024 05:24,Data Export,P3,Open,,,,Phone,4,Automation Runner
+750711,30952,,15/07/2025 05:24,Data Export,P3,In Progress,,,,Chat,4,Template Library
+750712,30882,60007,29/09/2025 18:15,Integration,P2,Resolved,56.9,02/10/2025,03:08:27,Email,5,Automation Runner
+750713,30697,,06/08/2024 11:44,Access Request,P4,Resolved,26.6,07/08/2024,14:18:30,Chat,0,Notifications
+750714,30009,61239,15/05/2024 04:38,Billing,P3,Resolved,1.8,15/05/2024,06:26:16,In-App,1,Approval Center
+750715,30741,61895,13/08/2025 20:52,Technical Bug,P2,Closed,26.1,14/08/2025,22:56:43,Email,5,Workflow Builder
+750716,30191,62799,12/05/2025 01:39,Access Request,P4,Resolved,56.4,14/05/2025,10:05:17,Chat,5,Data Connector
+750717,30522,,15/09/2025 15:50,Access Request,P3,Resolved,25.9,16/09/2025,17:42:17,Chat,2,Mobile App
+750718,30402,,26/06/2024 02:56,Onboarding,P2,Open,,,,Email,1,Template Library
+750719,30048,,24/10/2024 22:28,Feature Request,P3,Escalated,,,,In-App,3,Automation Runner
+750720,30180,61463,17/01/2025 19:13,Billing,P3,Closed,4.7,17/01/2025,23:56:00,Email,0,Dashboard Studio
+750721,31174,61512,01/11/2026 02:35,Technical Bug,P3,Resolved,27.2,02/11/2026,05:48:26,Email,2,Data Connector
+750722,30660,60616,13/09/2026 15:26,Feature Request,P4,Closed,44.3,15/09/2026,11:44:00,Email,3,Automation Runner
+750723,30184,62216,26/09/2025 05:18,Integration,P2,Resolved,29.6,27/09/2025,10:55:24,In-App,1,Notifications
+750724,30714,,26/04/2025 09:10,Feature Request,P4,Open,,,,Chat,2,API Access
+750725,30228,62083,06/07/2026 21:11,Technical Bug,P2,Open,,,,Chat,1,Data Connector
+750726,30172,62075,17/05/2024 00:00,Integration,P1,Resolved,25.8,18/05/2024,01:50:39,Email,4,API Access
+750727,30962,,21/08/2025 02:23,Technical Bug,P3,Resolved,4.8,21/08/2025,07:13:50,Email,3,Mobile App
+750728,30977,60776,10/03/2025 02:04,Onboarding,P3,In Progress,,,,Chat,0,Automation Runner
+750729,30248,60514,11/09/2024 17:53,Billing,P2,Closed,11,12/09/2024,04:55:10,Email,1,Data Connector
+750730,30631,61833,02/12/2024 03:51,Feature Request,P2,Escalated,,,,Email,0,Mobile App
+750731,31103,,28/06/2024 18:06,Feature Request,P4,Resolved,37.9,30/06/2024,07:59:29,Chat,1,Audit Log
+750732,30322,62779,28/06/2025 15:17,Data Export,P3,Closed,59.8,01/07/2025,03:03:03,In-App,0,Automation Runner
+750733,30045,60833,28/10/2026 16:18,Access Request,P3,In Progress,,,,Email,1,API Access
+750734,30493,,03/03/2024 16:23,Data Export,P3,Closed,43,05/03/2024,11:20:56,Email,4,Data Connector
+750735,30972,60805,22/09/2024 09:37,Onboarding,P3,Resolved,3.9,22/09/2024,13:29:27,Email,1,Data Connector
+750736,30215,60879,24/01/2026 19:17,Technical Bug,P4,Open,,,,Email,3,Dashboard Studio
+750737,30024,61223,17/08/2026 02:40,Onboarding,P1,Closed,6.1,17/08/2026,08:45:23,Phone,2,Approval Center
+750738,31184,62326,31/10/2024 08:50,,P4,In Progress,,,,In-App,1,Audit Log
+750739,30558,60117,30/06/2026 06:21,Billing,P1,Resolved,23.6,01/07/2026,05:55:43,Email,2,Approval Center
+750740,30264,62260,08/07/2025 02:40,Technical Bug,P4,In Progress,,,,Chat,0,Mobile App
+750741,30332,60391,21/05/2025 06:32,Access Request,P2,Resolved,2.7,21/05/2025,09:12:26,Chat,1,API Access
+750742,30495,60270,23/07/2025 15:44,Access Request,P3,Resolved,24.5,24/07/2025,16:13:21,Email,2,API Access
+750743,30172,62256,30/09/2025 07:59,Technical Bug,P3,Resolved,17.4,01/10/2025,01:20:08,Chat,1,Audit Log
+750744,30937,,22/05/2024 01:27,Data Export,P3,In Progress,,,,Email,1,Data Connector
+750745,30055,61094,16/11/2026 15:51,Feature Request,P4,Closed,3.7,16/11/2026,19:34:35,Chat,1,Dashboard Studio
+750746,30016,,21/11/2024 08:13,Access Request,P4,Resolved,10.2,21/11/2024,18:26:42,In-App,1,Audit Log
+750747,30166,,22/05/2025 10:28,Data Export,P3,Closed,19,23/05/2025,05:27:34,In-App,4,Template Library
+750748,30666,60957,10/04/2024 19:31,Billing,P4,Closed,29,12/04/2024,00:29:01,Email,0,Mobile App
+750749,30216,62243,09/07/2026 18:47,Feature Request,P3,In Progress,,,,Email,2,Data Connector
+750750,30852,60809,18/09/2025 12:52,Technical Bug,P2,Closed,35.9,20/09/2025,00:44:22,In-App,0,Approval Center
+750751,30696,60858,25/09/2024 19:07,Onboarding,P2,Open,,,,Chat,2,Audit Log
+750752,30409,62411,12/12/2024 06:14,,P2,Closed,25.4,13/12/2024,07:39:17,Email,2,Audit Log
+750753,30809,60239,01/12/2024 13:17,Billing,P2,Resolved,8.9,01/12/2024,22:08:45,Chat,0,Automation Runner
+750754,30006,62346,19/07/2024 20:37,Billing,P2,Resolved,46.3,21/07/2024,18:53:58,Email,1,Approval Center
+750755,30699,,20/07/2025 04:14,,P3,Resolved,36.2,21/07/2025,16:28:26,In-App,3,Workflow Builder
+750756,30663,62741,25/07/2026 09:35,Billing,P3,Resolved,1440,23/09/2026,09:35:00,Email,1,API Access
+750757,30245,,13/01/2024 08:50,Billing,P4,In Progress,,,,Chat,0,Audit Log
+750758,30206,61876,09/09/2024 16:18,Onboarding,P4,Escalated,,,,Chat,0,Workflow Builder
+750759,30971,,30/12/2024 14:26,Technical Bug,P3,Resolved,28,31/12/2024,18:23:56,In-App,1,Data Connector
+750760,30897,,15/07/2024 20:49,Integration,P4,Resolved,13.8,16/07/2024,10:37:03,Phone,5,Dashboard Studio
+750761,30209,60360,23/08/2024 06:39,Access Request,P3,Resolved,51.2,25/08/2024,09:51:28,Chat,0,Approval Center
+750762,30021,,21/12/2024 21:04,Onboarding,P3,Closed,4.9,22/12/2024,01:59:47,In-App,1,Dashboard Studio
+750763,31084,60674,05/10/2026 14:56,Technical Bug,P3,Open,,,,Email,2,Workflow Builder
+750764,30746,62032,08/06/2026 05:51,Onboarding,P3,Resolved,13.1,08/06/2026,18:58:19,Chat,2,Automation Runner
+750765,30060,,02/06/2026 14:39,Access Request,P4,Escalated,,,,Chat,2,Approval Center
+750766,30273,,27/08/2024 07:50,Onboarding,P3,In Progress,,,,Email,0,Dashboard Studio
+750767,30245,61961,13/03/2026 19:16,Data Export,P2,Escalated,,,,Email,3,Dashboard Studio
+750768,30997,60290,09/03/2025 14:47,Integration,P2,Open,,,,Email,0,Audit Log
+750769,30518,62859,02/08/2026 20:42,Onboarding,P4,Resolved,16.4,03/08/2026,13:06:36,Email,3,Automation Runner
+750770,30089,,10/04/2024 22:38,Feature Request,P3,Resolved,37.1,12/04/2024,11:42:18,Email,2,Mobile App
+750771,30366,62995,25/02/2024 05:30,,P3,Closed,23.5,26/02/2024,05:00:59,Email,1,Dashboard Studio
+750772,30311,62886,10/04/2025 04:46,Billing,P4,Open,,,,Chat,0,Notifications
+750773,31097,61801,09/07/2024 19:55,Technical Bug,P4,Open,,,,Email,2,Approval Center
+750774,31141,62525,05/03/2026 09:20,Billing,P2,Escalated,,,,Chat,2,Workflow Builder
+750775,30628,61589,23/06/2025 09:26,Feature Request,P2,Escalated,,,,In-App,0,Approval Center
+750776,30998,62043,11/12/2025 22:39,,P4,Closed,29.8,13/12/2025,04:27:13,Chat,4,Audit Log
+750777,30062,60801,19/03/2025 17:16,Feature Request,P3,Resolved,15.4,20/03/2025,08:39:11,Email,1,Dashboard Studio
+750778,30466,60925,15/09/2024 17:55,Data Export,P2,Resolved,7.9,16/09/2024,01:51:26,Email,2,Data Connector
+750779,30910,62318,07/09/2026 18:19,Feature Request,P4,Resolved,4.4,07/09/2026,22:41:14,Email,2,Audit Log
+750780,31141,62710,28/10/2024 01:02,Integration,P4,Open,,,,Chat,2,Workflow Builder
+750781,30692,61209,15/09/2025 23:32,Feature Request,P2,Resolved,3.4,16/09/2025,02:56:27,Email,3,Automation Runner
+750782,31137,,02/06/2025 04:23,Access Request,P1,Resolved,20.5,03/06/2025,00:54:05,Chat,3,Workflow Builder
+750783,30588,62894,05/09/2024 04:25,Integration,P2,Open,,,,Chat,0,API Access
+750784,30298,62184,02/09/2025 01:17,Access Request,P4,Closed,19.3,02/09/2025,20:34:39,Chat,3,API Access
+750785,30950,,21/03/2024 08:02,Feature Request,P3,Resolved,6,21/03/2024,14:04:27,In-App,3,Notifications
+750786,30228,62083,27/03/2024 07:26,Onboarding,P1,Resolved,50.4,29/03/2024,09:47:18,Email,1,Notifications
+750787,30577,,01/02/2026 09:07,Billing,P4,Resolved,28.3,02/02/2026,13:27:03,Email,1,Data Connector
+750788,30304,,28/11/2024 01:23,Technical Bug,P1,Resolved,21.3,28/11/2024,22:39:31,Email,2,Approval Center
+750789,30946,60133,21/06/2026 09:39,Technical Bug,P2,Closed,25.9,22/06/2026,11:33:48,In-App,1,Workflow Builder
+750790,30326,62814,14/06/2025 03:50,Feature Request,P4,Open,,,,In-App,1,Template Library
+750791,30742,61745,30/01/2026 10:55,Feature Request,P2,Resolved,2.6,30/01/2026,13:30:50,Chat,2,Data Connector
+750792,30196,61857,29/10/2025 02:29,Integration,P3,In Progress,,,,Chat,3,Mobile App
+750793,30187,,30/04/2026 21:19,Access Request,P3,Resolved,20.2,01/05/2026,17:29:15,Chat,3,Notifications
+750794,30641,62563,02/12/2025 14:58,Technical Bug,P1,Resolved,16.9,03/12/2025,07:50:42,Email,2,Workflow Builder
+750795,31119,62194,08/10/2026 10:08,Technical Bug,P3,In Progress,,,,In-App,1,Audit Log
+750796,30092,62421,10/04/2025 05:28,Feature Request,P4,Open,,,,In-App,2,Data Connector
+750797,30146,,27/09/2025 17:15,Integration,P3,In Progress,,,,Chat,3,Dashboard Studio
+750798,30306,62527,15/11/2025 19:46,Access Request,P2,In Progress,,,,Chat,2,Dashboard Studio
+750799,30113,61583,27/06/2026 03:34,Access Request,P3,Escalated,,,,Email,2,Template Library
+750800,30052,62460,08/02/2025 01:51,Feature Request,P4,Resolved,75.5,11/02/2025,05:20:51,In-App,2,Approval Center
+750801,30066,60070,23/11/2025 05:03,Access Request,P2,Closed,3.5,23/11/2025,08:30:46,Email,2,Dashboard Studio
+750802,30221,,25/01/2025 22:43,,P4,Open,,,,Chat,2,Automation Runner
+750803,30954,,19/03/2024 19:32,Data Export,P2,Resolved,24.4,20/03/2024,19:56:41,Email,3,Notifications
+750804,30246,,03/03/2024 01:45,Feature Request,P3,Resolved,34.8,04/03/2024,12:34:50,Chat,1,Dashboard Studio
+750805,30298,62184,19/10/2024 08:45,Technical Bug,P3,Resolved,19.5,20/10/2024,04:12:47,Phone,1,Data Connector
+750806,30593,61312,10/09/2026 10:17,Feature Request,P2,In Progress,,,,Chat,2,Mobile App
+750807,30112,,09/04/2025 21:20,Data Export,P4,Open,,,,Email,1,Dashboard Studio
+750808,30085,62761,24/06/2026 13:07,Integration,P3,Open,,,,In-App,1,Template Library
+750809,30744,60159,23/07/2024 01:26,Data Export,P4,Closed,18.1,23/07/2024,19:33:54,In-App,1,Mobile App
+750810,30063,,12/02/2025 00:16,Access Request,P3,Resolved,23.1,12/02/2025,23:23:31,Email,0,Approval Center
+750811,30500,62648,21/04/2026 10:20,Onboarding,P2,Open,,,,Email,2,Audit Log
+750812,30125,,05/11/2024 02:57,Technical Bug,P3,Escalated,,,,Chat,3,Data Connector
+750813,30698,60475,14/02/2026 12:35,Access Request,P2,Open,,,,In-App,2,Approval Center
+750814,30052,62460,17/08/2024 06:34,Technical Bug,P2,Resolved,10.3,17/08/2024,16:53:17,Email,2,Workflow Builder
+750815,30222,,11/09/2024 08:46,Technical Bug,P2,Escalated,,,,In-App,5,API Access
+750816,30129,,30/12/2024 06:32,Access Request,P4,Escalated,,,,Email,1,Automation Runner
+750817,30496,61309,17/06/2026 22:26,Access Request,P3,Resolved,14.9,18/06/2026,13:19:55,Email,5,Approval Center
+750818,30923,,10/10/2024 22:22,Onboarding,P2,Resolved,10.6,11/10/2024,08:57:31,Email,4,Notifications
+750819,30660,60616,22/08/2025 01:42,Integration,P4,Closed,45,23/08/2025,22:41:50,Chat,4,Notifications
+750820,30742,61745,16/03/2025 15:19,Feature Request,P2,Resolved,27.2,17/03/2025,18:29:55,Chat,3,API Access
+750821,31182,,21/01/2024 04:58,Technical Bug,P3,Resolved,44.7,23/01/2024,01:42:55,In-App,3,Notifications
+750822,30886,61720,24/08/2026 05:57,Access Request,P2,Open,,,,Chat,1,Dashboard Studio
+750823,30046,61073,22/05/2026 15:21,Data Export,P2,Closed,25.6,23/05/2026,16:56:35,Chat,1,Approval Center
+750824,30624,60716,27/11/2025 07:30,Feature Request,P4,Closed,20.2,28/11/2025,03:41:15,Email,1,Approval Center
+750825,31015,60148,23/06/2026 07:21,Data Export,P4,Closed,12.2,23/06/2026,19:33:42,In-App,3,Workflow Builder
+750826,30859,61180,08/02/2026 04:12,Billing,P4,In Progress,,,,Phone,4,Audit Log
+750827,30062,60801,12/04/2026 19:25,Technical Bug,P1,Resolved,29.5,14/04/2026,00:53:57,Chat,2,Dashboard Studio
+750828,30256,,09/02/2025 03:21,Access Request,P4,Resolved,28.1,10/02/2025,07:28:05,Chat,2,Mobile App
+750829,31034,,28/02/2026 12:42,Data Export,P4,Resolved,7.8,28/02/2026,20:30:04,Email,4,Data Connector
+750830,30687,61650,20/11/2025 13:14,Integration,P3,Resolved,21,21/11/2025,10:11:50,Chat,4,Notifications
+750831,30502,62775,30/06/2026 13:30,Onboarding,P2,Resolved,23,01/07/2026,12:27:11,Email,1,Approval Center
+750832,30870,,21/11/2024 21:37,Data Export,P2,In Progress,,,,Phone,3,Data Connector
+750833,30994,60529,19/07/2024 17:17,Feature Request,P4,Resolved,22.2,20/07/2024,15:27:25,Chat,1,API Access
+750834,30270,,29/01/2025 23:47,Technical Bug,P3,In Progress,,,,Email,3,Data Connector
+750835,30188,61022,25/10/2024 20:16,Billing,P2,Closed,24.2,26/10/2024,20:30:26,In-App,1,API Access
+750836,30844,62712,20/10/2026 14:57,Billing,P3,In Progress,,,,In-App,2,Approval Center
+750837,30960,62788,10/05/2024 07:56,Feature Request,P4,Closed,11.5,10/05/2024,19:26:45,Email,1,Template Library
+750838,30753,61386,30/11/2025 18:28,Feature Request,P1,In Progress,,,,Email,0,Template Library
+750839,31175,,10/03/2024 04:28,Integration,P1,Open,,,,Chat,4,Dashboard Studio
+750840,30376,60758,15/11/2024 10:54,Onboarding,P3,Resolved,14.6,16/11/2024,01:29:33,Chat,2,Dashboard Studio
+750841,30647,,13/11/2025 00:08,Access Request,P1,In Progress,,,,Chat,3,Mobile App
+750842,31040,60544,24/02/2026 08:56,Technical Bug,P3,Resolved,43.6,26/02/2026,04:32:10,Chat,4,Audit Log
+750843,30262,60773,13/06/2026 18:53,Onboarding,P4,Open,,,,Email,4,Workflow Builder
+750844,30288,,25/09/2025 09:05,Integration,P3,Open,,,,Email,2,Notifications
+750845,30143,,23/12/2024 05:58,Onboarding,P4,Resolved,23.2,24/12/2024,05:09:34,In-App,0,Audit Log
+750846,30494,60746,04/09/2026 05:55,Technical Bug,P1,Resolved,25.7,05/09/2026,07:39:31,Email,3,Dashboard Studio
+750847,30675,60987,09/11/2025 15:03,Billing,P4,In Progress,,,,Email,2,API Access
+750848,31152,61525,21/10/2026 12:09,Technical Bug,P4,Open,,,,Email,2,Approval Center
+750849,30205,,12/07/2024 04:27,Billing,P3,In Progress,,,,In-App,3,Workflow Builder
+750850,30366,61747,18/05/2026 07:52,Feature Request,P3,Closed,38.6,19/05/2026,22:25:45,Email,3,Notifications
+750851,30977,60685,15/10/2026 07:54,Feature Request,P2,In Progress,,,,Email,1,Dashboard Studio
+750852,30436,,01/11/2025 16:22,Access Request,P4,In Progress,,,,Email,5,Approval Center
+750853,31023,,30/01/2024 18:25,Billing,P2,In Progress,,,,Chat,3,Dashboard Studio
+750854,30828,61253,04/07/2025 20:20,Onboarding,P3,Resolved,7.2,05/07/2025,03:32:49,Email,0,Dashboard Studio
+750855,30244,61890,24/02/2024 01:46,Billing,P3,Resolved,6.5,24/02/2024,08:13:33,In-App,4,Mobile App
+750856,30725,60698,08/12/2025 11:45,Onboarding,P3,In Progress,,,,Email,0,Mobile App
+750857,31102,,12/03/2024 09:47,,P3,In Progress,,,,In-App,1,API Access
+750858,31066,62173,29/06/2024 09:08,Feature Request,P3,Closed,34.3,30/06/2024,19:24:21,Email,3,Workflow Builder
+750859,31095,62795,26/12/2025 22:55,Technical Bug,P4,Closed,19.9,27/12/2025,18:46:52,Email,5,Automation Runner
+750860,30245,61961,25/08/2026 10:26,Data Export,P2,Open,,,,Phone,1,Audit Log
+750861,30799,61873,18/05/2026 14:16,Onboarding,P2,In Progress,,,,Phone,0,Approval Center
+750862,30167,62057,10/05/2026 02:07,Billing,P4,Resolved,24.5,11/05/2026,02:39:06,Email,1,Approval Center
+750863,30006,60981,07/09/2025 17:26,Onboarding,P3,Resolved,8.3,08/09/2025,01:44:46,In-App,1,Template Library
+750864,30428,60269,14/11/2024 03:46,Data Export,P3,In Progress,,,,In-App,1,Audit Log
+750865,30876,62080,28/07/2026 15:49,,P4,Closed,18.9,29/07/2026,10:40:51,Email,2,Data Connector
+750866,30622,60083,27/07/2026 08:08,Integration,P3,Resolved,50.9,29/07/2026,11:00:07,In-App,0,Data Connector
+750867,30392,,14/04/2025 15:42,Feature Request,P3,Closed,10.6,15/04/2025,02:16:33,Chat,1,Workflow Builder
+750868,30352,61014,10/11/2025 01:49,Billing,P4,In Progress,,,,Chat,3,Data Connector
+750869,30662,60344,02/10/2025 03:44,Technical Bug,P4,Resolved,27.8,03/10/2025,07:31:36,In-App,2,Audit Log
+750870,30301,60593,12/09/2025 21:58,Technical Bug,P3,Closed,65.9,15/09/2025,15:50:09,Chat,4,Audit Log
+750871,31163,62979,29/12/2025 02:29,Data Export,P4,Closed,16.8,29/12/2025,19:17:52,Chat,2,Mobile App
+750872,30400,,22/03/2026 18:33,Feature Request,P3,In Progress,,,,Email,3,Notifications
+750873,31077,61488,13/06/2025 03:28,Technical Bug,P2,Open,,,,Phone,1,Notifications
+750874,30775,61783,08/05/2024 23:18,Onboarding,P2,Resolved,15.3,09/05/2024,14:38:40,In-App,0,Approval Center
+750875,30145,62762,15/04/2025 10:50,Technical Bug,P4,Closed,6.7,15/04/2025,17:34:03,Email,3,Automation Runner
+750876,30798,,24/10/2024 17:51,Integration,P3,Resolved,34.4,26/10/2024,04:15:35,Email,2,Template Library
+750877,30900,60662,13/08/2026 08:48,Integration,P2,Resolved,21.6,14/08/2026,06:24:47,In-App,1,Audit Log
+750878,31009,60973,07/01/2026 03:14,Access Request,P4,In Progress,,,,Email,3,Data Connector
+750879,30527,62532,18/04/2025 18:49,Onboarding,P3,Resolved,28.7,19/04/2025,23:32:20,Chat,3,Workflow Builder
+750880,30944,61632,01/08/2026 10:37,Feature Request,P2,Escalated,,,,Email,1,Automation Runner
+750881,30260,,17/03/2024 05:23,Feature Request,P2,Open,,,,Email,6,Workflow Builder
+750882,30305,61454,28/01/2026 20:37,Technical Bug,P2,Resolved,7.9,29/01/2026,04:33:13,Chat,2,Template Library
+750883,31043,62217,15/06/2026 10:52,Feature Request,P1,Closed,15.3,16/06/2026,02:07:24,In-App,1,Audit Log
+750884,30199,,21/06/2025 04:16,Access Request,P3,In Progress,,,,Chat,2,Mobile App
+750885,30436,,09/05/2024 12:27,Feature Request,P3,Resolved,11.2,09/05/2024,23:37:11,In-App,4,Dashboard Studio
+750886,30096,,09/05/2024 07:21,Access Request,P2,In Progress,,,,In-App,3,Dashboard Studio
+750887,30560,62647,05/12/2025 19:23,Access Request,P1,Escalated,,,,Chat,5,Automation Runner
+750888,30475,,02/07/2025 13:43,Onboarding,P3,In Progress,,,,In-App,1,Data Connector
+750889,30121,,06/11/2025 07:46,Billing,P3,Resolved,10,06/11/2025,17:45:27,Email,1,Data Connector
+750890,31129,61925,14/06/2025 11:46,Feature Request,P3,Closed,8.9,14/06/2025,20:40:48,Email,5,Data Connector
+750891,30019,60798,06/08/2025 04:00,Integration,P3,Closed,25.5,07/08/2025,05:30:50,Phone,2,Automation Runner
+750892,30470,61991,09/05/2025 00:09,Technical Bug,P4,Closed,28.1,10/05/2025,04:16:28,Chat,3,Approval Center
+750893,30434,,30/07/2024 03:14,Access Request,P3,Open,,,,In-App,2,Dashboard Studio
+750894,30882,62516,21/11/2024 18:10,Access Request,P3,Resolved,16.8,22/11/2024,11:00:06,Email,3,Notifications
+750895,30725,60698,29/10/2024 08:57,Access Request,P3,Closed,11.4,29/10/2024,20:18:28,Phone,1,Template Library
+750896,30077,,05/03/2025 16:32,Feature Request,P3,Closed,27.8,06/03/2025,20:17:43,Chat,1,Mobile App
+750897,30145,61384,12/11/2026 12:29,Feature Request,P3,Closed,26.4,13/11/2026,14:50:18,Chat,3,Dashboard Studio
+750898,30366,62995,15/09/2026 19:15,Integration,P2,Resolved,25.9,16/09/2026,21:07:40,In-App,4,Dashboard Studio
+750899,30696,60207,27/05/2025 17:50,Onboarding,P4,Resolved,34.5,29/05/2025,04:21:25,Chat,2,Data Connector
+750900,30907,62138,30/07/2025 00:51,Access Request,P3,Resolved,27.8,31/07/2025,04:39:43,Email,0,Dashboard Studio
+750901,30115,62587,28/11/2025 06:47,,P2,In Progress,,,,Chat,0,Notifications
+750902,30721,61066,12/02/2024 19:21,Data Export,P2,Resolved,65.5,15/02/2024,12:49:12,Chat,1,Template Library
+750903,30033,60933,31/01/2026 04:31,Integration,P2,Open,,,,In-App,2,Dashboard Studio
+750904,30629,60882,20/10/2025 13:33,Billing,P3,Closed,22.6,21/10/2025,12:09:19,Email,3,Mobile App
+750905,30638,62162,02/09/2025 07:25,Integration,P1,Open,,,,Email,1,Mobile App
+750906,31116,61931,18/11/2025 10:39,Access Request,P3,Closed,42.9,20/11/2025,05:34:29,Email,1,API Access
+750907,31061,,17/03/2026 15:34,Integration,P2,Closed,25.1,18/03/2026,16:39:39,Email,3,Dashboard Studio
+750908,30090,61505,08/07/2026 23:41,Onboarding,P4,Open,,,,Email,3,Approval Center
+750909,30055,60199,04/03/2025 17:29,Data Export,P4,Closed,26.4,05/03/2025,19:54:51,Email,3,Approval Center
+750910,30386,61593,01/08/2026 10:14,Data Export,P3,Resolved,15.6,02/08/2026,01:50:46,In-App,3,Workflow Builder
+750911,30740,,16/05/2025 18:32,,P3,Resolved,40.4,18/05/2025,10:57:09,Chat,2,Workflow Builder
+750912,30369,,14/03/2024 00:12,Billing,P4,Resolved,41.5,15/03/2024,17:41:16,Email,2,Dashboard Studio
+750913,30099,61100,10/05/2026 13:06,Onboarding,P4,In Progress,,,,Email,3,Dashboard Studio
+750914,30292,,30/05/2026 01:11,Data Export,P3,Open,,,,Email,3,Mobile App
+750915,30121,,08/04/2024 23:37,Billing,P2,Open,,,,Phone,0,Audit Log
+750916,30564,60929,08/01/2026 07:28,Technical Bug,P2,In Progress,,,,Phone,1,API Access
+750917,30923,61202,23/12/2024 06:54,Integration,P3,Resolved,19.4,24/12/2024,02:18:50,Email,3,Audit Log
+750918,30249,,08/09/2024 20:52,Access Request,P3,In Progress,,,,Chat,6,API Access
+750919,30054,60178,26/04/2025 00:18,Feature Request,P3,Closed,13.8,26/04/2025,14:05:16,Email,2,Approval Center
+750920,30167,62057,13/06/2024 08:38,Onboarding,P4,Closed,11.3,13/06/2024,19:54:57,Email,2,Data Connector
+750921,31115,62324,27/10/2025 12:04,Data Export,P4,Resolved,14.9,28/10/2025,02:55:36,In-App,0,Data Connector
+750922,30454,62176,10/04/2026 12:04,Technical Bug,P4,In Progress,,,,Email,2,Mobile App
+750923,30616,60326,21/05/2026 09:05,Feature Request,P3,Resolved,22.4,22/05/2026,07:31:52,Email,1,Workflow Builder
+750924,30372,60518,12/06/2026 13:34,Onboarding,P2,Escalated,,,,Email,0,Automation Runner
+750925,30360,,12/10/2024 23:08,Feature Request,P3,Open,,,,Chat,2,Approval Center
+750926,30164,,15/07/2024 01:06,Data Export,P2,Resolved,14.5,15/07/2024,15:38:00,Email,2,Notifications
+750927,31193,,23/08/2024 22:03,Onboarding,P4,Escalated,,,,Chat,4,Notifications
+750928,31168,62520,05/01/2024 06:26,Integration,P4,Escalated,,,,Chat,5,Notifications
+750929,30877,61584,28/07/2025 16:31,Feature Request,P4,Open,,,,Phone,1,Automation Runner
+750930,31042,62715,21/04/2026 17:50,Feature Request,P2,Closed,17.2,22/04/2026,11:03:00,Email,3,Template Library
+750931,30262,60080,18/06/2026 06:05,Access Request,P3,In Progress,,,,Chat,2,Workflow Builder
+750932,30450,62974,18/02/2026 06:56,,P4,Closed,22,19/02/2026,04:56:38,Phone,2,Data Connector
+750933,30933,61877,18/03/2026 03:06,Access Request,P2,Open,,,,Chat,0,API Access
+750934,30040,,06/03/2024 07:36,Onboarding,P1,Resolved,3,06/03/2024,10:37:26,In-App,3,Approval Center
+750935,30615,62312,26/05/2025 19:08,Integration,P4,Open,,,,Email,1,Notifications
+750936,30770,62007,05/09/2025 02:48,Feature Request,P3,Closed,12,05/09/2025,14:45:21,Chat,2,Mobile App
+750937,30770,,13/04/2026 01:11,Technical Bug,P2,In Progress,,,,Chat,1,Mobile App
+750938,30333,60272,02/07/2026 08:47,Access Request,P2,Resolved,33.4,03/07/2026,18:09:59,In-App,2,Dashboard Studio
+750939,30232,,18/04/2024 20:54,Feature Request,P2,Resolved,24.5,19/04/2024,21:25:54,Chat,3,Workflow Builder
+750940,30591,61828,18/06/2024 02:38,Data Export,P3,Resolved,11.8,18/06/2024,14:28:38,In-App,0,Approval Center
+750941,30728,,09/04/2024 11:29,Onboarding,P4,Open,,,,Phone,3,Notifications
+750942,30355,61818,28/10/2026 11:09,Data Export,P3,Closed,16.2,29/10/2026,03:18:04,In-App,2,Workflow Builder
+750943,30826,,06/01/2024 02:48,Technical Bug,P3,Closed,21.5,07/01/2024,00:15:49,In-App,2,Mobile App
+750944,30953,,27/01/2025 07:31,Technical Bug,P4,Resolved,11.6,27/01/2025,19:06:06,Email,1,Data Connector
+750945,30449,61699,03/03/2024 03:24,Onboarding,P2,Open,,,,Chat,1,Mobile App
+750946,30201,,03/01/2026 17:50,Billing,P3,Resolved,9.2,04/01/2026,03:01:32,Chat,2,Dashboard Studio
+750947,31130,61610,17/02/2026 03:52,Onboarding,P2,Resolved,25.8,18/02/2026,05:40:00,Chat,3,Audit Log
+750948,30616,60326,06/02/2026 00:59,Data Export,P3,Resolved,26,07/02/2026,02:59:47,In-App,0,Workflow Builder
+750949,31173,61624,30/03/2024 06:34,Feature Request,P3,Open,,,,Chat,2,Notifications
+750950,30019,60657,06/06/2025 14:15,Feature Request,P2,In Progress,,,,Email,3,Audit Log
+750951,30786,61586,14/02/2025 23:52,Access Request,P3,Resolved,21.1,15/02/2025,20:56:37,Email,2,Notifications
+750952,30418,60179,10/09/2026 09:01,Technical Bug,P2,Closed,24.6,11/09/2026,09:38:54,Chat,3,API Access
+750953,30295,,09/04/2026 23:06,Feature Request,P4,In Progress,,,,Chat,5,Workflow Builder
+750954,30718,62047,25/07/2026 10:58,Technical Bug,P3,In Progress,,,,In-App,1,API Access
+750955,30689,,07/09/2025 08:59,Billing,P2,Open,,,,Email,3,Audit Log
+750956,30233,,06/11/2024 03:39,Onboarding,P2,Open,,,,Chat,2,API Access
+750957,30462,62248,21/03/2025 06:26,Integration,P3,Resolved,10.9,21/03/2025,17:20:32,In-App,0,Mobile App
+750958,,,20/08/2024 19:11,Feature Request,P2,In Progress,,,,Email,3,Audit Log
+750959,30033,,05/07/2025 11:00,Onboarding,P3,Closed,8.8,05/07/2025,19:45:40,In-App,2,Workflow Builder
+750960,30242,60095,04/10/2026 04:04,Integration,P3,In Progress,,,,In-App,0,Automation Runner
+750961,,,24/04/2024 20:38,Data Export,P3,Resolved,44.4,26/04/2024,17:04:47,In-App,3,Notifications
+750962,31139,,04/04/2026 12:33,Access Request,P4,In Progress,,,,In-App,4,Notifications
+750963,30445,,05/11/2025 11:33,Feature Request,P3,Resolved,23,06/11/2025,10:33:00,Chat,2,Template Library
+750964,30615,,27/08/2025 12:21,,P3,In Progress,,,,Chat,2,Dashboard Studio
+750965,30630,60522,18/08/2025 21:03,Access Request,P4,Closed,5.9,19/08/2025,02:55:44,In-App,3,API Access
+750966,30872,62292,03/06/2024 08:46,Access Request,P3,Resolved,37.1,04/06/2024,21:51:16,Email,5,Workflow Builder
+750967,30856,,22/08/2024 07:35,Access Request,P3,Closed,6,22/08/2024,13:33:32,In-App,2,Dashboard Studio
+750968,31043,,23/03/2025 15:17,Billing,P3,Resolved,19.5,24/03/2025,10:45:04,Chat,0,Automation Runner
+750969,30847,62479,21/07/2024 12:56,Technical Bug,P2,Closed,12.3,22/07/2024,01:14:25,Chat,2,Data Connector
+750970,30001,61423,04/07/2026 14:20,Data Export,P3,Resolved,15.9,05/07/2026,06:12:54,Chat,2,Dashboard Studio
+750971,30641,62073,19/01/2024 02:47,Billing,P3,In Progress,,,,Chat,1,Dashboard Studio
+750972,30893,62313,06/11/2024 04:32,Billing,P3,Resolved,17.9,06/11/2024,22:26:42,Email,2,Notifications
+750973,30383,,05/05/2026 19:13,Technical Bug,P4,Closed,11.4,06/05/2026,06:36:51,Chat,1,Workflow Builder
+750974,30840,61879,09/02/2024 04:32,Technical Bug,P2,Resolved,44.3,11/02/2024,00:51:38,Email,2,Workflow Builder
+750975,30020,62709,07/03/2026 21:02,Feature Request,P3,Resolved,9.3,08/03/2026,06:17:55,Chat,2,Approval Center
+750976,30692,61209,04/10/2025 08:34,Onboarding,P4,In Progress,,,,Chat,2,Template Library
+750977,30799,,16/05/2024 23:16,Data Export,P4,In Progress,,,,In-App,2,Notifications
+750978,30260,62849,09/06/2025 23:21,Integration,P3,Resolved,8.9,10/06/2025,08:12:09,In-App,2,Dashboard Studio
+750979,30624,61924,11/05/2026 02:37,Integration,P3,In Progress,,,,Email,2,Dashboard Studio
+750980,30006,62449,03/09/2024 05:16,Billing,P2,Escalated,,,,Chat,1,Template Library
+750981,30816,60490,26/03/2026 05:17,Access Request,P2,Resolved,11.5,26/03/2026,16:46:17,In-App,1,Approval Center
+750982,30837,61255,27/07/2025 17:43,Technical Bug,P2,Resolved,7.6,28/07/2025,01:21:40,In-App,2,Notifications
+750983,30117,,03/10/2024 05:19,Data Export,P3,Resolved,8.3,03/10/2024,13:39:00,Email,2,API Access
+750984,30486,61090,09/02/2026 17:55,Access Request,P2,In Progress,,,,Email,2,Automation Runner
+750985,30212,,18/09/2024 12:27,Data Export,P3,Resolved,7.4,18/09/2024,19:49:33,Email,2,Notifications
+750986,30541,60923,20/06/2026 05:52,Access Request,P2,Resolved,45.2,22/06/2026,03:03:22,Email,0,Workflow Builder
+750987,30375,60141,25/12/2024 15:23,Integration,P2,Resolved,82,29/12/2024,01:20:16,Email,1,API Access
+750988,30403,,15/02/2024 23:29,Billing,P3,Resolved,25.2,17/02/2024,00:42:10,In-App,1,Approval Center
+750989,30134,,13/01/2024 03:09,Technical Bug,P4,In Progress,,,,In-App,3,Data Connector
+750990,30854,,31/01/2024 00:25,Feature Request,P2,Closed,4.1,31/01/2024,04:31:00,Email,3,Template Library
+750991,31141,60834,13/02/2025 02:16,Technical Bug,P4,In Progress,,,,In-App,4,Audit Log
+750992,30971,,17/03/2025 10:43,Technical Bug,P3,Resolved,18.9,18/03/2025,05:36:16,Email,1,Audit Log
+750993,,,05/03/2024 19:45,Data Export,P1,Resolved,2,05/03/2024,21:45:54,In-App,0,Notifications
+750994,30823,61250,01/04/2026 10:43,Onboarding,P3,Resolved,12.5,01/04/2026,23:13:30,Email,1,Automation Runner
+750995,30042,,04/07/2024 00:56,Billing,P3,Closed,17,04/07/2024,17:57:36,Chat,0,Dashboard Studio
+750996,30237,,05/09/2025 06:11,Feature Request,P3,Closed,28.1,06/09/2025,10:16:03,Chat,5,API Access
+750997,30811,,14/02/2024 06:48,Technical Bug,P1,Resolved,7.1,14/02/2024,13:56:10,Chat,2,Dashboard Studio
+750998,30654,60966,31/12/2025 19:17,Onboarding,P1,Closed,64.8,03/01/2026,12:07:27,Email,0,Data Connector
+750999,30327,62693,19/12/2025 15:09,Billing,P3,Open,,,,Email,1,Audit Log
+751000,30084,,27/03/2025 06:47,Integration,P3,Open,,,,Chat,0,Data Connector
+751001,30692,60694,08/04/2026 15:51,Billing,P3,In Progress,,,,Chat,1,Mobile App
+751002,30035,62615,24/07/2024 04:22,Integration,P1,In Progress,,,,Chat,1,Template Library
+751003,30581,61481,06/08/2026 21:01,Data Export,P3,Closed,36.5,08/08/2026,09:32:35,Phone,0,Template Library
+751004,30304,61835,16/10/2025 18:36,Technical Bug,P4,Resolved,10.4,17/10/2025,04:58:53,Chat,3,Template Library
+751005,30422,61009,09/01/2026 20:34,Technical Bug,P3,Resolved,21.4,10/01/2026,18:00:11,Chat,2,Template Library
+751006,30072,,19/10/2024 07:10,Feature Request,P4,Closed,20.7,20/10/2024,03:54:16,Email,3,Dashboard Studio
+751007,30035,61754,21/07/2024 07:05,Technical Bug,P1,In Progress,,,,Email,2,Notifications
+751008,30778,,27/09/2026 08:52,Access Request,P1,Resolved,2.9,27/09/2026,11:46:01,Chat,4,Dashboard Studio
+751009,31033,,03/02/2026 19:05,Feature Request,P3,In Progress,,,,Email,0,Template Library
+751010,30416,62496,19/01/2026 01:57,Access Request,P4,Resolved,27.4,20/01/2026,05:18:07,Phone,2,Automation Runner
+751011,30805,62341,21/06/2026 17:49,Data Export,P2,Closed,26,22/06/2026,19:46:34,Email,1,Workflow Builder
+751012,30269,61106,17/05/2026 18:31,Data Export,P2,Resolved,1.2,17/05/2026,19:45:25,In-App,2,Mobile App
+751013,30551,61697,23/08/2026 07:12,Onboarding,P4,Open,,,,In-App,1,Automation Runner
+751014,30186,61478,09/05/2026 16:45,Feature Request,P1,In Progress,,,,Chat,2,Audit Log
+751015,30898,61542,27/11/2024 05:15,Onboarding,P3,Resolved,31.8,28/11/2024,13:04:12,Email,2,Workflow Builder
+751016,30141,60240,21/07/2026 15:45,Onboarding,P1,Resolved,42.8,23/07/2026,10:35:01,Chat,3,Audit Log
+751017,30019,60798,25/03/2026 12:48,Access Request,P3,In Progress,,,,Chat,3,Approval Center
+751018,30969,,21/10/2025 06:52,Billing,P3,Closed,16,21/10/2025,22:51:10,Email,1,Template Library
+751019,31107,62871,26/08/2025 10:49,Data Export,P3,Closed,30.9,27/08/2025,17:45:22,Phone,0,Template Library
+751020,30088,62909,22/11/2025 15:28,,P1,Resolved,18.1,23/11/2025,09:32:01,Email,2,Template Library
+751021,30375,61426,04/07/2026 00:07,Technical Bug,P1,Closed,13.7,04/07/2026,13:51:29,Chat,2,Dashboard Studio
+751022,30201,60946,10/08/2025 22:59,Data Export,P3,Resolved,10.8,11/08/2025,09:47:08,Chat,0,Notifications
+751023,30903,61693,01/03/2026 13:04,Onboarding,P3,In Progress,,,,In-App,1,Dashboard Studio
+751024,30627,62360,26/07/2025 06:46,Data Export,P4,Resolved,10.5,26/07/2025,17:18:00,Email,1,Mobile App
+751025,30789,61115,17/01/2026 23:22,Onboarding,P4,Resolved,5.4,18/01/2026,04:48:50,Email,1,Template Library
+751026,30293,61402,29/07/2026 23:35,Data Export,P4,Resolved,34.4,31/07/2026,10:00:28,Email,1,Data Connector
+751027,30815,,02/02/2025 23:50,Technical Bug,P4,Open,,,,Chat,2,Dashboard Studio
+751028,30757,62343,13/06/2026 08:05,Billing,P3,Resolved,65.8,16/06/2026,01:50:40,Chat,1,Automation Runner
+751029,31168,62520,09/12/2025 12:42,Feature Request,P2,Closed,18.7,10/12/2025,07:22:48,Email,3,Dashboard Studio
+751030,31142,61590,12/08/2026 12:32,Technical Bug,P3,Resolved,15.6,13/08/2026,04:09:36,In-App,4,Audit Log
+751031,30857,61845,30/06/2024 09:07,Data Export,P2,Closed,5,30/06/2024,14:06:41,Phone,0,Approval Center
+751032,30786,61586,28/04/2024 09:03,,P3,Resolved,11.7,28/04/2024,20:43:00,Chat,4,Template Library
+751033,30597,,21/07/2024 01:16,Integration,P2,Resolved,11,21/07/2024,12:17:33,In-App,2,Dashboard Studio
+751034,30527,62759,11/10/2025 08:44,Data Export,P4,Open,,,,Chat,0,API Access
+751035,30449,61699,09/09/2025 08:54,Billing,P4,Resolved,63.6,12/09/2025,00:27:10,In-App,1,Automation Runner
+751036,30672,,24/01/2025 19:46,Access Request,P2,Resolved,37.5,26/01/2025,09:14:10,Email,2,Approval Center
+751037,30548,61175,09/10/2026 10:57,Feature Request,P3,Resolved,42.2,11/10/2026,05:08:11,Chat,2,Mobile App
+751038,31053,,29/04/2024 11:55,Feature Request,P4,Closed,31.7,30/04/2024,19:40:00,Phone,0,Automation Runner
+751039,30044,,03/01/2026 13:44,Billing,P3,Closed,35.8,05/01/2026,01:30:49,Email,2,Mobile App
+751040,31126,,19/08/2024 18:12,Technical Bug,P1,Resolved,18.2,20/08/2024,12:22:39,Email,1,Template Library
+751041,30689,60049,04/07/2026 05:04,Billing,P3,Closed,15.3,04/07/2026,20:21:38,Chat,1,Data Connector
+751042,30996,,02/08/2025 03:24,Feature Request,P4,Resolved,39.9,03/08/2025,19:15:31,Chat,0,Audit Log
+751043,30780,,28/02/2024 18:14,Feature Request,P2,In Progress,,,,In-App,3,Data Connector
+751044,30566,,03/03/2025 14:10,Onboarding,P4,Open,,,,Chat,0,API Access
+751045,30308,61208,10/12/2025 15:08,Billing,P1,In Progress,,,,In-App,0,Audit Log
+751046,31083,,31/03/2024 17:35,,P3,Closed,11.8,01/04/2024,05:22:16,Email,2,Workflow Builder
+751047,30074,60009,16/01/2025 06:13,Data Export,P3,Resolved,8.8,16/01/2025,14:59:08,In-App,1,API Access
+751048,,,16/09/2024 11:05,Technical Bug,P2,Resolved,26.6,17/09/2024,13:43:23,In-App,3,Notifications
+751049,30550,61969,22/01/2025 10:30,Integration,P4,Resolved,32.6,23/01/2025,19:08:43,Email,3,Approval Center
+751050,31183,,04/09/2024 07:29,Billing,P2,In Progress,,,,Chat,2,Data Connector
+751051,30527,62532,20/01/2024 03:41,Billing,P3,Resolved,8.9,20/01/2024,12:33:28,Email,1,Automation Runner
+751052,30849,62199,23/03/2026 01:14,Feature Request,P2,Resolved,73.6,26/03/2026,02:50:56,Email,1,Workflow Builder
+751053,30462,,10/04/2025 15:26,Integration,P3,Escalated,,,,Phone,3,Mobile App
+751054,31059,62625,17/07/2026 22:22,Feature Request,P3,Resolved,27.7,19/07/2026,02:05:29,In-App,0,Approval Center
+751055,30661,62541,22/10/2026 12:39,Integration,P3,Resolved,35.7,24/10/2026,00:20:43,In-App,2,Data Connector
+751056,30065,,20/01/2025 20:53,Technical Bug,P3,Resolved,6.9,21/01/2025,03:48:28,Email,0,Template Library
+751057,30728,62118,25/08/2026 04:45,Technical Bug,P3,Resolved,8,25/08/2026,12:47:04,In-App,4,Data Connector
+751058,31129,62970,17/09/2026 23:51,Billing,P2,Escalated,,,,Email,0,Data Connector
+751059,30265,61055,31/10/2026 08:23,Access Request,P2,Resolved,57.4,02/11/2026,17:49:10,Email,4,Workflow Builder
+751060,31157,,24/12/2024 11:41,Integration,P4,Open,,,,In-App,2,Data Connector
+751061,30205,,17/06/2024 13:04,Integration,P3,Resolved,25.5,18/06/2024,14:34:12,In-App,2,Notifications
+751062,30813,62760,25/08/2024 15:36,Onboarding,P2,Closed,17.6,26/08/2024,09:09:08,Email,2,Dashboard Studio
+751063,30708,60918,14/06/2026 12:27,Billing,P1,Escalated,,,,Chat,3,Notifications
+751064,30494,62141,05/07/2026 18:35,Data Export,P4,Resolved,21.4,06/07/2026,16:00:03,Phone,2,Notifications
+751065,30813,,19/07/2025 19:18,Data Export,P3,Closed,54.2,22/07/2025,01:28:00,Chat,1,Data Connector
+751066,30389,60845,24/01/2024 17:02,Data Export,P4,Resolved,11.8,25/01/2024,04:50:13,Phone,2,Mobile App
+751067,30419,62780,01/09/2026 10:56,Billing,P3,Resolved,41.9,03/09/2026,04:48:36,Chat,4,Data Connector
+751068,30056,,07/04/2024 01:43,Feature Request,P3,Resolved,51.8,09/04/2024,05:28:57,In-App,5,Dashboard Studio
+751069,30137,,25/12/2024 02:12,Onboarding,P2,Closed,13,25/12/2024,15:09:34,Email,3,Notifications
+751070,30141,,26/05/2024 21:41,Technical Bug,P1,Closed,62.6,29/05/2024,12:15:29,Chat,1,Mobile App
+751071,31009,61899,10/01/2026 00:00,Integration,P3,Resolved,19.2,10/01/2026,19:10:51,Email,1,Notifications
+751072,30970,60405,21/01/2025 20:45,Billing,P4,In Progress,,,,Chat,1,Workflow Builder
+751073,30387,,06/09/2025 02:31,Onboarding,P4,In Progress,,,,Email,2,Data Connector
+751074,30329,62406,17/08/2024 18:34,Technical Bug,P3,In Progress,,,,Phone,1,Audit Log
+751075,30446,62861,28/01/2025 06:03,Technical Bug,P3,Open,,,,Email,2,Template Library
+751076,30412,60852,06/08/2025 15:10,Access Request,P2,Closed,28.5,07/08/2025,19:37:22,Chat,1,Notifications
+751077,30027,60460,29/03/2025 15:51,Billing,P1,Open,,,,Email,1,Audit Log
+751078,30361,,24/08/2024 11:37,Feature Request,P4,In Progress,,,,Email,1,Audit Log
+751079,31024,60597,08/11/2025 20:40,Data Export,P3,Open,,,,Email,2,Notifications
+751080,30406,60559,03/10/2024 12:32,Data Export,P3,Resolved,6.5,03/10/2024,19:02:04,Phone,3,Workflow Builder
+751081,30446,62861,23/04/2026 18:46,Data Export,P4,Closed,8.7,24/04/2026,03:27:21,In-App,2,API Access
+751082,30529,62239,05/06/2024 13:02,Data Export,P1,Resolved,26.5,06/06/2024,15:29:15,Email,0,Dashboard Studio
+751083,31059,62730,30/01/2025 03:42,Access Request,P3,Resolved,29.9,31/01/2025,09:34:56,Email,5,Dashboard Studio
+751084,30114,60690,03/09/2025 17:15,Feature Request,P4,Escalated,,,,Chat,2,Approval Center
+751085,30161,62899,09/05/2026 08:59,Data Export,P3,Escalated,,,,Chat,3,API Access
+751086,30980,61692,05/10/2025 15:31,Feature Request,P2,Closed,9.9,06/10/2025,01:26:02,Email,1,Workflow Builder
+751087,30759,60557,02/10/2025 07:35,,P3,Closed,10.7,02/10/2025,18:14:33,Email,3,Workflow Builder
+751088,31074,,08/11/2024 10:03,Data Export,P4,In Progress,,,,Email,2,Audit Log
+751089,30649,,13/06/2026 08:28,Onboarding,P4,In Progress,,,,Phone,4,API Access
+751090,30558,62063,02/11/2026 21:20,Feature Request,P4,In Progress,,,,Chat,4,API Access
+751091,30463,,10/07/2025 15:59,Data Export,P4,Closed,32.8,12/07/2025,00:47:33,Email,4,Workflow Builder
+751092,31172,61214,20/10/2024 12:14,Billing,P3,Resolved,861,25/11/2024,09:14:00,In-App,3,Dashboard Studio
+751093,30306,,02/12/2025 12:08,Feature Request,P2,Resolved,10.9,02/12/2025,23:03:35,Chat,2,Audit Log
+751094,30509,61863,04/06/2026 18:51,Integration,P3,Escalated,,,,Email,1,Automation Runner
+751095,30903,61693,20/03/2026 22:33,Access Request,P3,Resolved,7.1,21/03/2026,05:41:21,In-App,3,Approval Center
+751096,30011,60573,17/09/2025 00:53,Feature Request,P3,Open,,,,Email,2,API Access
+751097,30227,,09/09/2024 06:53,,P3,Closed,25.2,10/09/2024,08:03:52,Chat,1,Mobile App
+751098,31191,62407,02/04/2026 22:46,,P4,Resolved,24,03/04/2026,22:45:04,Email,2,Notifications
+751099,30011,61871,10/04/2024 01:40,Onboarding,P3,In Progress,,,,Email,4,Workflow Builder
+751100,30016,,24/01/2024 12:41,Technical Bug,P4,Resolved,12.5,25/01/2024,01:12:55,Email,3,Audit Log
+751101,30984,62200,09/02/2026 09:11,,P3,In Progress,,,,In-App,1,Notifications
+751102,31086,61053,09/08/2024 22:15,Data Export,P4,Closed,16.1,10/08/2024,14:20:26,Email,1,Data Connector
+751103,30544,60295,10/01/2025 01:23,Technical Bug,P1,Closed,33,11/01/2025,10:23:17,Phone,4,Data Connector
+751104,30896,,05/04/2024 20:54,Billing,P4,Escalated,,,,Chat,4,Dashboard Studio
+751105,30495,,14/03/2024 01:41,Onboarding,P3,Resolved,8.1,14/03/2024,09:44:53,In-App,1,Data Connector
+751106,30612,60691,30/01/2026 04:16,Feature Request,P2,Escalated,,,,In-App,4,Workflow Builder
+751107,30871,62189,03/11/2026 02:38,Data Export,P2,In Progress,,,,Email,3,Data Connector
+751108,30500,60945,07/01/2026 23:17,Onboarding,P3,Resolved,20.2,08/01/2026,19:30:46,Chat,3,Mobile App
+751109,30114,,04/10/2024 11:20,Feature Request,P1,Closed,59.1,06/10/2024,22:24:20,Email,2,Approval Center
+751110,30242,62001,13/09/2026 04:27,Access Request,P4,Resolved,7.7,13/09/2026,12:06:07,Chat,3,API Access
+751111,30550,,07/10/2024 20:00,Billing,P4,Open,,,,Email,2,Automation Runner
+751112,30776,61315,16/04/2025 01:17,Access Request,P1,Resolved,27.7,17/04/2025,05:01:41,Phone,1,Template Library
+751113,30114,62802,22/08/2025 12:56,Billing,P4,Resolved,5.1,22/08/2025,17:59:46,Email,2,Audit Log
+751114,30655,61020,18/04/2025 06:35,Integration,P3,In Progress,,,,Chat,3,Automation Runner
+751115,30549,,20/01/2025 05:16,Access Request,P3,In Progress,,,,In-App,1,Audit Log
+751116,30900,62985,11/10/2026 12:41,Technical Bug,P4,Resolved,15.1,12/10/2026,03:46:29,Email,2,Automation Runner
+751117,30636,,15/04/2025 08:21,Technical Bug,P3,Resolved,19.1,16/04/2025,03:25:51,Email,1,Automation Runner
+751118,30962,,16/03/2025 14:29,Billing,P1,Resolved,43.2,18/03/2025,09:40:22,Email,2,Audit Log
+751119,30768,62944,26/03/2025 12:07,Integration,P4,In Progress,,,,Chat,1,Mobile App
+751120,30945,,25/02/2025 15:08,Technical Bug,P2,Resolved,55,27/02/2025,22:06:24,Chat,2,Audit Log
+751121,30997,62174,02/09/2024 11:52,Onboarding,P3,Resolved,10.5,02/09/2024,22:20:37,Chat,1,API Access
+751122,30087,,15/08/2024 08:55,Technical Bug,P3,Open,,,,Phone,3,Approval Center
+751123,30035,62615,13/08/2026 22:59,Access Request,P3,In Progress,,,,In-App,1,Dashboard Studio
+751124,30799,,14/07/2024 17:08,Onboarding,P1,Closed,21.5,15/07/2024,14:35:05,Chat,2,Notifications
+751125,30129,62404,31/08/2025 22:20,Integration,P2,Resolved,1.7,01/09/2025,00:01:17,Email,4,Template Library
+751126,30633,,27/11/2024 01:12,Technical Bug,P1,In Progress,,,,In-App,1,Automation Runner
+751127,30916,62582,28/08/2026 15:21,Feature Request,P3,Closed,29.8,29/08/2026,21:07:48,Chat,2,Dashboard Studio
+751128,30812,61764,18/12/2024 14:01,Onboarding,P3,Closed,30.7,19/12/2024,20:42:05,Chat,1,Approval Center
+751129,31009,,22/11/2024 07:42,Feature Request,P4,In Progress,,,,Chat,1,Notifications
+751130,30623,,07/07/2025 21:52,Billing,P3,Resolved,68.1,10/07/2025,17:56:05,Email,1,Notifications
+751131,31160,60588,17/12/2025 06:48,Billing,P3,In Progress,,,,Email,1,Data Connector
+751132,30282,,25/09/2024 19:29,Feature Request,P4,Closed,68.6,28/09/2024,16:03:14,In-App,3,Mobile App
+751133,30749,62005,23/10/2026 02:23,,P3,Closed,8.2,23/10/2026,10:36:55,Email,2,Mobile App
+751134,30771,60744,02/06/2026 08:11,Billing,P2,Open,,,,In-App,1,Dashboard Studio
+751135,30314,,28/12/2024 02:13,Access Request,P2,Resolved,2.6,28/12/2024,04:47:04,In-App,0,Template Library
+751136,31193,,30/08/2024 00:36,Technical Bug,P3,Open,,,,Chat,1,Audit Log
+751137,30386,62240,06/11/2024 01:33,Integration,P3,Open,,,,Email,3,Audit Log
+751138,30256,,21/06/2024 11:58,,P4,Closed,10.7,21/06/2024,22:41:04,Email,3,Mobile App
+751139,31129,61799,07/11/2026 00:37,Billing,P2,Resolved,35,08/11/2026,11:34:31,Email,2,Template Library
+751140,31088,61682,27/07/2026 19:55,Feature Request,P3,Resolved,27.4,28/07/2026,23:17:39,In-App,3,Audit Log
+751141,30264,62260,23/04/2025 17:50,Integration,P3,Resolved,18.9,24/04/2025,12:44:50,In-App,0,Dashboard Studio
+751142,30838,62018,20/06/2026 15:50,Feature Request,P2,Resolved,11.6,21/06/2026,03:26:29,Email,1,Audit Log
+751143,30226,,04/12/2024 19:56,Data Export,P4,Resolved,52.5,07/12/2024,00:24:56,Chat,5,Notifications
+751144,30486,61964,16/04/2024 23:05,Integration,P4,In Progress,,,,In-App,2,Template Library
+751145,30355,,03/02/2026 05:33,Integration,P3,Escalated,,,,In-App,2,Automation Runner
+751146,30513,,17/10/2024 19:46,Data Export,P4,In Progress,,,,Chat,3,Workflow Builder
+751147,31136,60139,09/05/2025 06:30,Billing,P4,Closed,22.1,10/05/2025,04:35:25,Phone,2,Workflow Builder
+751148,31063,60243,16/11/2024 06:56,Integration,P3,Resolved,9.8,16/11/2024,16:46:47,Phone,1,Dashboard Studio
+751149,30446,60568,24/07/2026 12:57,Billing,P1,Resolved,7.9,24/07/2026,20:51:24,In-App,1,API Access
+751150,30885,62098,25/09/2025 14:56,Onboarding,P4,Closed,29.7,26/09/2025,20:39:14,Chat,2,Notifications
+751151,31029,,04/02/2024 10:04,Data Export,P2,In Progress,,,,Email,2,Mobile App
+751152,30400,62438,17/08/2025 06:06,Onboarding,P2,Resolved,25.1,18/08/2025,07:14:29,Email,3,Workflow Builder
+751153,30043,61751,03/08/2025 20:14,,P2,In Progress,,,,Chat,3,Template Library
+751154,30504,60463,25/02/2026 17:26,Access Request,P2,Closed,21.5,26/02/2026,14:56:01,Email,1,Template Library
+751155,30553,,20/09/2025 07:33,Onboarding,P4,In Progress,,,,Chat,2,Approval Center
+751156,30630,,12/06/2024 21:11,Integration,P4,In Progress,,,,In-App,2,Notifications
+751157,30058,60627,13/08/2024 18:29,Onboarding,P2,Closed,63.5,16/08/2024,09:58:33,In-App,0,Automation Runner
+751158,30537,62717,09/02/2024 07:51,Data Export,P3,Resolved,21.2,10/02/2024,05:04:46,Chat,2,Approval Center
+751159,31035,61852,27/06/2025 15:15,Integration,P3,Open,,,,Email,2,Automation Runner
+751160,30270,,24/07/2025 11:49,Technical Bug,P2,Resolved,4.2,24/07/2025,15:58:32,Chat,2,Dashboard Studio
+751161,30593,61312,22/09/2026 18:47,Billing,P3,Closed,11,23/09/2026,05:44:50,Email,2,Workflow Builder
+751162,30690,,21/10/2024 18:12,Feature Request,P2,Resolved,11.3,22/10/2024,05:31:20,Email,1,Automation Runner
+751163,30417,61280,31/05/2025 07:27,Onboarding,P4,Open,,,,Email,0,API Access
+751164,30410,60535,03/01/2025 05:05,Integration,P2,Resolved,26.9,04/01/2025,07:57:44,Chat,2,Workflow Builder
+751165,30536,,29/07/2025 23:38,Onboarding,P3,Resolved,4.3,30/07/2025,03:54:38,Chat,1,Audit Log
+751166,30265,60595,08/11/2026 12:58,Billing,P3,Resolved,32.8,09/11/2026,21:44:21,Email,0,Audit Log
+751167,30308,61447,03/08/2025 16:58,Onboarding,P3,Closed,24.9,04/08/2025,17:51:37,Email,5,Approval Center
+751168,30687,60844,04/05/2026 16:41,Feature Request,P2,Resolved,67.9,07/05/2026,12:32:05,Email,3,Audit Log
+751169,30799,,17/12/2024 20:09,Integration,P2,Closed,11.3,18/12/2024,07:28:56,Email,3,Approval Center
+751170,30749,62005,02/07/2025 07:38,Feature Request,P2,In Progress,,,,Chat,0,Workflow Builder
+751171,30859,,06/05/2024 20:17,Feature Request,P4,Resolved,27.7,07/05/2024,23:58:29,Email,4,Automation Runner
+751172,30615,62312,16/05/2025 18:10,Integration,P4,Resolved,9.7,17/05/2025,03:53:25,Chat,3,Template Library
+751173,31012,,19/09/2024 02:18,Onboarding,P3,Open,,,,Email,3,Automation Runner
+751174,30322,61646,21/03/2026 02:46,Access Request,P4,Resolved,30.3,22/03/2026,09:02:31,Email,1,Notifications
+751175,30005,61579,18/07/2026 18:47,Onboarding,P1,Resolved,40.9,20/07/2026,11:42:53,Phone,1,Automation Runner
+751176,31092,62515,08/12/2025 05:11,Technical Bug,P1,Open,,,,In-App,2,Dashboard Studio
+751177,30519,,23/09/2024 03:05,Feature Request,P3,In Progress,,,,In-App,1,Automation Runner
+751178,31143,,18/06/2024 11:35,Feature Request,P3,Open,,,,Email,1,Template Library
+751179,30396,60454,19/12/2024 17:32,Access Request,P4,Closed,49.9,21/12/2024,19:24:54,Email,4,Approval Center
+751180,30478,,23/10/2024 16:06,Billing,P3,Resolved,16.6,24/10/2024,08:44:35,Chat,4,Approval Center
+751181,30203,,22/07/2025 00:23,Feature Request,P4,In Progress,,,,Chat,3,Notifications
+751182,30047,61261,26/12/2025 20:29,Data Export,P4,Open,,,,In-App,1,Workflow Builder
+751183,30980,61692,29/10/2025 18:17,Feature Request,P4,Closed,21.6,30/10/2025,15:51:46,Chat,1,Mobile App
+751184,30613,,24/03/2025 06:03,Access Request,P1,Closed,22.5,25/03/2025,04:30:25,Email,1,Workflow Builder
+751185,30819,61507,13/04/2026 05:30,Technical Bug,P4,In Progress,,,,Chat,4,Automation Runner
+751186,30708,60918,09/10/2025 02:59,Access Request,P3,Resolved,8.9,09/10/2025,11:50:45,In-App,2,Template Library
+751187,30220,60840,22/09/2025 17:52,Access Request,P3,In Progress,,,,Phone,3,Audit Log
+751188,30606,,28/02/2025 17:52,Billing,P3,Closed,22,01/03/2025,15:52:38,In-App,2,Template Library
+751189,30365,,04/04/2024 02:16,Data Export,P4,Closed,19.3,04/04/2024,21:36:55,Email,3,API Access
+751190,31131,60553,04/09/2026 03:39,Onboarding,P3,Closed,11.2,04/09/2026,14:48:30,In-App,3,Mobile App
+751191,30446,60568,21/02/2025 17:25,Technical Bug,P2,Closed,27.3,22/02/2025,20:44:36,Email,0,Approval Center
+751192,30364,60991,26/01/2024 08:46,Integration,P1,Resolved,32,27/01/2024,16:45:48,Email,1,Dashboard Studio
+751193,30775,61783,14/03/2026 19:55,Feature Request,P3,Closed,30,16/03/2026,01:56:57,Email,2,Data Connector
+751194,30683,,29/12/2024 19:29,Billing,P4,Resolved,20.7,30/12/2024,16:11:18,Email,2,Mobile App
+751195,31125,,11/04/2026 05:45,Technical Bug,P1,Resolved,30.4,12/04/2026,12:10:32,Email,3,Approval Center
+751196,31090,60380,12/08/2026 07:22,Access Request,P3,Closed,18.8,13/08/2026,02:09:45,In-App,1,Notifications
+751197,31027,61957,07/02/2025 17:01,Technical Bug,P4,Open,,,,Chat,0,Data Connector
+751198,30320,,08/09/2024 13:02,Feature Request,P3,Resolved,47.3,10/09/2024,12:18:04,Phone,3,Workflow Builder
+751199,30641,62073,15/09/2024 04:30,Data Export,P3,Resolved,6.5,15/09/2024,11:02:47,Email,2,Notifications
