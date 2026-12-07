@@ -284,6 +284,74 @@ SELECT COUNT(*) AS Rows_, COUNT(DISTINCT Account_ID) AS Accounts, SUM(Current_MR
 FROM dbo.vw_account_master;
    ```
 
+- Power Query: Used within Power BI for data transformation and manipulation, including data type adjustments, creation of categorical groups, and sorting columns.
+
+- Power BI: Used for data modelling, data analysis, DAX calculations, KPI development, visualizations, and interactive dashboard development.
+
+Orbitflow_Saas_Data_Model [https://github.com/Fadaka1/Orbitflow_revenue_churn_analysis/tree/main/Orbitflow_saas_data_model_Images]
+
+
+Dax_Measures
+
+``` Dax
+
+- Total MRR (Total MRR = SUM ( Accounts[Current_MRR] )
+```
+
+```
+- ARPA = DIVIDE ( [Total MRR], [Paying Accounts] )
+```
+
+```
+- ARR = [Total MRR] * 12
+```
+
+```
+Total Accounts = COUNTROWS ( Accounts )
+```
+
+```
+Churn Rate % = DIVIDE ( [Churned Accounts], [Total Accounts] )
+
+````
+```
+Churned MRR = 
+SUMX (
+    FILTER ( Accounts, Accounts[Account_Status] = "Churned" ),
+    VAR LastStart = CALCULATE ( MAX ( Subscriptions[Period_Start_Date] ) )
+    RETURN
+        CALCULATE (
+            SUM ( Subscriptions[MRR] ),
+            Subscriptions[Period_Start_Date] = LastStart
+        )
+)
+```
+
+```
+Revenue Churn % = 
+DIVIDE([Churned MRR], [Total MRR] + [Churned MRR])
+```
+
+
+## Data Limitations.
+
+The dataset is synthetic, so findings illustrate the analysis method and are not real business results.
+61 of the 158 churned accounts have no churn date, so time-based churn views cover only 97 accounts.
+99 of the 158 churned accounts have no plan recorded, so plan-level churn figures are indicative.
+Health score is a single snapshot with no history, so changes before churn cannot be tested.
+Some accounts have an Unknown industry in the source data. The value was kept and not guessed.
+No cost data exists, so profitability, customer acquisition cost (CAC) and lifetime value (LTV) cannot be calculated.
+Subscription MRR and billing invoice amounts come from separate tables and were not reconciled with each other.
+Churn rate is a snapshot of status and not a rate over a time period, so it is not comparable with a monthly or annual churn rate.
+Product event data covers only 11.6% of accounts, and only 16 churned accounts have usage records. This limits the product adoption analysis.
+59 churned accounts still have an active subscription period. 'Account_Status' is treated as the source of truth.
+43 subscription periods have extreme seat counts. The 10 largest accounts hold about 52% of current MRR, so headline MRR and ARPA are sensitive to them.
+Some events and tickets have no account or user identifier. These records were excluded from account-level analysis.
+Churned accounts still have active users recorded in the users table.
+
+
+
+
 
 
 
