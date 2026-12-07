@@ -258,6 +258,7 @@ LEFT JOIN ev   e ON s.Account_ID = e.Account_ID;
 GO
 ```
 
+
 The master view brings together account information from the current subscription view, support tickets, billing transactions, user activity and product events.
 
 Before joining the tables, each child table was grouped by Account_ID to calculate the required metrics. This prevents duplicate records when an account has multiple tickets, invoices, users or product events.
@@ -282,6 +283,7 @@ The resulting view, vw_account_master, provides one row per account and serves a
 SELECT COUNT(*) AS Rows_, COUNT(DISTINCT Account_ID) AS Accounts, SUM(Current_MRR) AS Total_MRR
 FROM dbo.vw_account_master;
    ```
+
 
 
 
