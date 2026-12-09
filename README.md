@@ -372,12 +372,10 @@ The following limitations were identified during data validation and analysis. T
  - December is also below the roughly $2M level reached in mid-2025, so the business has lost more than its 2026 gains.
  - A steady monthly decline points to ongoing leakage (churn or downgrades) rather than one large loss. The monthly bridge in Section 6 will confirm this.
 
-   
 2. Revenue is concentrated in Enterprise.
  - Enterprise generates $5.7M (about 56%) of MRR. Scale and Growth each contribute $1.9M, and Starter $0.8M.
  - Losing a handful of Enterprise accounts would hurt far more than losing many Starter accounts.
  - Among the 59 churned accounts with a recorded plan, no Enterprise slice appears in churned MRR (Starter $141K, Growth $141K, Scale $62K). This is encouraging but not conclusive, because 99 of 158 churned accounts have no plan recorded.
-
 
 3. Account churn is higher than revenue churn.
  - Account churn is 13.17% while revenue churn is 7.51%.
@@ -439,7 +437,7 @@ APAC leads with $3.1M, followed by North America ($2.6M), LATAM ($2.5M) and EMEA
 - Unrecorded values were kept as "Unknown" rather than guessed or removed, so totals still match the overall KPIs.
 
 
-## Recommendations
+## Recommendations.
 
 ## Prioritized by revenue impact and ease of action.
 - Priority 1: Protect Manufacturing and E-commerce
@@ -466,7 +464,29 @@ Public Sector (21.05%) and Education (16.47%) churn well above average but carry
 Investigate whether the cause is budget cycles, product fit or support gaps before investing in more acquisition there.
 - Priority 7: Fix data capture at the source
 Make plan tier, industry and acquisition channel mandatory at signup and billing.
-Back-fill the 99 churned accounts with no plan recorded so segment analysis is reliable
+Back-fill the 99 churned accounts with no plan recorded so segment analysis is reliable.
+
+
+## Conclusion.
+
+OrbitFlow has an overall churn rate of 13.17%, although the impact varies considerably across industries.
+
+Manufacturing stands out as the largest revenue exposure, with $2.1M in MRR, a churn rate of 17.46% and approximately $0.37M in revenue at risk. E-commerce also presents a notable exposure, with $0.28M at risk against $2.0M in MRR and a 14.18% churn rate.
+
+Public Sector records the highest churn rate at 21.05%, but its MRR is relatively small at $0.2M. This makes customer retention a concern, although its direct revenue impact is lower. Professional Services and Software also rank among the leading industries by revenue at risk, largely because of their substantial MRR rather than unusually high churn.
+
+There are some data limitations to consider when interpreting these results. Of the 158 churned accounts, 99 have no recorded plan, making plan-level churn comparisons indicative rather than conclusive. In addition, approximately $0.7M in MRR is associated with accounts classified under 'Unknown' industry. Although this segment has a reported churn rate of 8.57%, the missing industry information limits what can be concluded from it.
+
+Missing and unclassified values were retained rather than guessed or removed, ensuring that the reported totals remain consistent with the overall KPIs.
+
+
+### Going Forward.
+
+- Investigate why Manufacturing accounts are leaving, since it carries the largest revenue exposure.
+- Review whether Public Sector customers are a good fit for the product before investing in retaining them.
+- Fix data capture for industry, plan and channel at the source so future churn analysis can be segmented reliably.
+
+
 
 
  
