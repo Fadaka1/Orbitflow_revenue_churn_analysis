@@ -15,19 +15,24 @@ messaging, and phone.
 
 ## Business Objective.
 
-The primary objective of this project is to evaluate OrbitFlow's overall SaaS business performance and identify factors influencing revenue growth and customer retention.
+The primary objective of this project is to evaluate OrbitFlow's SaaS business performance, explain why recurring revenue has declined since its April 2026 peak, and identify where revenue is most exposed so that retention and growth actions can be prioritized.
 
-The analysis focuses on the following business areas:
 
-1. Revenue Performance: Monitor Monthly Recurring Revenue (MRR), Annual Recurring Revenue (ARR), and Average Revenue Per User (ARPU).
+The analysis answers five business questions:
 
-2. Customer Overview: Understand account distribution and subscription performance.
+1. Revenue Performance: Is recurring revenue growing or shrinking? Track MRR, ARR and ARPA, and measure the movement from the April 2026 peak ($2.32M) to December 2026 ($1.79M).
+   
+2. Customer Base: How large is the account base, and how much revenue does each account generate on average?
 
-3. Customer Retention: Evaluate account churn, revenue churn, and churned MRR.
+3. Customer Retention: How much is being lost to churn? Evaluate account churn rate, revenue churn rate and churned MRR, and compare account churn with revenue churn to see which customers are leaving.
 
-4. Revenue Segmentation: Identify revenue contributions across subscription plans, geographical regions, and industries.
+4. Revenue Segmentation and Risk: Where does revenue come from, and where is it most exposed? Break down MRR by plan tier, region and industry, and estimate revenue at risk by industry using each industry's churn rate.
 
-5. Acquisition Performance: Analyze the contribution of different acquisition channels to ARR.
+5. Acquisition Performance: Which channels bring in revenue, and how reliable is that revenue? Analyze ARR and estimated revenue at risk by acquisition channel to identify concentration and retention-quality issues.
+
+
+Outcome: a prioritized set of recommendations to protect high-value segments, reduce churn, diversify acquisition and restart growth.
+
 
 ## Data Source and Dataset.
 
