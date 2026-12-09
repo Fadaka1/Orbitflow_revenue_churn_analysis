@@ -333,25 +333,150 @@ DIVIDE([Churned MRR], [Total MRR] + [Churned MRR])
 
 ### Orbitflow Revenue Risk Dashboard
 
-[https://github.com/Fadaka1/Orbitflow_revenue_churn_analysis/tree/main/Orbitflow_Saas_Dashboard_Images]
+[https://github.com/Fadaka1/Orbitflow_revenue_churn_analysis/tree/main/Orbitflow_Saas_Dashboard_Image]
 
 
 
-## Data Limitations.
+## Data Limitations and Analytical Considerations
 
-The dataset is synthetic, so findings illustrate the analysis method and are not real business results.
-61 of the 158 churned accounts have no churn date, so time-based churn views cover only 97 accounts.
-99 of the 158 churned accounts have no plan recorded, so plan-level churn figures are indicative.
-Health score is a single snapshot with no history, so changes before churn cannot be tested.
-Some accounts have an Unknown industry in the source data. The value was kept and not guessed.
-No cost data exists, so profitability, customer acquisition cost (CAC) and lifetime value (LTV) cannot be calculated.
-Subscription MRR and billing invoice amounts come from separate tables and were not reconciled with each other.
-Churn rate is a snapshot of status and not a rate over a time period, so it is not comparable with a monthly or annual churn rate.
-Product event data covers only 11.6% of accounts, and only 16 churned accounts have usage records. This limits the product adoption analysis.
-59 churned accounts still have an active subscription period. 'Account_Status' is treated as the source of truth.
-43 subscription periods have extreme seat counts. The 10 largest accounts hold about 52% of current MRR, so headline MRR and ARPA are sensitive to them.
-Some events and tickets have no account or user identifier. These records were excluded from account-level analysis.
-Churned accounts still have active users recorded in the users table.
+The following limitations were identified during data validation and analysis. They should be considered when interpreting the findings and understanding the scope of the analysis.
+
+### 1. Dataset and Data Quality
+- The dataset is synthetic; therefore, the findings demonstrate the analytical approach and should not be interpreted as actual business performance.
+- Some accounts have an 'Unknown' industry value in the source data. These values were retained rather than assigning unsupported classifications.
+- 43 subscription periods have unusually high seat counts, which may influence account-level revenue metrics.
+- Some events and support tickets have no associated account or user identifier. These records were excluded from account-level analysis.
+
+### 2. Churn Data Limitations
+- Of the 158 churned accounts, 61 have no recorded churn date. Consequently, time-based churn analysis covers only 97 accounts.
+- 99 of the 158 churned accounts have no recorded plan, limiting the reliability of plan-level churn comparisons.
+- Churn rate represents a snapshot of account status rather than churn measured over a defined period. It should not be compared directly with monthly or annual churn rates.
+- 59 churned accounts still have an active subscription period. 'Account_Status' was treated as the source of truth for identifying churned accounts.
+- Churned accounts still have active users recorded in the users table. User records were not treated as evidence of an active customer subscription.
+
+### 3. Customer Health and Product Usage
+- Health score is available as a single snapshot, with no historical records. Therefore, changes in customer health before churn cannot be assessed.
+- Product event data covers only 11.6% of accounts, and just 16 churned accounts have recorded usage data. This limits the reliability and scope of product adoption and usage-based churn analysis.
+
+### 4. Revenue and Financial Analysis
+- No cost data is available; therefore, profitability, Customer Acquisition Cost (CAC), and Customer Lifetime Value (LTV) cannot be calculated.
+- Subscription MRR and billing invoice amounts are stored in separate tables and were not reconciled. They should therefore be treated as separate financial measures.
+- The 10 largest accounts contribute approximately 52% of current MRR, making headline MRR and Average Revenue Per Account (ARPA) sensitive to revenue concentration among these accounts.
+
+
+## Major Insights
+
+1. MRR peaked in April 2026 and has declined since.
+ - MRR grew steadily from January 2023 and peaked at $2,323,793 in April 2026
+ - By December 2026 it had fallen to $1,786,845, a loss of $536,948 (-23.1%) in eight months, roughly 3% per month.
+ - December is also below the roughly $2M level reached in mid-2025, so the business has lost more than its 2026 gains.
+ - A steady monthly decline points to ongoing leakage (churn or downgrades) rather than one large loss. The monthly bridge in Section 6 will confirm this.
+
+   
+2. Revenue is concentrated in Enterprise.
+ - Enterprise generates $5.7M (about 56%) of MRR. Scale and Growth each contribute $1.9M, and Starter $0.8M.
+ - Losing a handful of Enterprise accounts would hurt far more than losing many Starter accounts.
+ - Among the 59 churned accounts with a recorded plan, no Enterprise slice appears in churned MRR (Starter $141K, Growth $141K, Scale $62K). This is encouraging but not conclusive, because 99 of 158 churned accounts have no plan recorded.
+
+
+3. Account churn is higher than revenue churn.
+ - Account churn is 13.17% while revenue churn is 7.51%.
+ - Churned accounts averaged about $5.3K MRR versus $9.8K ARPA for the base, so churn is concentrated in smaller accounts.
+ - This is better than losing large accounts, but it still means many customers leave.
+
+
+4. Churn is highest in some of the largest industries.
+
+| Industry | MRR | Churn Rate | Estimated Revenue at Risk |
+|---|---|---|---|
+| Manufacturing | $2.1M | 17.46% | $0.37M |
+| E-commerce | $2.0M | 14.18% | $0.28M |
+| Professional Services | $1.4M | 12.50% | $0.17M |
+| Software | $1.3M | 10.82% | $0.14M |
+| Education | $0.6M | 16.47% | $0.10M |
+| Healthcare | $0.5M | 14.75% | $0.07M |
+| Public Sector | $0.2M | 21.05% | $0.03M |
+
+5. Five industries churn above the 13.17% average.
+   
+Public Sector, Manufacturing, Education, Healthcare and E-commerce.
+Manufacturing and E-commerce are the two largest industries by MRR and both churn above average. Together they hold about $0.65M, roughly 47% of estimated revenue at risk.
+
+Public Sector has the highest churn rate, but with only $0.2M in MRR it points more to a customer fit problem than a revenue risk.
+
+Professional Services and Software rank third and fourth in dollar exposure. Their churn rates are not high, but they bring in a lot of revenue, so even a small loss adds up.
+
+
+6. Revenue is dependent on two acquisition channels.
+
+Outbound Sales ($40M ARR) and Organic Search ($33M ARR) are the biggest contributors, together accounting for about 59% of total ARR. Event ($5M) and Community ($3M), though, make up only a small share.
+
+Even though it brings in less ARR, Organic Search has a higher estimated revenue at risk ($0.40M) than Outbound Sales ($0.35M). That suggests a potentially higher churn rate among Organic Search customers, though this should be read with the caution mentioned below.
+
+
+| Acquisition Channel | ARR | Est. Revenue at Risk | Implied Churn Rate |
+|---|---:|---:|---:|
+| Outbound Sales | $40M | $0.35M | 10–11% |
+| Organic Search | $33M | $0.40M | 14–15% |
+| Paid Ads | $18M | $0.20M | 13% |
+| Product Hunt | $12M | $0.08M | 8% |
+| Partner Referral | $12M | $0.17M | 17% |
+| Event | $5M | $0.04M | 10% |
+| Community | $3M | $0.04M | 16% |
+
+
+Partner Referral ($0.17M at risk on $12M ARR) and Community ($0.04M on $3M ARR) also have relatively high revenue exposure compared with the ARR they generate.
+
+7. Balanced regional mix.
+   
+APAC leads with $3.1M, followed by North America ($2.6M), LATAM ($2.5M) and EMEA ($2.1M). No single region dominates, so geography doesn’t look like the main risk. EMEA is the smallest, but the dashboard doesn’t show whether that’s because there are fewer accounts, lower ARPA, or higher churn.
+
+8. Data quality is itself a finding.
+
+- 99 of 158 churned accounts (63%) have no plan recorded. They account for $484K of the $831K churned MRR (58.23%), so plan-level churn is indicative only.
+- Unknown industry holds about $0.7M of MRR ($714,772) across 70 accounts. Its 8.57% churn rate (6 churned accounts) is well below the 13.17% overall rate and cannot be trusted.
+- Channel-level revenue at risk sums to about $1.28M versus $1.40M by industry, which may reflect accounts with no recorded channel.
+- Unrecorded values were kept as "Unknown" rather than guessed or removed, so totals still match the overall KPIs.
+
+
+## Recommendations
+
+## Prioritized by revenue impact and ease of action.
+- Priority 1: Protect Manufacturing and E-commerce
+These two industries hold about 40% of MRR and about 47% of estimated revenue at risk.
+Assign customer success owners and run quarterly business reviews for the accounts in these industries.
+Review onboarding, usage and support history of churned accounts in both segments to find common causes.
+- Illustrative impact: cutting the exposure in these two industries by 20% would retain about $0.13M MRR, roughly $1.56M ARR. This is a scenario with assumed inputs, not a forecast.
+- Priority 2: Build an early-warning system for churn
+Use the product events, tickets and billing data already in the SQL layer to flag at-risk accounts: falling active users, rising ticket volume or resolution times, overdue invoices.
+Trigger a customer success outreach when an account crosses a health threshold.
+Starting with Enterprise and the top two industries gives the best return per hour of effort.
+- Priority 3: Ring-fence Enterprise revenue
+Because Enterprise is about 56% of MRR, give these accounts executive sponsors, renewal tracking 90 days ahead, and multi-year renewal incentives.
+Track Enterprise churn separately once plan data is complete.
+- Priority 4: Review acquisition quality, not just volume
+Compare churn rate by channel, not only ARR. Organic Search, Partner Referral and Community look weaker on retention than their size suggests.
+Check whether high-churn industries come disproportionately from a single channel. If so, tighten targeting at the source.
+Keep investing in Outbound Sales and Organic Search, but test growth in lower-churn channels such as Product Hunt and Event before shifting budget.
+- Priority 5: Restart expansion revenue
+Target Growth and Scale accounts for upgrades, and build a clear Starter-to-Growth upgrade path, since Starter is the smallest tier at $0.8M.
+Expansion revenue offsets churn without needing new customers.
+- Priority 6: Reassess Public Sector and Education
+Public Sector (21.05%) and Education (16.47%) churn well above average but carry small MRR ($0.2M and $0.6M).
+Investigate whether the cause is budget cycles, product fit or support gaps before investing in more acquisition there.
+- Priority 7: Fix data capture at the source
+Make plan tier, industry and acquisition channel mandatory at signup and billing.
+Back-fill the 99 churned accounts with no plan recorded so segment analysis is reliable
+
+
+ 
+
+
+
+
+
+
+
 
 
 
