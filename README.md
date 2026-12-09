@@ -11,13 +11,7 @@ plans. The company tracks product usage at the user and event level, manages rec
 subscriptions and billing, and provides customer support through email, chat, in-app
 messaging, and phone.
 
-## Project Overview.
 
-OrbitFlow is a fictional B2B SaaS (Software-as-a-Service) company. This project analyzes subscription revenue, customer retention, account distribution, acquisition performance, and churn using a synthetic SaaS dataset.
-
-The project involves developing an interactive Executive Dashboard in Microsoft Power BI to provide stakeholders with a consolidated view of business performance and key subscription metrics. 
-
-The project translates raw business data into actionable insights, helping decision-makers understand revenue trends, identify customer segments contributing to revenue, evaluate acquisition channels, and monitor customer churn.
 
 ## Business Objective.
 
@@ -332,6 +326,11 @@ Revenue Churn % =
 DIVIDE([Churned MRR], [Total MRR] + [Churned MRR])
 ```
 
+### Orbitflow Revenue Risk Dashboard
+
+[https://github.com/Fadaka1/Orbitflow_revenue_churn_analysis/tree/main/Orbitflow_Saas_Dashboard_Images]
+
+
 
 ## Data Limitations.
 
@@ -348,6 +347,8 @@ Product event data covers only 11.6% of accounts, and only 16 churned accounts h
 43 subscription periods have extreme seat counts. The 10 largest accounts hold about 52% of current MRR, so headline MRR and ARPA are sensitive to them.
 Some events and tickets have no account or user identifier. These records were excluded from account-level analysis.
 Churned accounts still have active users recorded in the users table.
+
+
 
 
 
